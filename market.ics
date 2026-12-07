@@ -6,412 +6,1378 @@ X-WR-CALNAME:A 股重大事件
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:politburo-2026-dec@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261207
 SUMMARY:中国｜中央政治局会议：研究 2027 年经济工作
-DESCRIPTION:新华社于会议当日发布通稿。
+DESCRIPTION:新华社于会议当日发布通稿。\n\n官方发布：https
+ ://www.chinapeace.gov.cn/chinapeace/c100007/2026-12/07/content_12865813.sh
+ tml
 URL:https://www.chinapeace.gov.cn/chinapeace/c100007/2026-12/07/content_128
  65813.shtml
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-prices-202612@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20261209T013000Z
 SUMMARY:中国｜11 月 CPI、PPI
-DESCRIPTION:观察居民消费价格与工业品出厂价格。
-URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html
+DESCRIPTION:观察居民消费价格与工业品出厂价格。\n\n官方
+ 发布：https://www.stats.gov.cn/sj/zxfb/\n官方日程或规则：https:
+ //www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html
+URL:https://www.stats.gov.cn/sj/zxfb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-housing-202612@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20261215T013000Z
 SUMMARY:中国｜11 月商品住宅销售价格
-DESCRIPTION:关注各线城市新房和二手房价格变化。
-URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html
+DESCRIPTION:关注各线城市新房和二手房价格变化。\n\n官方
+ 发布：https://www.stats.gov.cn/sj/zxfb/\n官方日程或规则：https:
+ //www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html
+URL:https://www.stats.gov.cn/sj/zxfb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-activity-202612@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20261215T020000Z
 SUMMARY:中国｜11 月经济运行数据
 DESCRIPTION:工业生产、社零、固定资产投资和房地产开发数
- 据集中发布。
-URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html
+ 据集中发布。\n\n官方发布：https://www.stats.gov.cn/sj/zxfb/\n
+ 官方日程或规则：https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t2025
+ 1224_1962137.html
+URL:https://www.stats.gov.cn/sj/zxfb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-pmi-202612@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20261231T013000Z
 SUMMARY:中国｜12 月官方 PMI
-DESCRIPTION:制造业及非制造业采购经理指数。
-URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html
+DESCRIPTION:制造业及非制造业采购经理指数。\n\n官方发布
+ ：https://www.stats.gov.cn/sj/zxfb/\n官方日程或规则：https://www.
+ stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html
+URL:https://www.stats.gov.cn/sj/zxfb/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-2026-12@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20261209T190000Z
 SUMMARY:美国｜FOMC 利率决议
 DESCRIPTION:关注政策声明与利率路径。美东 14:30 举行记者
- 会。
+ 会。\n\n官方发布：https://www.federalreserve.gov/monetarypolicy/fom
+ ccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-2027-01@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270127T190000Z
 SUMMARY:美国｜FOMC 利率决议（暂定）
 DESCRIPTION:关注政策声明与利率路径。美联储修订日程，具
- 体时间以后续公告为准。
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
+ 体时间以后续公告为准。\n\n官方发布：https://www.federalres
+ erve.gov/monetarypolicy/fomccalendars.htm\n官方日程或规则：https:/
+ /www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-2027-03@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270317T180000Z
 SUMMARY:美国｜FOMC 利率决议（暂定）
 DESCRIPTION:关注政策声明与利率路径。美联储修订日程，具
- 体时间以后续公告为准。
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
+ 体时间以后续公告为准。\n\n官方发布：https://www.federalres
+ erve.gov/monetarypolicy/fomccalendars.htm\n官方日程或规则：https:/
+ /www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-2027-04@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270428T180000Z
 SUMMARY:美国｜FOMC 利率决议（暂定）
 DESCRIPTION:关注政策声明与利率路径。美联储修订日程，具
- 体时间以后续公告为准。
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
+ 体时间以后续公告为准。\n\n官方发布：https://www.federalres
+ erve.gov/monetarypolicy/fomccalendars.htm\n官方日程或规则：https:/
+ /www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-2027-06@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270609T180000Z
 SUMMARY:美国｜FOMC 利率决议（暂定）
 DESCRIPTION:关注政策声明与利率路径。美联储修订日程，具
- 体时间以后续公告为准。
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
+ 体时间以后续公告为准。\n\n官方发布：https://www.federalres
+ erve.gov/monetarypolicy/fomccalendars.htm\n官方日程或规则：https:/
+ /www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-2027-07@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270728T180000Z
 SUMMARY:美国｜FOMC 利率决议（暂定）
 DESCRIPTION:关注政策声明与利率路径。美联储修订日程，具
- 体时间以后续公告为准。
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
+ 体时间以后续公告为准。\n\n官方发布：https://www.federalres
+ erve.gov/monetarypolicy/fomccalendars.htm\n官方日程或规则：https:/
+ /www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-2027-09@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270915T180000Z
 SUMMARY:美国｜FOMC 利率决议（暂定）
 DESCRIPTION:关注政策声明与利率路径。美联储修订日程，具
- 体时间以后续公告为准。
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
+ 体时间以后续公告为准。\n\n官方发布：https://www.federalres
+ erve.gov/monetarypolicy/fomccalendars.htm\n官方日程或规则：https:/
+ /www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-2027-11@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20271117T190000Z
 SUMMARY:美国｜FOMC 利率决议（暂定）
 DESCRIPTION:关注政策声明与利率路径。美联储修订日程，具
- 体时间以后续公告为准。
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
+ 体时间以后续公告为准。\n\n官方发布：https://www.federalres
+ erve.gov/monetarypolicy/fomccalendars.htm\n官方日程或规则：https:/
+ /www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fed-strategy-202710@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271028
 SUMMARY:美国｜FOMC 货币政策战略会议（暂定）
 DESCRIPTION:美联储将此次会议列为战略讨论。日期为美国当
- 地日期。
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
+ 地日期。\n\n官方发布：https://www.federalreserve.gov/monetarypoli
+ cy/fomccalendars.htm\n官方日程或规则：https://www.federalreserve.g
+ ov/newsevents/pressreleases/monetary20261112a.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2026-12@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20261210T133000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-01@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270113T133000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-02@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270211T133000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-03@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270310T133000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-04@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270413T123000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-05@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270512T123000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-06@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270610T123000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-07@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270714T123000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-08@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270811T123000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-09@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270914T123000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-10@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20271014T123000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-11@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20271110T133000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2027-12@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20271210T133000Z
 SUMMARY:美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
+ //www.bls.gov/schedule/news_release/cpi.htm
+URL:https://www.bls.gov/news.release/cpi.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-01@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270108T133000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-02@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270205T133000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-03@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270305T133000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-04@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270402T123000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-05@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270507T123000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-06@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270604T123000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-07@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270702T123000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-08@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270806T123000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-09@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20270903T123000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-10@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20271008T123000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-11@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20271105T123000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-empsit-2027-12@a-share-macro-calendar
-DTSTAMP:20261207T160000Z
-SEQUENCE:0
+DTSTAMP:20261207T171152Z
+SEQUENCE:1
 DTSTART:20271203T133000Z
 SUMMARY:美国｜非农就业与失业率
-DESCRIPTION:美国劳工统计局发布上月数据。
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
+DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
+ tps://www.bls.gov/news.release/empsit.nr0.htm\n官方日程或规则：htt
+ ps://www.bls.gov/schedule/news_release/empsit.htm
+URL:https://www.bls.gov/news.release/empsit.nr0.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-profit-2026-12-27@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261227T013000Z
+SUMMARY:中国｜规模以上工业企业利润
+DESCRIPTION:关注累计利润增速，以及采矿、制造、公用事业
+ 之间的变化。\n\n官方发布：https://www.stats.gov.cn/sj/zxfb/\n
+ 官方日程或规则：https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t2025
+ 1224_1962137.html
+URL:https://www.stats.gov.cn/sj/zxfb/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-input-2026-12-14@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261214T013000Z
+SUMMARY:中国｜流通领域重要生产资料价格旬报
+DESCRIPTION:比较钢材、有色、化工、煤炭等品种较上一旬的
+ 价格变化。\n\n官方发布：https://www.stats.gov.cn/sj/zxfb/\n官
+ 方日程或规则：https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t2025122
+ 4_1962137.html
+URL:https://www.stats.gov.cn/sj/zxfb/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-input-2026-12-24@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261224T013000Z
+SUMMARY:中国｜流通领域重要生产资料价格旬报
+DESCRIPTION:比较钢材、有色、化工、煤炭等品种较上一旬的
+ 价格变化。\n\n官方发布：https://www.stats.gov.cn/sj/zxfb/\n官
+ 方日程或规则：https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t2025122
+ 4_1962137.html
+URL:https://www.stats.gov.cn/sj/zxfb/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-lpr-2026-12-21@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261221T010000Z
+SUMMARY:中国｜1 年期及 5 年期以上 LPR
+DESCRIPTION:按全国银行间同业拆借中心规则排期，12 月 20 
+ 日为周日。对照两档报价，观察企业和住房贷款的定价
+ 基准。\n\n官方发布：https://www.chinamoney.com.cn/chinese/bklpr/\n
+ 官方日程或规则：https://www.chinamoney.com.cn/chinese/rdgz/2024072
+ 2/2921782.html
+URL:https://www.chinamoney.com.cn/chinese/bklpr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-lpr-2027-01-20@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270120T010000Z
+SUMMARY:中国｜1 年期及 5 年期以上 LPR
+DESCRIPTION:按全国银行间同业拆借中心规则排期，12 月 20 
+ 日为周日。对照两档报价，观察企业和住房贷款的定价
+ 基准。\n\n官方发布：https://www.chinamoney.com.cn/chinese/bklpr/\n
+ 官方日程或规则：https://www.chinamoney.com.cn/chinese/rdgz/2024072
+ 2/2921782.html
+URL:https://www.chinamoney.com.cn/chinese/bklpr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-sse-2026-12-11@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+SUMMARY:A 股｜上证 50、上证 180、科创 50 等指数调样生效
+DESCRIPTION:收市后生效。公告附件可查调入、调出名单；关
+ 注跟踪指数的资金调仓。\n\n官方发布：https://www.sse.com.cn
+ /market/sseindex/diclosure/c/c_20261127_10839235.shtml
+URL:https://www.sse.com.cn/market/sseindex/diclosure/c/c_20261127_10839235.
+ shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-2026-12-23@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+SUMMARY:A 股｜上证 50ETF 期权到期日
+DESCRIPTION:按交易所规则排期。可对照近月合约持仓变化与
+ 标的成交量。\n\n官方发布：https://www.sse.com.cn/lawandrules/ss
+ elawsrules2025/option/c/c_20250611_10781552.shtml
+URL:https://www.sse.com.cn/lawandrules/sselawsrules2025/option/c/c_20250611
+ _10781552.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-fx-2026-12-07@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261207
+SUMMARY:中国｜11 月末外汇储备
+DESCRIPTION:外汇局公布 33\,841 亿美元，较上月末减少 210 亿
+ 美元；解读含汇率折算和资产价格因素。\n\n官方发布：h
+ ttps://www.safe.gov.cn/safe/2026/1207/28214.html
+URL:https://www.safe.gov.cn/safe/2026/1207/28214.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-chip-2026-12-10@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261210T053000Z
+SUMMARY:半导体｜台积电月度营收
+DESCRIPTION:发布上月合并营收。可对照同比和环比观察晶圆
+ 代工需求。\n\n官方发布：https://investor.tsmc.com/english/monthl
+ y-revenue/2026\n官方日程或规则：https://investor.tsmc.com/schinese
+ /financial-calendar
+URL:https://investor.tsmc.com/english/monthly-revenue/2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-chip-2027-01-08@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270108T053000Z
+SUMMARY:半导体｜台积电月度营收
+DESCRIPTION:发布上月合并营收。可对照同比和环比观察晶圆
+ 代工需求。\n\n官方发布：https://investor.tsmc.com/english/monthl
+ y-revenue/2026\n官方日程或规则：https://investor.tsmc.com/schinese
+ /financial-calendar
+URL:https://investor.tsmc.com/english/monthly-revenue/2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-2026-12-18@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+SUMMARY:日本｜央行货币政策决定
+DESCRIPTION:会议最后一日，会后公布决定，具体时刻未定。
+ 关注日元和日本国债收益率。\n\n官方发布：https://www.boj.
+ or.jp/en/mopo/mpmsche_minu/
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-2027-01-22@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+SUMMARY:日本｜央行货币政策决定
+DESCRIPTION:会议最后一日，会后公布决定，具体时刻未定。
+ 关注日元和日本国债收益率。\n\n官方发布：https://www.boj.
+ or.jp/en/mopo/mpmsche_minu/
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-2027-03-18@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+SUMMARY:日本｜央行货币政策决定
+DESCRIPTION:会议最后一日，会后公布决定，具体时刻未定。
+ 关注日元和日本国债收益率。\n\n官方发布：https://www.boj.
+ or.jp/en/mopo/mpmsche_minu/
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-2027-04-28@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+SUMMARY:日本｜央行货币政策决定
+DESCRIPTION:会议最后一日，会后公布决定，具体时刻未定。
+ 关注日元和日本国债收益率。\n\n官方发布：https://www.boj.
+ or.jp/en/mopo/mpmsche_minu/
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-2027-06-11@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270611
+SUMMARY:日本｜央行货币政策决定
+DESCRIPTION:会议最后一日，会后公布决定，具体时刻未定。
+ 关注日元和日本国债收益率。\n\n官方发布：https://www.boj.
+ or.jp/en/mopo/mpmsche_minu/
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-2027-07-22@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270722
+SUMMARY:日本｜央行货币政策决定
+DESCRIPTION:会议最后一日，会后公布决定，具体时刻未定。
+ 关注日元和日本国债收益率。\n\n官方发布：https://www.boj.
+ or.jp/en/mopo/mpmsche_minu/
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-2027-09-22@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270922
+SUMMARY:日本｜央行货币政策决定
+DESCRIPTION:会议最后一日，会后公布决定，具体时刻未定。
+ 关注日元和日本国债收益率。\n\n官方发布：https://www.boj.
+ or.jp/en/mopo/mpmsche_minu/
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-2027-10-29@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271029
+SUMMARY:日本｜央行货币政策决定
+DESCRIPTION:会议最后一日，会后公布决定，具体时刻未定。
+ 关注日元和日本国债收益率。\n\n官方发布：https://www.boj.
+ or.jp/en/mopo/mpmsche_minu/
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-2027-12-17@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271217
+SUMMARY:日本｜央行货币政策决定
+DESCRIPTION:会议最后一日，会后公布决定，具体时刻未定。
+ 关注日元和日本国债收益率。\n\n官方发布：https://www.boj.
+ or.jp/en/mopo/mpmsche_minu/
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-2026-12-17@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261217T131500Z
+SUMMARY:欧元区｜欧洲央行利率决议
+DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
+ 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
+ mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
+ /press/calendars/mgcgc/html/index.en.html
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-2027-02-04@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270204T131500Z
+SUMMARY:欧元区｜欧洲央行利率决议
+DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
+ 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
+ mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
+ /press/calendars/mgcgc/html/index.en.html
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-2027-03-18@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270318T131500Z
+SUMMARY:欧元区｜欧洲央行利率决议
+DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
+ 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
+ mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
+ /press/calendars/mgcgc/html/index.en.html
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-2027-04-29@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270429T121500Z
+SUMMARY:欧元区｜欧洲央行利率决议
+DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
+ 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
+ mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
+ /press/calendars/mgcgc/html/index.en.html
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-2027-06-10@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270610T121500Z
+SUMMARY:欧元区｜欧洲央行利率决议
+DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
+ 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
+ mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
+ /press/calendars/mgcgc/html/index.en.html
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-2027-07-22@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270722T121500Z
+SUMMARY:欧元区｜欧洲央行利率决议
+DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
+ 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
+ mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
+ /press/calendars/mgcgc/html/index.en.html
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-2027-09-09@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270909T121500Z
+SUMMARY:欧元区｜欧洲央行利率决议
+DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
+ 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
+ mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
+ /press/calendars/mgcgc/html/index.en.html
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-2027-10-28@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271028T121500Z
+SUMMARY:欧元区｜欧洲央行利率决议
+DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
+ 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
+ mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
+ /press/calendars/mgcgc/html/index.en.html
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-2027-12-16@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271216T131500Z
+SUMMARY:欧元区｜欧洲央行利率决议
+DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
+ 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
+ mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
+ /press/calendars/mgcgc/html/index.en.html
+URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2026-12-23@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261223T133000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2026-12-23@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261223T133000Z
+SUMMARY:美国｜实际 GDP（第三次估计）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-01-28@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270128T133000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-02-25@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270225T133000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-03-31@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270331T123000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-04-29@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270429T123000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-05-27@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270527T123000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-06-25@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270625T123000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-07-29@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270729T123000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-08-25@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270825T123000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-09-30@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270930T123000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-10-28@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271028T123000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-11-24@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271124T133000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-pce-2027-12-22@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271222T133000Z
+SUMMARY:美国｜PCE 通胀与个人收支
+DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
+ 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
+ sumption-expenditures-price-index\n官方日程或规则：https://www.bea
+ .gov/news/schedule/next-year
+URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-01-28@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270128T133000Z
+SUMMARY:美国｜实际 GDP（初值）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-02-25@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270225T133000Z
+SUMMARY:美国｜实际 GDP（第二次估计）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-03-31@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270331T123000Z
+SUMMARY:美国｜实际 GDP（第三次估计）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-04-29@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270429T123000Z
+SUMMARY:美国｜实际 GDP（初值）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-05-27@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270527T123000Z
+SUMMARY:美国｜实际 GDP（第二次估计）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-06-25@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270625T123000Z
+SUMMARY:美国｜实际 GDP（第三次估计）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-07-29@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270729T123000Z
+SUMMARY:美国｜实际 GDP（初值）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-08-25@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270825T123000Z
+SUMMARY:美国｜实际 GDP（第二次估计）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-09-30@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270930T123000Z
+SUMMARY:美国｜实际 GDP（第三次估计）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-10-28@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271028T123000Z
+SUMMARY:美国｜实际 GDP（初值）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-11-24@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271124T133000Z
+SUMMARY:美国｜实际 GDP（第二次估计）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-2027-12-22@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271222T133000Z
+SUMMARY:美国｜实际 GDP（第三次估计）
+DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
+ \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
+ 官方日程或规则：https://www.bea.gov/news/schedule/next-year
+URL:https://www.bea.gov/data/gdp/gross-domestic-product
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-01-07@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270107T133000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-02-04@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270204T133000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-03-09@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270309T133000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-04-06@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270406T123000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-05-05@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270505T123000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-06-09@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270609T123000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-07-07@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270707T123000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-08-05@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270805T123000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-09-08@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20270908T123000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-10-06@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271006T123000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-11-04@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271104T123000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-trade-2027-12-07@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20271207T133000Z
+SUMMARY:美国｜国际货物与服务贸易
+DESCRIPTION:对照进口、出口与商品类别，观察外需变化。\n\
+ n官方发布：https://www.bea.gov/data/intl-trade-investment/internation
+ al-trade-goods-and-services\n官方日程或规则：https://www.bea.gov/n
+ ews/schedule/next-year
+URL:https://www.bea.gov/data/intl-trade-investment/international-trade-good
+ s-and-services
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-oil-2026-12-09@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261209T153000Z
+SUMMARY:能源｜EIA 美国原油与成品油库存
+DESCRIPTION:关注商业原油、汽油、馏分油库存及炼厂开工率
+ 。\n\n官方发布：https://www.eia.gov/petroleum/supply/weekly/\n官方
+ 日程或规则：https://www.eia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-oil-2026-12-16@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261216T153000Z
+SUMMARY:能源｜EIA 美国原油与成品油库存
+DESCRIPTION:关注商业原油、汽油、馏分油库存及炼厂开工率
+ 。\n\n官方发布：https://www.eia.gov/petroleum/supply/weekly/\n官方
+ 日程或规则：https://www.eia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-oil-2026-12-23@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261223T153000Z
+SUMMARY:能源｜EIA 美国原油与成品油库存
+DESCRIPTION:关注商业原油、汽油、馏分油库存及炼厂开工率
+ 。\n\n官方发布：https://www.eia.gov/petroleum/supply/weekly/\n官方
+ 日程或规则：https://www.eia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-oil-2026-12-30@a-share-macro-calendar
+DTSTAMP:20261207T171152Z
+SEQUENCE:0
+DTSTART:20261230T153000Z
+SUMMARY:能源｜EIA 美国原油与成品油库存
+DESCRIPTION:关注商业原油、汽油、馏分油库存及炼厂开工率
+ 。\n\n官方发布：https://www.eia.gov/petroleum/supply/weekly/\n官方
+ 日程或规则：https://www.eia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
