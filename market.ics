@@ -1790,18 +1790,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-oil-2026-12-09@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261209T174636Z
+SEQUENCE:2
 DTSTART:20261209T153000Z
-SUMMARY:[B] 商品供需｜能源｜EIA 美国原油与成品油库存
-DESCRIPTION:关注商业原油、汽油、馏分油库存及炼厂开工率
- 。\n\n官方发布：https://www.eia.gov/petroleum/supply/weekly/\n官方
- 日程或规则：https://www.eia.gov/petroleum/supply/weekly/schedule.php
- \n\n地区｜美国　分类｜商品供需\n影响范围｜能源、材
- 料、下游制造\n传导｜价格及库存变化影响产业链成本与
- 利润分配\n双向情景｜供应趋紧可能改善上游定价；供应
- 宽松可能缓解下游成本。\n时间｜按官方发布日程或规则
- \n最后核验｜2026-12-09
+SUMMARY:[B][中性] 商品供需｜能源｜EIA 美国原油与成品油库
+ 存
+DESCRIPTION:A股整体｜中性。美国截至12月4日当周商业原油
+ 库存（不含战略储备）增加240万桶至4.246亿桶，路透调查
+ 预期增加130万桶。汽油和馏分油库存分别增加440万桶和59
+ 0万桶。累库幅度超预期，对上游油价形成压力，航空等
+ 用油行业可能受益；单周美国库存对A股整体的直接影响
+ 有限。\n当期官方来源｜https://ir.eia.gov/wpsr/summary.txt （滚
+ 动更新）\n当期数据与调查存档｜https://www.reuters.com/busine
+ ss/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/\n研
+ 判日期｜2026-12-10\n\n关注商业原油、汽油、馏分油库存及
+ 炼厂开工率。\n\n官方发布：https://www.eia.gov/petroleum/supply/
+ weekly/\n官方日程或规则：https://www.eia.gov/petroleum/supply/week
+ ly/schedule.php\n\n地区｜美国　分类｜商品供需\n影响范围
+ ｜能源、材料、下游制造\n传导｜价格及库存变化影响产
+ 业链成本与利润分配\n双向情景｜供应趋紧可能改善上游
+ 定价；供应宽松可能缓解下游成本。\n时间｜按官方发布
+ 日程或规则\n最后核验｜2026-12-10
 URL:https://www.eia.gov/petroleum/supply/weekly/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3561,6 +3570,240 @@ DESCRIPTION:地区｜中国　分类｜指数调样\n影响范围｜A股大
  y-review-q4-2026
 URL:https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/f
  tse-china-index-series-quarterly-review-q4-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bok-rate-20270114@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:[B] 央行决议｜韩国｜韩国银行货币政策方向会议
+DESCRIPTION:地区｜韩国\n分类｜央行决议\n影响范围｜亚洲
+ 汇率、出口竞争行业\n传导｜利率路径影响韩元和区域资
+ 金定价\n双向情景｜宽松可能支撑区域需求，也可能通过
+ 韩元走弱加大出口价格竞争；紧缩则可能压低需求。\n官
+ 方来源｜https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=20126
+ 3&nttId=11066075\n时间｜主办方已公布当地日期，按全天记
+ 录\n最后核验｜2026-12-10
+URL:https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201263&nttId=1
+ 1066075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bok-rate-20270225@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:[B] 央行决议｜韩国｜韩国银行货币政策方向会议
+DESCRIPTION:地区｜韩国\n分类｜央行决议\n影响范围｜亚洲
+ 汇率、出口竞争行业\n传导｜利率路径影响韩元和区域资
+ 金定价\n双向情景｜宽松可能支撑区域需求，也可能通过
+ 韩元走弱加大出口价格竞争；紧缩则可能压低需求。\n官
+ 方来源｜https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=20126
+ 3&nttId=11066075\n时间｜主办方已公布当地日期，按全天记
+ 录\n最后核验｜2026-12-10
+URL:https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201263&nttId=1
+ 1066075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bok-rate-20270409@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:[B] 央行决议｜韩国｜韩国银行货币政策方向会议
+DESCRIPTION:地区｜韩国\n分类｜央行决议\n影响范围｜亚洲
+ 汇率、出口竞争行业\n传导｜利率路径影响韩元和区域资
+ 金定价\n双向情景｜宽松可能支撑区域需求，也可能通过
+ 韩元走弱加大出口价格竞争；紧缩则可能压低需求。\n官
+ 方来源｜https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=20126
+ 3&nttId=11066075\n时间｜主办方已公布当地日期，按全天记
+ 录\n最后核验｜2026-12-10
+URL:https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201263&nttId=1
+ 1066075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bok-rate-20270527@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:[B] 央行决议｜韩国｜韩国银行货币政策方向会议
+DESCRIPTION:地区｜韩国\n分类｜央行决议\n影响范围｜亚洲
+ 汇率、出口竞争行业\n传导｜利率路径影响韩元和区域资
+ 金定价\n双向情景｜宽松可能支撑区域需求，也可能通过
+ 韩元走弱加大出口价格竞争；紧缩则可能压低需求。\n官
+ 方来源｜https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=20126
+ 3&nttId=11066075\n时间｜主办方已公布当地日期，按全天记
+ 录\n最后核验｜2026-12-10
+URL:https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201263&nttId=1
+ 1066075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bok-rate-20270715@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:[B] 央行决议｜韩国｜韩国银行货币政策方向会议
+DESCRIPTION:地区｜韩国\n分类｜央行决议\n影响范围｜亚洲
+ 汇率、出口竞争行业\n传导｜利率路径影响韩元和区域资
+ 金定价\n双向情景｜宽松可能支撑区域需求，也可能通过
+ 韩元走弱加大出口价格竞争；紧缩则可能压低需求。\n官
+ 方来源｜https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=20126
+ 3&nttId=11066075\n时间｜主办方已公布当地日期，按全天记
+ 录\n最后核验｜2026-12-10
+URL:https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201263&nttId=1
+ 1066075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bok-rate-20270826@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:[B] 央行决议｜韩国｜韩国银行货币政策方向会议
+DESCRIPTION:地区｜韩国\n分类｜央行决议\n影响范围｜亚洲
+ 汇率、出口竞争行业\n传导｜利率路径影响韩元和区域资
+ 金定价\n双向情景｜宽松可能支撑区域需求，也可能通过
+ 韩元走弱加大出口价格竞争；紧缩则可能压低需求。\n官
+ 方来源｜https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=20126
+ 3&nttId=11066075\n时间｜主办方已公布当地日期，按全天记
+ 录\n最后核验｜2026-12-10
+URL:https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201263&nttId=1
+ 1066075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bok-rate-20271015@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:[B] 央行决议｜韩国｜韩国银行货币政策方向会议
+DESCRIPTION:地区｜韩国\n分类｜央行决议\n影响范围｜亚洲
+ 汇率、出口竞争行业\n传导｜利率路径影响韩元和区域资
+ 金定价\n双向情景｜宽松可能支撑区域需求，也可能通过
+ 韩元走弱加大出口价格竞争；紧缩则可能压低需求。\n官
+ 方来源｜https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=20126
+ 3&nttId=11066075\n时间｜主办方已公布当地日期，按全天记
+ 录\n最后核验｜2026-12-10
+URL:https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201263&nttId=1
+ 1066075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bok-rate-20271125@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:[B] 央行决议｜韩国｜韩国银行货币政策方向会议
+DESCRIPTION:地区｜韩国\n分类｜央行决议\n影响范围｜亚洲
+ 汇率、出口竞争行业\n传导｜利率路径影响韩元和区域资
+ 金定价\n双向情景｜宽松可能支撑区域需求，也可能通过
+ 韩元走弱加大出口价格竞争；紧缩则可能压低需求。\n官
+ 方来源｜https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=20126
+ 3&nttId=11066075\n时间｜主办方已公布当地日期，按全天记
+ 录\n最后核验｜2026-12-10
+URL:https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201263&nttId=1
+ 1066075
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asml-20270127@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:[B] 公司财报｜荷兰｜ASML 2026年第四季度及全年业绩
+DESCRIPTION:地区｜荷兰\n分类｜公司财报\n影响范围｜半导
+ 体设备、材料与晶圆制造\n传导｜设备需求和管理层展望
+ 影响全球晶圆厂资本开支预期\n双向情景｜需求走强可能
+ 支撑设备链，扩产延后可能压低订单预期。\n官方来源｜
+ https://ourbrand.asml.com/asset/468514ab-2a25-42be-a284-1560ebebcb6a/Statu
+ tory-Interim-Report-2026.pd#page=25\n时间｜主办方已公布当地日
+ 期，按全天记录\n最后核验｜2026-12-10
+URL:https://ourbrand.asml.com/asset/468514ab-2a25-42be-a284-1560ebebcb6a/St
+ atutory-Interim-Report-2026.pd#page=25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asml-20270428@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:[B] 公司财报｜荷兰｜ASML 2027年第一季度业绩
+DESCRIPTION:地区｜荷兰\n分类｜公司财报\n影响范围｜半导
+ 体设备、材料与晶圆制造\n传导｜设备需求和管理层展望
+ 影响全球晶圆厂资本开支预期\n双向情景｜需求走强可能
+ 支撑设备链，扩产延后可能压低订单预期。\n官方来源｜
+ https://ourbrand.asml.com/asset/468514ab-2a25-42be-a284-1560ebebcb6a/Statu
+ tory-Interim-Report-2026.pd#page=25\n时间｜主办方已公布当地日
+ 期，按全天记录\n最后核验｜2026-12-10
+URL:https://ourbrand.asml.com/asset/468514ab-2a25-42be-a284-1560ebebcb6a/St
+ atutory-Interim-Report-2026.pd#page=25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asml-20270610@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:[B] 企业战略｜荷兰｜ASML 资本市场日
+DESCRIPTION:地区｜荷兰\n分类｜企业战略\n影响范围｜半导
+ 体设备、材料与晶圆制造\n传导｜设备需求和管理层展望
+ 影响全球晶圆厂资本开支预期\n双向情景｜需求走强可能
+ 支撑设备链，扩产延后可能压低订单预期。\n官方来源｜
+ https://ourbrand.asml.com/asset/468514ab-2a25-42be-a284-1560ebebcb6a/Statu
+ tory-Interim-Report-2026.pd#page=25\n时间｜主办方已公布当地日
+ 期，按全天记录\n最后核验｜2026-12-10
+URL:https://ourbrand.asml.com/asset/468514ab-2a25-42be-a284-1560ebebcb6a/St
+ atutory-Interim-Report-2026.pd#page=25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:computex-2027@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:[B] 产业大会｜中国台湾｜台北国际电脑展（COMPUTEX
+ ）
+DESCRIPTION:地区｜中国台湾\n分类｜产业大会\n影响范围｜
+ 服务器、计算芯片、散热与高速互连\n传导｜厂商展示与
+ 量产计划提供算力供应链需求线索\n双向情景｜量产订单
+ 可支撑供应链预期，产品落地延后可能削弱预期。\n官方
+ 来源｜https://www.computextaipei.com.tw/en/media/85CFC9452F48279C/info.
+ html?cr=4\n时间｜主办方已公布当地日期，按全天记录\n最
+ 后核验｜2026-12-10
+URL:https://www.computextaipei.com.tw/en/media/85CFC9452F48279C/info.html?c
+ r=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asco-2027@a-share-macro-calendar
+DTSTAMP:20261209T174636Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270609
+SUMMARY:[B] 医药大会｜美国｜美国临床肿瘤学会年会（ASCO
+ ）
+DESCRIPTION:地区｜美国\n分类｜医药大会\n影响范围｜创新
+ 药、肿瘤药出海及授权合作\n传导｜临床读出影响疗效比
+ 较和商业化预期\n双向情景｜有临床意义的获益可能提升
+ 授权预期，安全性问题或疗效落后可能压低估值。\n官方
+ 来源｜https://www.asco.org/annual-meeting/\n时间｜主办方已公布
+ 当地日期，按全天记录\n最后核验｜2026-12-10
+URL:https://www.asco.org/annual-meeting/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
