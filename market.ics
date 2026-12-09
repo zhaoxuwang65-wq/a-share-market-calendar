@@ -6,37 +6,50 @@ X-WR-CALNAME:A 股重大事件
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:politburo-2026-dec@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:2
+DTSTAMP:20261209T054335Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:[S] 政策会议｜中国｜中央政治局会议：研究 2027 年
- 经济工作
-DESCRIPTION:新华社于会议当日发布通稿。\n\n官方发布：https
- ://www.chinapeace.gov.cn/chinapeace/c100007/2026-12/07/content_12865813.sh
- tml\n\n地区｜中国　分类｜政策会议\n影响范围｜A股大盘
- 及政策相关行业\n传导｜政策部署改变财政支出、信贷和
- 需求预期\n双向情景｜力度超预期可能改善盈利预期；落
- 实较慢可能延后需求修复。\n时间｜已核实日期，按全天
- 记录\n最后核验｜2026-12-08
-URL:https://www.chinapeace.gov.cn/chinapeace/c100007/2026-12/07/content_128
- 65813.shtml
+SUMMARY:[S][利好] 政策会议｜中国｜中央政治局会议：研究 
+ 2027 年经济工作
+DESCRIPTION:A股整体｜利好（公布后定性研判）\n会议将扩大
+ 内需和就业优先摆在突出位置，积极宏观政策方向对A股
+ 政策预期构成支撑。受益更直接的是内需相关行业，实
+ 际盈利改善仍取决于措施规模与落地进度。\n当期来源：
+ https://www3.xinhuanet.com/politics/20261207/926182fb39e54137b7fe30bed5f37
+ 653/c.html\n研判日期｜2026-12-09\n\n新华社于会议当日发布通
+ 稿。\n\n官方发布：https://www.chinapeace.gov.cn/chinapeace/c100007/
+ 2026-12/07/content_12865813.shtml\n\n地区｜中国　分类｜政策会
+ 议\n影响范围｜A股大盘及政策相关行业\n传导｜政策部署
+ 改变财政支出、信贷和需求预期\n双向情景｜力度超预期
+ 可能改善盈利预期；落实较慢可能延后需求修复。\n时间
+ ｜已核实日期，按全天记录\n最后核验｜2026-12-08
+URL:https://www3.xinhuanet.com/politics/20261207/926182fb39e54137b7fe30bed5
+ f37653/c.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-prices-202612@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:2
+DTSTAMP:20261209T054335Z
+SEQUENCE:3
 DTSTART:20261209T013000Z
-SUMMARY:[A] 通胀｜中国｜11 月 CPI、PPI
-DESCRIPTION:观察居民消费价格与工业品出厂价格。\n\n官方
- 发布：https://www.stats.gov.cn/sj/zxfb/\n官方日程或规则：https:
- //www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n地区｜
- 中国　分类｜通胀\n影响范围｜利率、消费、权益估值\n
- 传导｜通胀及其结构影响实际购买力和政策预期\n双向情
- 景｜温和降温可缓解成本；需求过弱也可能压低收入。\n
- 时间｜按官方发布日程或规则\n最后核验｜2026-12-08
-URL:https://www.stats.gov.cn/sj/zxfb/
+SUMMARY:[A][中性] 通胀｜中国｜11 月 CPI、PPI
+DESCRIPTION:A股整体｜中性（公布后定性研判）\n11月CPI同比
+ 上涨0.6%，符合路透调查预期；核心CPI同比上涨0.8%，与前
+ 月相同。PPI同比上涨5.3%，略高于预期5.2%，环比下降0.3%
+ 。整体预期差较小，对A股宽基方向判断为中性。成本回
+ 落有助部分下游企业，上游定价仍要分行业看。\n当期来
+ 源：https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html\n
+ 补充来源：https://www.reuters.com/markets/europe/chinas-producer-pric
+ e-inflation-eases-november-2026-12-09/\n研判日期｜2026-12-09\n\n观
+ 察居民消费价格与工业品出厂价格。\n\n官方发布：https:/
+ /www.stats.gov.cn/sj/zxfb/\n官方日程或规则：https://www.stats.gov.
+ cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n地区｜中国　分类
+ ｜通胀\n影响范围｜利率、消费、权益估值\n传导｜通胀
+ 及其结构影响实际购买力和政策预期\n双向情景｜温和降
+ 温可缓解成本；需求过弱也可能压低收入。\n时间｜按官
+ 方发布日程或规则\n最后核验｜2026-12-08
+URL:https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -771,18 +784,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-fx-2026-12-07@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261209T054335Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:[B] 外汇储备｜中国｜11 月末外汇储备
-DESCRIPTION:外汇局公布 33\,841 亿美元，较上月末减少 210 亿
- 美元；解读含汇率折算和资产价格因素。\n\n官方发布：h
- ttps://www.safe.gov.cn/safe/2026/1207/28214.html\n\n地区｜中国　分
- 类｜外汇储备\n影响范围｜人民币、跨境资金\n传导｜储
- 备余额受估值和跨境收支共同影响\n双向情景｜估值或流
- 入可推高储备；估值损失或流出可压低储备。\n时间｜已
- 核实日期，按全天记录\n最后核验｜2026-12-09
+SUMMARY:[B][中性] 外汇储备｜中国｜11 月末外汇储备
+DESCRIPTION:A股整体｜中性（公布后定性研判）\n11月末外储3
+ 3841亿美元，环比下降0.62%。余额包含汇率折算与资产估
+ 值变化，单月降幅不足以判定资本流出或A股流动性收紧
+ 。\n研判日期｜2026-12-09\n\n外汇局公布 33\,841 亿美元，较
+ 上月末减少 210 亿美元；解读含汇率折算和资产价格因素
+ 。\n\n官方发布：https://www.safe.gov.cn/safe/2026/1207/28214.html\n\
+ n地区｜中国　分类｜外汇储备\n影响范围｜人民币、跨
+ 境资金\n传导｜储备余额受估值和跨境收支共同影响\n双
+ 向情景｜估值或流入可推高储备；估值损失或流出可压
+ 低储备。\n时间｜已核实日期，按全天记录\n最后核验｜2
+ 026-12-09
 URL:https://www.safe.gov.cn/safe/2026/1207/28214.html
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1841,50 +1858,68 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-customs-20261208@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261209T054335Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:[A] 外贸｜中国｜11月及前11个月进出口数据
-DESCRIPTION:地区｜中国　分类｜外贸\n影响范围｜制造业出
- 口链、航运\n传导｜货物进出口反映海外需求和国内补库
- \n双向情景｜出口改善可能支持排产；需求减弱可能压低
- 运量。\n时间｜已核实日期，按全天记录\n最后核验｜2026
- -12-09\n2026年1—11月进出口总值49.8万亿元人民币，同比增
- 长20.8%。当天新华社发布快报，按海关公布日记录。\n官
- 方来源：https://www.xinhuanet.com/fortune/20261208/261367518e7048bd880
- 02a4ef59ffcdb/c.html
+SUMMARY:[A][中性] 外贸｜中国｜11月及前11个月进出口数据
+DESCRIPTION:A股整体｜中性（公布后定性研判）\n美元口径下
+ 11月出口同比增长30.2%，路透调查预期30.5%；进口同比增
+ 长41.8%，预期40%。出口保持较快增长，对出口链基本面有
+ 支撑，但出口增速已大致计入预期，对A股整体的新增信
+ 号有限。\n当期来源：https://www.xinhuanet.com/fortune/20261208/26
+ 1367518e7048bd88002a4ef59ffcdb/c.html\n补充来源：https://www.investin
+ g.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-
+ hits-116-trillion-5072368\n研判日期｜2026-12-09\n\n地区｜中国　
+ 分类｜外贸\n影响范围｜制造业出口链、航运\n传导｜货
+ 物进出口反映海外需求和国内补库\n双向情景｜出口改善
+ 可能支持排产；需求减弱可能压低运量。\n时间｜已核实
+ 日期，按全天记录\n最后核验｜2026-12-09\n2026年1—11月进
+ 出口总值49.8万亿元人民币，同比增长20.8%。当天新华社
+ 发布快报，按海关公布日记录。\n官方来源：https://www.xin
+ huanet.com/fortune/20261208/261367518e7048bd88002a4ef59ffcdb/c.html
 URL:https://www.xinhuanet.com/fortune/20261208/261367518e7048bd88002a4ef59f
  fcdb/c.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-repo-notice-20261203@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261209T054335Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:[A] 央行流动性｜中国｜8000亿元买断式逆回购操作
- 公告
-DESCRIPTION:地区｜中国　分类｜央行流动性\n影响范围｜银
- 行间市场、利率债\n传导｜净投放取决于新作与当期到期
- 量之差\n双向情景｜加量续作可缓解资金压力；到期时若
- 续作不足，资金面可能收紧。\n时间｜已核实日期，按全
- 天记录\n最后核验｜2026-12-09\n原公告金额8000亿元，期限91
- 天；到期日遇节假日顺延。\n官方来源：https://www1.xinhuane
- t.com/20261203/736941e82782451e8d410d388098e5cd/c.html
+SUMMARY:[A][利好] 央行流动性｜中国｜8000亿元买断式逆回购
+ 操作公告
+DESCRIPTION:A股整体｜利好（公布后定性研判）\n公告安排800
+ 0亿元3个月期买断式逆回购，较同期限当月到期量多3000
+ 亿元。对跨年银行间流动性有支撑，向权益估值的传导
+ 较间接。\n研判日期｜2026-12-09\n\n地区｜中国　分类｜央
+ 行流动性\n影响范围｜银行间市场、利率债\n传导｜净投
+ 放取决于新作与当期到期量之差\n双向情景｜加量续作可
+ 缓解资金压力；到期时若续作不足，资金面可能收紧。\n
+ 时间｜已核实日期，按全天记录\n最后核验｜2026-12-09\n原
+ 公告金额8000亿元，期限91天；到期日遇节假日顺延。\n官
+ 方来源：https://www1.xinhuanet.com/20261203/736941e82782451e8d410d3880
+ 98e5cd/c.html
 URL:https://www1.xinhuanet.com/20261203/736941e82782451e8d410d388098e5cd/c.
  html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-repo-op-20261204@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261209T054335Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:[A] 央行流动性｜中国｜3个月期买断式逆回购操作
-DESCRIPTION:地区｜中国　分类｜央行流动性\n影响范围｜银
+SUMMARY:[A][中性] 央行流动性｜中国｜3个月期买断式逆回购
+ 操作
+DESCRIPTION:A股整体｜中性（公布后定性研判）\n8000亿元操
+ 作按此前公告实施。流动性作用偏正面，实施日按相对12
+ 月3日公告的新增信息评为中性，避免对同一笔资金重复
+ 计入利好。\n当期来源：https://www1.xinhuanet.com/20261203/736941
+ e82782451e8d410d388098e5cd/c.html\n补充来源：https://www.cnsonews.com
+ .cn/bank/20261204/2815632a2d3adc4ba0998f54d964ab4b.html\n研判日期｜20
+ 26-12-09\n\n地区｜中国　分类｜央行流动性\n影响范围｜银
  行间市场、利率债\n传导｜净投放取决于新作与当期到期
  量之差\n双向情景｜加量续作可缓解资金压力；到期时若
  续作不足，资金面可能收紧。\n时间｜已核实日期，按全
@@ -1915,17 +1950,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-nhsa-20261114@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261209T054335Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:[A] 医保政策｜中国｜2026版医保药品目录通知发布
-DESCRIPTION:地区｜中国　分类｜医保政策\n影响范围｜创新
- 药、医药商业、医院\n传导｜支付范围与支付标准改变患
- 者可及性及企业收入结构\n双向情景｜新增覆盖可能带动
- 放量；价格让步可能抵消部分增量。\n时间｜已核实日期
- ，按全天记录\n最后核验｜2026-12-09\n官方来源：https://www.
- nhsa.gov.cn/art/2026/11/14/art_104_23384.html
+SUMMARY:[A][中性] 医保政策｜中国｜2026版医保药品目录通知
+ 发布
+DESCRIPTION:A股整体｜中性（公布后定性研判）\n对A股大盘
+ 影响集中在医药板块。纳入品种可能因支付覆盖扩大而
+ 放量；降价幅度和医院准入进度会影响利润兑现，企业
+ 间影响分化。\n研判日期｜2026-12-09\n\n地区｜中国　分类
+ ｜医保政策\n影响范围｜创新药、医药商业、医院\n传导
+ ｜支付范围与支付标准改变患者可及性及企业收入结构\n
+ 双向情景｜新增覆盖可能带动放量；价格让步可能抵消
+ 部分增量。\n时间｜已核实日期，按全天记录\n最后核验
+ ｜2026-12-09\n官方来源：https://www.nhsa.gov.cn/art/2026/11/14/art_1
+ 04_23384.html
 URL:https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
 TRANSP:TRANSPARENT
 END:VEVENT
