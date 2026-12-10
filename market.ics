@@ -3823,4 +3823,47 @@ DESCRIPTION:地区｜美国\n分类｜医药大会\n影响范围｜创新
 URL:https://www.asco.org/annual-meeting/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:ascend-oss-2026@a-share-macro-calendar
+DTSTAMP:20261210T003748Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[B] 产业大会｜华为昇腾｜2026昇腾开源软件大会
+LOCATION:北京中关村国际创新中心
+DESCRIPTION:地区｜中国北京\n分类｜产业大会\n影响范围｜
+ 国产AI基础软件、模型适配与推理服务。关注拟发布的《
+ 开放智算生态发展报告》及开发者实践。\n传导与双向情
+ 景｜模型适配和实际部署可降低迁移成本；若仅有演示
+ ，商业化影响仍待观察。\n时间｜大会日期已核实，未直
+ 接核实主办方全场起止时刻，按全天记录。\n大会报名页
+ ｜https://www.huodongxing.com/event/4889022305700\n日期由北京国际
+ 科技创新中心网站确认：https://www.ncsti.gov.cn/kjdt/xwjj/202612
+ /t20261209_268351.html\n公开议程列主论坛09:30开场（北京时间
+ ）：https://aieventnow.com/e/b9cbdee83f/\n最后核验｜2026-12-10
+URL:https://www.huodongxing.com/event/4889022305700
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:haic-2026@a-share-macro-calendar
+DTSTAMP:20261210T003748Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[B] 产业大会｜光合组织2026人工智能创新大会（海
+ 光信息生态）
+LOCATION:北京国家会议中心
+DESCRIPTION:地区｜中国北京\n分类｜产业大会\n影响范围｜
+ 国产算力芯片、服务器、集群互联与散热。关注现场系
+ 统展示及伙伴部署情况。\n传导与双向情景｜可复核的性
+ 能和客户部署有助于验证需求；若缺少交付细节，订单
+ 影响仍待观察。具体芯片型号待正式披露。\n时间｜大会
+ 日期已核实，未直接核实主办方全场起止时刻，按全天
+ 记录。\n大会报名页｜https://event.hieco.com.cn/event/9217749\n公
+ 司回应报道：https://finance.eastmoney.com/a/202612083950118217.html\
+ n会址及展区资料：https://aieventnow.com/e/db5a052848/\n最后核
+ 验｜2026-12-10
+URL:https://event.hieco.com.cn/event/9217749
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
