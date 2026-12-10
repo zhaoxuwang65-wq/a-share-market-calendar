@@ -268,18 +268,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-2026-12@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:2
+DTSTAMP:20261210T171754Z
+SEQUENCE:3
 DTSTART:20261210T133000Z
-SUMMARY:[A] 通胀｜美国｜CPI
-DESCRIPTION:美国劳工统计局发布上月数据。\n\n官方发布：ht
- tps://www.bls.gov/news.release/cpi.nr0.htm\n官方日程或规则：https:
- //www.bls.gov/schedule/news_release/cpi.htm\n\n地区｜美国　分类｜
- 通胀\n影响范围｜利率、消费、权益估值\n传导｜通胀及
- 其结构影响实际购买力和政策预期\n双向情景｜温和降温
- 可缓解成本；需求过弱也可能压低收入。\n时间｜按官方
- 发布日程或规则\n最后核验｜2026-12-09
-URL:https://www.bls.gov/news.release/cpi.nr0.htm
+SUMMARY:[A][中性] 通胀｜美国｜11月CPI与核心CPI
+DESCRIPTION:A股整体短期增量｜中性。美国11月CPI季调环比下
+ 降0.1%，10月上涨0.4%，与路透调查预期一致；同比上涨3.7%
+ 。核心CPI环比上涨0.2%（10月0.3%），同比上涨2.9%。汽油降
+ 价是整体回落的主要原因，符合预期的回落对A股成长估
+ 值的新增支持有限。\n预期来源｜https://www.reuters.com/market
+ s/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026
+ -12-10/\n当期来源｜https://www.bls.gov/news.release/pdf/cpi.pdf\n研
+ 判日期｜2026-12-11\n\n美国劳工统计局发布上月数据。\n\n
+ 官方发布：https://www.bls.gov/news.release/cpi.nr0.htm\n官方日程
+ 或规则：https://www.bls.gov/schedule/news_release/cpi.htm\n\n地区｜
+ 美国　分类｜通胀\n影响范围｜利率、消费、权益估值\n
+ 传导｜通胀及其结构影响实际购买力和政策预期\n双向情
+ 景｜温和降温可缓解成本；需求过弱也可能压低收入。\n
+ 时间｜按官方发布日程或规则\n最后核验｜2026-12-11
+URL:https://www.bls.gov/news.release/pdf/cpi.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -815,19 +822,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tw-chip-2026-12-10@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261210T171754Z
+SEQUENCE:2
 DTSTART:20261210T053000Z
-SUMMARY:[A] 半导体｜半导体｜台积电月度营收
-DESCRIPTION:发布上月合并营收。可对照同比和环比观察晶圆
- 代工需求。\n\n官方发布：https://investor.tsmc.com/english/monthl
- y-revenue/2026\n官方日程或规则：https://investor.tsmc.com/schinese
- /financial-calendar\n\n地区｜中国台湾　分类｜半导体\n影响
- 范围｜晶圆代工、半导体设备\n传导｜营收与产品组合影
- 响供应链排产预期\n双向情景｜需求强可能支撑订单；去
- 库存可能延后设备采购。\n时间｜按官方发布日程或规则
- \n最后核验｜2026-12-09
-URL:https://investor.tsmc.com/english/monthly-revenue/2026
+SUMMARY:[A][中性] 半导体｜中国台湾｜台积电11月合并营收
+DESCRIPTION:A股整体短期增量｜中性。台积电11月合并营收约
+ 5619.1亿新台币，同比增加63.5%，环比减少4.3%。同比高增
+ 对晶圆制造供应链需求预期有支撑，单月营收没有区分
+ 客户及产品，向A股大盘盈利的直接传导有限。\n当期来
+ 源｜https://pr.tsmc.com/english/news/3361\n研判日期｜2026-12-11\n\n
+ 发布上月合并营收。可对照同比和环比观察晶圆代工需
+ 求。\n\n官方发布：https://investor.tsmc.com/english/monthly-revenue
+ /2026\n官方日程或规则：https://investor.tsmc.com/schinese/financia
+ l-calendar\n\n地区｜中国台湾　分类｜半导体\n影响范围｜
+ 晶圆代工、半导体设备\n传导｜营收与产品组合影响供应
+ 链排产预期\n双向情景｜需求强可能支撑订单；去库存可
+ 能延后设备采购。\n时间｜按官方发布日程或规则\n最后
+ 核验｜2026-12-11
+URL:https://pr.tsmc.com/english/news/3361
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2772,18 +2784,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-wasde-20261210@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261210T171754Z
+SEQUENCE:1
 DTSTART:20261210T170000Z
-SUMMARY:[B] 农业供需｜美国｜USDA世界农产品供需预估（WASDE
- ）
-DESCRIPTION:地区｜美国　分类｜农业供需\n影响范围｜农产
- 品、饲料、养殖\n传导｜产量和期末库存修订影响大豆及
- 玉米定价\n双向情景｜去库存可能抬高饲料成本；供应宽
- 松可能减轻成本。\n时间｜官方列明发布时间，按发布地
- 时区换算\n最后核验｜2026-12-09\n官方来源：https://www.usda.g
- ov/oce/commodity-markets/wasde
-URL:https://www.usda.gov/oce/commodity-markets/wasde
+SUMMARY:[B][中性] 农业供需｜美国｜USDA 12月世界农产品供需
+ 预估
+DESCRIPTION:A股整体短期增量｜中性。USDA将2026/27年度全球小
+ 麦期末库存较上月预测上调210万吨至2.829亿吨，美国小麦
+ 期末库存上调500万蒲式耳至7.48亿蒲式耳。供给宽松对种
+ 植端价格偏不利，粮食加工成本可能受益，整体影响集
+ 中在农业链。\n当期来源｜https://www.usda.gov/oce/commodity/wasd
+ e/wasde1226.pdf\n研判日期｜2026-12-11\n\n地区｜美国　分类｜
+ 农业供需\n影响范围｜农产品、饲料、养殖\n传导｜产量
+ 和期末库存修订影响大豆及玉米定价\n双向情景｜去库存
+ 可能抬高饲料成本；供应宽松可能减轻成本。\n时间｜官
+ 方列明发布时间，按发布地时区换算\n最后核验｜2026-12-1
+ 1\n官方来源：https://www.usda.gov/oce/commodity-markets/wasde
+URL:https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3864,6 +3881,46 @@ DESCRIPTION:地区｜中国北京\n分类｜产业大会\n影响范围｜
  n会址及展区资料：https://aieventnow.com/e/db5a052848/\n最后核
  验｜2026-12-10
 URL:https://event.hieco.com.cn/event/9217749
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cewc-2026@a-share-macro-calendar
+DTSTAMP:20261210T171754Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261211
+SUMMARY:[S][利好] 政策会议｜中国｜中央经济工作会议部署2
+ 027年经济工作
+DESCRIPTION:A股整体短期增量｜利好。会议明确提出综合运
+ 用降准降息等工具，为12月7日政治局会议的政策方向补
+ 充工具细节。财政与流动性预期对内需、融资敏感行业
+ 偏有利；此处未计入任何已经实施的降息或新增财政金
+ 额。\n研判日期｜2026-12-11\n地区｜中国北京\n分类｜政策
+ 会议\n影响范围｜消费、基建及金融\n传导与双向情景｜
+ 资金落实可改善需求与融资条件；若实施力度低于预期
+ ，盈利改善可能延后。\n时间｜12月9日至10日举行，新华
+ 社12月10日18:07发布通稿，按会期全天记录。\n官方来源｜
+ https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1
+ f057/c.html\n最后核验｜2026-12-11
+URL:https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6f
+ fc1f057/c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wef-davos-2027@a-share-macro-calendar
+DTSTAMP:20261210T171754Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:[B] 国际经济会议｜瑞士｜世界经济论坛达沃斯年会
+DESCRIPTION:地区｜瑞士达沃斯\n分类｜国际经济会议\n影响
+ 范围｜外贸、跨国投资及周期行业\n传导与双向情景｜贸
+ 易合作进展可能改善出口预期，分歧扩大可能提高外需
+ 不确定性。\n时间｜主办方确认当地1月18日至22日，会期
+ 按全天记录。\n官方来源｜https://events.weforum.org/en/events/wo
+ rld-economic-forum-annual-meeting-2027/home\n最后核验｜2026-12-11
+URL:https://events.weforum.org/en/events/world-economic-forum-annual-meetin
+ g-2027/home
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
