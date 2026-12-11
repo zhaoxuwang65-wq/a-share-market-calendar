@@ -3979,4 +3979,40 @@ URL:https://us.mofcom.gov.cn/zcfg/art/2026/art_5df45b62eabd45cb88c118ad4adf
  2d20.html
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:g20-miami-2026@a-share-macro-calendar
+DTSTAMP:20261211T121600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261217
+SUMMARY:[S] 国际政治经济｜G20迈阿密峰会及中美元首会晤预
+ 期
+LOCATION:美国迈阿密
+DESCRIPTION:地区｜美国迈阿密\n分类｜国际政治经济峰会\n
+ 时间｜正式峰会当地时间12月14日至15日；习近平赴美行
+ 程12月13日至16日（中国外交部12月11日15:00确认）；具体
+ 双边会晤日期及时间尚未确认。按赴美行程全天记录，
+ 迈阿密冬令时比北京时间晚13小时。\n影响范围｜A股整体
+ 风险偏好、消费电子、跨境电商、出口制造、AI算力、半
+ 导体、稀土及能源。\n已确认议题｜全球经济增长与繁荣
+ 。潜在观察议题（非已确认双边议程）｜中美贸易休战
+ 延期、关税及豁免、芯片与设备出口管制、关键矿产、
+ 农产品采购、投资合作及地缘风险。\n双向情景｜若经贸
+ 协议取得超预期进展，可能缓解出口及风险溢价压力；
+ 若仅重申既有安排，新增影响有限；若新增限制或谈判
+ 低于预期，相关板块可能承压。当前仅有出席确认及谈
+ 判预期，未对未来结果预标利好或利空。\n观察重点｜12
+ 月14日至16日A股交易时段及北京时间晚间公告；中美元首
+ 会晤、联合声明、正式政策文件待确认后更新。与2027年1
+ 月10日贸易休战到期事件关联，避免重复计算利好。\n中
+ 国外交部公告｜https://www.fmprc.gov.cn/wjdt_674879/wsrc_674883/2026
+ 12/t20261211_12077749.shtml\n欧盟理事会正式会期｜https://www.con
+ silium.europa.eu/en/meetings/international-summit/2026/12/14-15/\n中方
+ 记者会｜https://www.fmprc.gov.cn/web/gjhdq_676201/gjhdqzz_681964/zgzyj
+ z_148230/fyrth_688966/202612/t20261211_12077954.shtml\n最后核验｜2026
+ -12-11
+URL:https://www.fmprc.gov.cn/wjdt_674879/wsrc_674883/202612/t20261211_12077
+ 749.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
