@@ -3923,4 +3923,31 @@ URL:https://events.weforum.org/en/events/world-economic-forum-annual-meetin
  g-2027/home
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:openai-shanghai-supply-chain-disclosure-20261211@a-share-macro-calendar
+DTSTAMP:20261211T121000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[A][利好] AI硬件｜OpenAI上海供应链公司披露（O链）
+DESCRIPTION:消费电子及AI硬件产业链｜利好（主题预期，非
+ 已确认业绩增量）；A股大盘整体影响有限。\nOpenAI发言
+ 人向路透社确认，上海子公司用于支持供应链运营。奥
+ 链（上海）供应链管理有限公司于2026年10月12日注册成立
+ ，12月11日集中披露。\n重点关注｜立讯精密（002475）：
+ 此前媒体报道参与便携式AI设备组装；歌尔股份（002241）
+ ：此前媒体报道获接洽供应零部件。尚无本次事件带来
+ 的新增订单金额或量产规模确认。\n双向情景｜硬件发布
+ 、供应商确认和量产可强化预期；产品延期、订单转移
+ 或市场预期过高可能削弱催化。\n时间｜按消息披露日全
+ 天记录；12月14日为后续交易观察日，并非官方发布日。\
+ n后续关注｜正式产品发布、供应商公告、试产量产、备
+ 货及订单披露；日期未公布不预填。\n来源｜https://www.reu
+ ters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-1
+ 2-11/\n补充来源｜https://www.stcn.com/article/detail/4376828.html\n
+ 最后核验｜2026-12-11
+URL:https://www.reuters.com/world/china/openai-sets-up-first-mainland-china
+ -subsidiary-2026-12-11/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
