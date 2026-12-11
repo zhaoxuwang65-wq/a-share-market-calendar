@@ -2997,18 +2997,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iea-omr-20261211@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261211T170927Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:[B] 原油供需｜国际｜IEA石油市场月报
-DESCRIPTION:地区｜国际　分类｜原油供需\n影响范围｜能源
- 、炼化、航空\n传导｜供需预测修订改变原油平衡预期\n
- 双向情景｜供给偏紧可能利好上游；供给宽松可能降低
- 用油成本。\n时间｜已核实日期，按全天记录\n最后核验
- ｜2026-12-09\n官方来源：https://www.iea.org/events/oil-market-report
- -december-2026
-URL:https://www.iea.org/events/oil-market-report-december-2026
+SUMMARY:[B][利空] 原油供需｜国际｜IEA石油市场月报
+DESCRIPTION:A股整体短期增量｜偏利空。IEA将2027年全球供给
+ 预测下调130万桶/日至1.069亿桶/日，将需求增量从上月预
+ 测的200万桶/日上调至220万桶/日。供需较前次预测偏紧，
+ 若进口成本上升，航空、运输及化工利润可能承压，上
+ 游油气开采相对受益。\n当期报告｜https://www.iea.org/reports
+ /oil-market-report-december-2026\n上期报告｜https://www.iea.org/repor
+ ts/oil-market-report-november-2026\n研判日期｜2026-12-12\n\n地区｜
+ 国际　分类｜原油供需\n影响范围｜能源、炼化、航空\n
+ 传导｜供需预测修订改变原油平衡预期\n双向情景｜供给
+ 偏紧可能利好上游；供给宽松可能降低用油成本。\n时间
+ ｜已核实日期，按全天记录\n最后核验｜2026-12-12\n官方来
+ 源：https://www.iea.org/events/oil-market-report-december-2026
+URL:https://www.iea.org/reports/oil-market-report-december-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3925,28 +3931,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-shanghai-supply-chain-disclosure-20261211@a-share-macro-calendar
-DTSTAMP:20261211T121000Z
-SEQUENCE:1
+DTSTAMP:20261211T170927Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:[A][中性] AI硬件｜OpenAI上海供应链公司披露（O链板
- 块利好）
+SUMMARY:[A][中性] AI硬件｜OpenAI确认上海子公司支持供应链
+ 运营
 DESCRIPTION:A股整体短期增量｜中性（影响有限）；消费电
  子及AI硬件产业链｜利好（主题预期，非已确认业绩增量
  ）。\nOpenAI发言人向路透社确认，上海子公司用于支持供
  应链运营。奥链（上海）供应链管理有限公司于2026年10
- 月12日注册成立，12月11日集中披露。\n重点关注｜立讯精
- 密（002475）：此前媒体报道参与便携式AI设备组装；歌尔
- 股份（002241）：此前媒体报道获接洽供应零部件。尚无
- 本次事件带来的新增订单金额或量产规模确认。\n双向情
- 景｜硬件发布、供应商确认和量产可强化预期；产品延
- 期、订单转移或市场预期过高可能削弱催化。\n时间｜按
- 消息披露日全天记录；12月14日为后续交易观察日，并非
- 官方发布日。\n后续关注｜正式产品发布、供应商公告、
- 试产量产、备货及订单披露；日期未公布不预填。\n来源
- ｜https://www.reuters.com/world/china/openai-sets-up-first-mainland-china
- -subsidiary-2026-12-11/\n补充来源｜https://www.zaobao.com.sg/news/chi
- na/story20261211-10141840\n最后核验｜2026-12-11
+ 月12日注册成立，12月11日集中披露。\n研判日期｜2026-12-1
+ 2\n地区｜中国上海　分类｜消费级AI硬件供应链\n板块影
+ 响｜消费电子组装与声学零部件的关注度可能上升，盈
+ 利影响取决于供应商定点、出货量及单机价值。\n重点关
+ 注｜立讯精密（002475）：此前媒体报道参与便携式AI设备
+ 组装；歌尔股份（002241）：此前媒体报道获接洽供应零
+ 部件。尚无本次事件带来的新增订单金额或量产规模确
+ 认。\n双向情景｜硬件发布、供应商确认和量产可强化预
+ 期；产品延期、订单转移或市场预期过高可能削弱催化
+ 。\n时间｜按消息披露日全天记录；12月14日为后续交易
+ 观察日，并非官方发布日。\n后续关注｜正式产品发布、
+ 供应商公告、试产量产、备货及订单披露；日期未公布
+ 不预填。\n来源｜https://www.reuters.com/world/china/openai-sets-up-
+ first-mainland-china-subsidiary-2026-12-11/\n补充来源｜https://www.za
+ obao.com.sg/news/china/story20261211-10141840\n最后核验｜2026-12-12
 URL:https://www.reuters.com/world/china/openai-sets-up-first-mainland-china
  -subsidiary-2026-12-11/
 TRANSP:TRANSPARENT
@@ -4013,6 +4022,86 @@ DESCRIPTION:地区｜美国迈阿密\n分类｜国际政治经济峰会\n
  -12-11
 URL:https://www.fmprc.gov.cn/wjdt_674879/wsrc_674883/202612/t20261211_12077
  749.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-coal-2026@a-share-macro-calendar
+DTSTAMP:20261211T170927Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[B] 商品供需｜国际｜IEA《煤炭2026》年度报告
+DESCRIPTION:地区｜国际　分类｜煤炭供需\n影响范围｜煤炭
+ 、火电与高耗能制造\n传导与双向情景｜报告评估至2031
+ 年的供需与贸易。供应宽松可能降低火电燃料成本，供
+ 应趋紧则可能改善煤企定价。\n时间｜官方公布日期，全
+ 天记录。\n官方来源｜https://www.iea.org/events/coal-2026\n最后
+ 核验｜2026-12-12
+URL:https://www.iea.org/events/coal-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eci-20270129@a-share-macro-calendar
+DTSTAMP:20261211T170927Z
+SEQUENCE:0
+DTSTART:20270129T133000Z
+SUMMARY:[B] 就业与通胀｜美国｜2026年第四季度就业成本指
+ 数（ECI）
+DESCRIPTION:地区｜美国　分类｜就业与通胀\n影响范围｜美
+ 元利率、人民币汇率及成长股估值\n传导与双向情景｜薪
+ 酬增长加快可能抬升利率预期，温和放缓可能缓解折现
+ 率压力；需结合就业需求判断。\n时间｜美东08:30发布，
+ 已按当日夏令时或标准时换算。\n官方来源｜https://www.bls
+ .gov/schedule/news_release/eci.htm\n最后核验｜2026-12-12
+URL:https://www.bls.gov/schedule/news_release/eci.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eci-20270430@a-share-macro-calendar
+DTSTAMP:20261211T170927Z
+SEQUENCE:0
+DTSTART:20270430T123000Z
+SUMMARY:[B] 就业与通胀｜美国｜2027年第一季度就业成本指
+ 数（ECI）
+DESCRIPTION:地区｜美国　分类｜就业与通胀\n影响范围｜美
+ 元利率、人民币汇率及成长股估值\n传导与双向情景｜薪
+ 酬增长加快可能抬升利率预期，温和放缓可能缓解折现
+ 率压力；需结合就业需求判断。\n时间｜美东08:30发布，
+ 已按当日夏令时或标准时换算。\n官方来源｜https://www.bls
+ .gov/schedule/news_release/eci.htm\n最后核验｜2026-12-12
+URL:https://www.bls.gov/schedule/news_release/eci.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eci-20270730@a-share-macro-calendar
+DTSTAMP:20261211T170927Z
+SEQUENCE:0
+DTSTART:20270730T123000Z
+SUMMARY:[B] 就业与通胀｜美国｜2027年第二季度就业成本指
+ 数（ECI）
+DESCRIPTION:地区｜美国　分类｜就业与通胀\n影响范围｜美
+ 元利率、人民币汇率及成长股估值\n传导与双向情景｜薪
+ 酬增长加快可能抬升利率预期，温和放缓可能缓解折现
+ 率压力；需结合就业需求判断。\n时间｜美东08:30发布，
+ 已按当日夏令时或标准时换算。\n官方来源｜https://www.bls
+ .gov/schedule/news_release/eci.htm\n最后核验｜2026-12-12
+URL:https://www.bls.gov/schedule/news_release/eci.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eci-20271029@a-share-macro-calendar
+DTSTAMP:20261211T170927Z
+SEQUENCE:0
+DTSTART:20271029T123000Z
+SUMMARY:[B] 就业与通胀｜美国｜2027年第三季度就业成本指
+ 数（ECI）
+DESCRIPTION:地区｜美国　分类｜就业与通胀\n影响范围｜美
+ 元利率、人民币汇率及成长股估值\n传导与双向情景｜薪
+ 酬增长加快可能抬升利率预期，温和放缓可能缓解折现
+ 率压力；需结合就业需求判断。\n时间｜美东08:30发布，
+ 已按当日夏令时或标准时换算。\n官方来源｜https://www.bls
+ .gov/schedule/news_release/eci.htm\n最后核验｜2026-12-12
+URL:https://www.bls.gov/schedule/news_release/eci.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
