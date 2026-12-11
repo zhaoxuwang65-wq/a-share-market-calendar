@@ -3951,4 +3951,32 @@ URL:https://www.reuters.com/world/china/openai-sets-up-first-mainland-china
  -subsidiary-2026-12-11/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:us-china-trade-truce-deadline-20270110@a-share-macro-calendar
+DTSTAMP:20261211T121500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:[S] 中美经贸｜贸易休战安排到期（关注延期）
+DESCRIPTION:地区｜中国、美国\n分类｜经贸政策到期\n影响
+ 范围｜A股风险偏好、出口链、消费电子、跨境电商、家
+ 电、稀土及半导体。\n背景｜商务部确认吉隆坡经贸磋商
+ 联合安排延期至2027年1月10日，涉及部分关税及非关税措
+ 施，并非全部关税或科技管制。\n最新进展｜2026年12月10
+ 日特朗普表示将延长贸易休战；截至12月11日中方尚未确
+ 认新延期条款。\n传导及双向情景｜正式延期可降低贸易
+ 不确定性；额外减税或放宽限制可能带来新增利好；若
+ 未延期或措施升级，出口企业成本及市场风险溢价可能
+ 上升。仅如期延期不重复计为新增利好。\n时间｜现行安
+ 排到期日，按全天记录；2027年1月10日为周日，关注此前
+ 公告及1月11日交易反应。若正式延期，更新本事件状态
+ 及新到期日期并保留历史。\n官方来源｜https://us.mofcom.gov
+ .cn/zcfg/art/2026/art_5df45b62eabd45cb88c118ad4adf2d20.html\n最新报道
+ ｜https://www.reuters.com/world/china/trump-says-us-will-extend-trade-tru
+ ce-with-china-2026-12-10/\n中方回应｜https://apnews.com/article/94e89
+ 82d64faf43f20c6ef1e95e9efc1\n最后核验｜2026-12-11
+URL:https://us.mofcom.gov.cn/zcfg/art/2026/art_5df45b62eabd45cb88c118ad4adf
+ 2d20.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
