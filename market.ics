@@ -3848,22 +3848,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ascend-oss-2026@a-share-macro-calendar
-DTSTAMP:20261210T003748Z
-SEQUENCE:0
+DTSTAMP:20261212T173447Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:[B] 产业大会｜华为昇腾｜2026昇腾开源软件大会
+SUMMARY:[B][中性] 产业大会｜华为昇腾｜2026昇腾开源软件大
+ 会
 LOCATION:北京中关村国际创新中心
-DESCRIPTION:地区｜中国北京\n分类｜产业大会\n影响范围｜
- 国产AI基础软件、模型适配与推理服务。关注拟发布的《
- 开放智算生态发展报告》及开发者实践。\n传导与双向情
- 景｜模型适配和实际部署可降低迁移成本；若仅有演示
- ，商业化影响仍待观察。\n时间｜大会日期已核实，未直
- 接核实主办方全场起止时刻，按全天记录。\n大会报名页
- ｜https://www.huodongxing.com/event/4889022305700\n日期由北京国际
- 科技创新中心网站确认：https://www.ncsti.gov.cn/kjdt/xwjj/202612
- /t20261209_268351.html\n公开议程列主论坛09:30开场（北京时间
- ）：https://aieventnow.com/e/b9cbdee83f/\n最后核验｜2026-12-10
+DESCRIPTION:A股整体短期增量｜中性。中国信通院、开放原
+ 子国际开源基金会、华为等发布《开放智算生态发展报
+ 告》。MiniMax披露与昇腾联合优化后，预填充和解码吞吐
+ 分别提升4.48倍和8倍。这是特定技术方案的现场报告值，
+ 独立复测、订单金额和交付增量仍待核实。软件适配和
+ 推理服务受益更直接，对大盘盈利的影响有限。\n会后来
+ 源｜https://www.cww.net.cn/article?id=618811\n主办方会议信息｜ht
+ tps://www.hiascend.com/zh/activities/dynamic-news/20261202-1\n研判日期
+ ｜2026-12-13\n\n地区｜中国北京\n分类｜产业大会\n影响范
+ 围｜国产AI基础软件、模型适配与推理服务。关注模型适
+ 配能否转化为付费部署。\n传导与双向情景｜模型适配和
+ 实际部署可降低迁移成本；若仅有演示，商业化影响仍
+ 待观察。\n时间｜大会日期已核实，未直接核实主办方全
+ 场起止时刻，按全天记录。\n大会报名页｜https://www.huodon
+ gxing.com/event/4889022305700\n日期由北京国际科技创新中心网
+ 站确认：https://www.ncsti.gov.cn/kjdt/xwjj/202612/t20261209_268351.htm
+ l\n公开议程列主论坛09:30开场（北京时间）：https://aievent
+ now.com/e/b9cbdee83f/\n最后核验｜2026-12-13
 URL:https://www.huodongxing.com/event/4889022305700
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4102,6 +4111,94 @@ DESCRIPTION:地区｜美国　分类｜就业与通胀\n影响范围｜美
  已按当日夏令时或标准时换算。\n官方来源｜https://www.bls
  .gov/schedule/news_release/eci.htm\n最后核验｜2026-12-12
 URL:https://www.bls.gov/schedule/news_release/eci.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-national-cpi-20261217@a-share-macro-calendar
+DTSTAMP:20261212T173447Z
+SEQUENCE:0
+DTSTART:20261217T233000Z
+SUMMARY:[B] 通胀｜日本｜2026年11月全国居民消费价格指数
+DESCRIPTION:地区｜日本　分类｜宏观数据\n影响范围｜日元
+ 、亚洲利率及中日出口竞争行业\n传导与双向情景｜通胀
+ 偏强可能提高市场对日本央行收紧政策的预期，偏弱则
+ 可能减轻利率压力；汇率变化对不同行业影响不同。\n时
+ 间｜官方全国指数发布日，日本时间08:30，北京时间07:30
+ 。时刻说明｜https://www.stat.go.jp/english/data/cpi/1585.html\n官
+ 方来源｜https://www.stat.go.jp/english/data/cpi/1582.html\n最后核
+ 验｜2026-12-13
+URL:https://www.stat.go.jp/english/data/cpi/1582.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-national-cpi-20270121@a-share-macro-calendar
+DTSTAMP:20261212T173447Z
+SEQUENCE:0
+DTSTART:20270121T233000Z
+SUMMARY:[B] 通胀｜日本｜2026年12月及全年平均全国居民消费
+ 价格指数
+DESCRIPTION:地区｜日本　分类｜宏观数据\n影响范围｜日元
+ 、亚洲利率及中日出口竞争行业\n传导与双向情景｜通胀
+ 偏强可能提高市场对日本央行收紧政策的预期，偏弱则
+ 可能减轻利率压力；汇率变化对不同行业影响不同。\n时
+ 间｜官方全国指数发布日，日本时间08:30，北京时间07:30
+ 。时刻说明｜https://www.stat.go.jp/english/data/cpi/1585.html\n官
+ 方来源｜https://www.stat.go.jp/english/data/cpi/1582.html\n最后核
+ 验｜2026-12-13
+URL:https://www.stat.go.jp/english/data/cpi/1582.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-national-cpi-20270218@a-share-macro-calendar
+DTSTAMP:20261212T173447Z
+SEQUENCE:0
+DTSTART:20270218T233000Z
+SUMMARY:[B] 通胀｜日本｜2027年1月全国居民消费价格指数
+DESCRIPTION:地区｜日本　分类｜宏观数据\n影响范围｜日元
+ 、亚洲利率及中日出口竞争行业\n传导与双向情景｜通胀
+ 偏强可能提高市场对日本央行收紧政策的预期，偏弱则
+ 可能减轻利率压力；汇率变化对不同行业影响不同。\n时
+ 间｜官方全国指数发布日，日本时间08:30，北京时间07:30
+ 。时刻说明｜https://www.stat.go.jp/english/data/cpi/1585.html\n官
+ 方来源｜https://www.stat.go.jp/english/data/cpi/1582.html\n最后核
+ 验｜2026-12-13
+URL:https://www.stat.go.jp/english/data/cpi/1582.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-national-cpi-20270318@a-share-macro-calendar
+DTSTAMP:20261212T173447Z
+SEQUENCE:0
+DTSTART:20270318T233000Z
+SUMMARY:[B] 通胀｜日本｜2027年2月全国居民消费价格指数
+DESCRIPTION:地区｜日本　分类｜宏观数据\n影响范围｜日元
+ 、亚洲利率及中日出口竞争行业\n传导与双向情景｜通胀
+ 偏强可能提高市场对日本央行收紧政策的预期，偏弱则
+ 可能减轻利率压力；汇率变化对不同行业影响不同。\n时
+ 间｜官方全国指数发布日，日本时间08:30，北京时间07:30
+ 。时刻说明｜https://www.stat.go.jp/english/data/cpi/1585.html\n官
+ 方来源｜https://www.stat.go.jp/english/data/cpi/1582.html\n最后核
+ 验｜2026-12-13
+URL:https://www.stat.go.jp/english/data/cpi/1582.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-grain-output-2026@a-share-macro-calendar
+DTSTAMP:20261212T173447Z
+SEQUENCE:0
+DTSTART:20261211T013000Z
+SUMMARY:[B][中性] 农业数据｜中国｜2026年全国粮食产量
+DESCRIPTION:A股整体短期增量｜中性。国家统计局公布全年
+ 粮食产量14446.9亿斤，同比增加149.4亿斤、增长1.0%。供给
+ 增加有助于稳定加工企业原料成本，种植端收入仍取决
+ 于收购价和补贴，对大盘盈利的直接影响有限。\n当期来
+ 源及发布时间｜https://www.stats.gov.cn/sj/sjjd/202612/t20261211_196
+ 6058.html\n研判日期｜2026-12-13\n地区｜中国　分类｜年度农
+ 业统计\n影响范围｜粮食种植、饲料及食品加工\n时间｜1
+ 2月11日北京时间09:30发布官方解读。\n官方来源｜https://ww
+ w.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html\n最后核验｜2026-
+ 12-13
+URL:https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
