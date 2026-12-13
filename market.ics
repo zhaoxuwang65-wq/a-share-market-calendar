@@ -3999,36 +3999,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:g20-miami-2026@a-share-macro-calendar
-DTSTAMP:20261211T121600Z
-SEQUENCE:0
+DTSTAMP:20261213T175249Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261217
-SUMMARY:[S] 国际政治经济｜G20迈阿密峰会及中美元首会晤预
- 期
+SUMMARY:[S] 国际政治经济｜习近平赴迈阿密出席G20领导人峰
+ 会
 LOCATION:美国迈阿密
-DESCRIPTION:地区｜美国迈阿密\n分类｜国际政治经济峰会\n
- 时间｜正式峰会当地时间12月14日至15日；习近平赴美行
- 程12月13日至16日（中国外交部12月11日15:00确认）；具体
- 双边会晤日期及时间尚未确认。按赴美行程全天记录，
- 迈阿密冬令时比北京时间晚13小时。\n影响范围｜A股整体
- 风险偏好、消费电子、跨境电商、出口制造、AI算力、半
- 导体、稀土及能源。\n已确认议题｜全球经济增长与繁荣
- 。潜在观察议题（非已确认双边议程）｜中美贸易休战
- 延期、关税及豁免、芯片与设备出口管制、关键矿产、
- 农产品采购、投资合作及地缘风险。\n双向情景｜若经贸
- 协议取得超预期进展，可能缓解出口及风险溢价压力；
- 若仅重申既有安排，新增影响有限；若新增限制或谈判
- 低于预期，相关板块可能承压。当前仅有出席确认及谈
- 判预期，未对未来结果预标利好或利空。\n观察重点｜12
- 月14日至16日A股交易时段及北京时间晚间公告；中美元首
- 会晤、联合声明、正式政策文件待确认后更新。与2027年1
- 月10日贸易休战到期事件关联，避免重复计算利好。\n中
- 国外交部公告｜https://www.fmprc.gov.cn/wjdt_674879/wsrc_674883/2026
- 12/t20261211_12077749.shtml\n欧盟理事会正式会期｜https://www.con
- silium.europa.eu/en/meetings/international-summit/2026/12/14-15/\n中方
- 记者会｜https://www.fmprc.gov.cn/web/gjhdq_676201/gjhdqzz_681964/zgzyj
- z_148230/fyrth_688966/202612/t20261211_12077954.shtml\n最后核验｜2026
- -12-11
+DESCRIPTION:行程进展｜12月13日上午习近平已离京赴迈阿密
+ ，王毅、何立峰等陪同。中方出访消息来源｜https://www.mf
+ a.gov.cn/zyxw/202612/t20261213_12078825.shtml\n地区｜美国迈阿密\n
+ 分类｜国际政治经济峰会\n时间｜正式峰会当地时间12月1
+ 4日至15日；习近平赴美行程12月13日至16日（中国外交部12
+ 月11日15:00确认）；具体双边会晤日期及时间尚未确认。
+ 按赴美行程全天记录，迈阿密冬令时比北京时间晚13小时
+ 。\n影响范围｜A股整体风险偏好、消费电子、跨境电商
+ 、出口制造、AI算力、半导体、稀土及能源。\n已确认议
+ 题｜全球经济增长与繁荣。潜在观察议题（非已确认双
+ 边议程）｜中美贸易休战延期、关税及豁免、芯片与设
+ 备出口管制、关键矿产、农产品采购、投资合作及地缘
+ 风险。\n双向情景｜若经贸协议取得超预期进展，可能缓
+ 解出口及风险溢价压力；若仅重申既有安排，新增影响
+ 有限；若新增限制或谈判低于预期，相关板块可能承压
+ 。当前仅有出席确认及谈判预期，未对未来结果预标利
+ 好或利空。\n观察重点｜12月14日至16日A股交易时段及北
+ 京时间晚间公告；中美元首会晤、联合声明、正式政策
+ 文件待确认后更新。与2027年1月10日贸易休战到期事件关
+ 联，避免重复计算利好。\n中国外交部公告｜https://www.fmp
+ rc.gov.cn/wjdt_674879/wsrc_674883/202612/t20261211_12077749.shtml\n欧盟
+ 理事会正式会期｜https://www.consilium.europa.eu/en/meetings/intern
+ ational-summit/2026/12/14-15/\n中方记者会｜https://www.fmprc.gov.cn/
+ web/gjhdq_676201/gjhdqzz_681964/zgzyjz_148230/fyrth_688966/202612/t2026121
+ 1_12077954.shtml\n最后核验｜2026-12-14
 URL:https://www.fmprc.gov.cn/wjdt_674879/wsrc_674883/202612/t20261211_12077
  749.shtml
 TRANSP:TRANSPARENT
@@ -4199,6 +4201,86 @@ DESCRIPTION:A股整体短期增量｜中性。国家统计局公布全年
  w.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html\n最后核验｜2026-
  12-13
 URL:https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-tankan-2026q4@a-share-macro-calendar
+DTSTAMP:20261213T175249Z
+SEQUENCE:0
+DTSTART:20261213T235000Z
+SUMMARY:[B] 景气调查｜日本｜12月央行短观调查概要
+DESCRIPTION:地区｜日本　分类｜企业景气调查\n影响范围｜
+ 日元、亚洲利率及出口制造业\n传导与双向情景｜企业信
+ 心与资本开支走强可能支撑设备需求，同时强化加息预
+ 期；走弱则可能缓解利率压力并拖累订单预期。\n时间｜
+ 日本央行日程列当地12月14日08:50，北京时间07:50。\n官方
+ 来源｜https://www.boj.or.jp/en/about/calendar/\n最后核验｜2026-12-
+ 14
+URL:https://www.boj.or.jp/en/about/calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:micron-fy2027q1-call@a-share-macro-calendar
+DTSTAMP:20261213T175249Z
+SEQUENCE:0
+DTSTART:20261217T213000Z
+SUMMARY:[B] 公司财报｜美国｜美光2027财年第一季度业绩电
+ 话会
+DESCRIPTION:地区｜美国　分类｜半导体财报\n影响范围｜存
+ 储芯片、封测及服务器产业链\n传导与双向情景｜关注管
+ 理层对高带宽内存供需、价格及资本开支的判断。需求
+ 强劲可能支持相关设备订单，库存上升或扩产过快可能
+ 压低价格。\n时间｜电话会为美国山地时间12月17日14:30，
+ 北京时间12月18日05:30；业绩稿单独发布时间待核实。\n官
+ 方来源｜https://investors.micron.com/news/press-release/2026/Micron-Te
+ chnology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/\n最
+ 后核验｜2026-12-14
+URL:https://investors.micron.com/news/press-release/2026/Micron-Technology-
+ to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndx-annual-ann-2026@a-share-macro-calendar
+DTSTAMP:20261213T175249Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[B][中性] 指数调样｜美国｜纳斯达克100年度调整名
+ 单公告
+DESCRIPTION:A股整体短期增量｜中性。五家公司将调入、五
+ 家调出；Anthropic入选已于12月3日单独公告，CoreWeave和微
+ 芯科技在本次调出名单内。直接资金流集中于海外标的
+ ，不能据此推定A股算力或芯片公司的盈利变化。\n当期
+ 公告｜https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-a
+ nnounces-annual-reconstitution-nasdaq-100-indexr\n研判日期｜2026-12-1
+ 4\n地区｜美国　分类｜指数调样\n影响范围｜美股指数基
+ 金、跨境ETF与科技板块情绪\n传导与双向情景｜被动调仓
+ 可能支持调入股、压低调出股，具体交易影响取决于跟
+ 踪规模和提前布局。\n时间｜按纽约当地12月11日公告日
+ 期记录，盘后发布。\n官方来源｜https://ir.nasdaq.com/news-rel
+ eases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-1
+ 00-indexr\n最后核验｜2026-12-14
+URL:https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announc
+ es-annual-reconstitution-nasdaq-100-indexr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndx-annual-eff-2026@a-share-macro-calendar
+DTSTAMP:20261213T175249Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[B] 指数调样｜美国｜纳斯达克100年度调整生效
+DESCRIPTION:地区｜美国　分类｜指数调样\n影响范围｜美股
+ 指数基金、跨境ETF与科技板块情绪\n传导与双向情景｜被
+ 动调仓可能支持调入股、压低调出股，具体交易影响取
+ 决于跟踪规模和提前布局。\n时间｜当地12月21日开盘前
+ 生效，具体分钟未披露，全天记录。对应12月11日名单公
+ 告。\n官方来源｜https://ir.nasdaq.com/news-releases/news-release-de
+ tails/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr\n最后核
+ 验｜2026-12-14
+URL:https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announc
+ es-annual-reconstitution-nasdaq-100-indexr
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
