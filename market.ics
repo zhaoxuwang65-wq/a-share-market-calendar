@@ -692,20 +692,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-input-2026-12-14@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261214T170503Z
+SEQUENCE:2
 DTSTART:20261214T013000Z
-SUMMARY:[B] 商品供需｜中国｜流通领域重要生产资料价格旬
- 报
-DESCRIPTION:比较钢材、有色、化工、煤炭等品种较上一旬的
- 价格变化。\n\n官方发布：https://www.stats.gov.cn/sj/zxfb/\n官
- 方日程或规则：https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t2025122
- 4_1962137.html\n\n地区｜中国　分类｜商品供需\n影响范围｜
- 能源、材料、下游制造\n传导｜价格及库存变化影响产业
- 链成本与利润分配\n双向情景｜供应趋紧可能改善上游定
- 价；供应宽松可能缓解下游成本。\n时间｜按官方发布日
- 程或规则\n最后核验｜2026-12-08
-URL:https://www.stats.gov.cn/sj/zxfb/
+SUMMARY:[B][中性] 商品供需｜中国｜12月上旬生产资料价格
+ ：铜涨、铝跌
+DESCRIPTION:A股整体｜中性（2026-12-15研判）。较11月下旬，50
+ 种产品19涨、24跌、7平。电解铜涨3.0%，铝锭跌2.6%，铜矿
+ 与用铜制造企业的利润敏感方向相反，品种数量也未按
+ 产业权重加权。当期来源｜https://www.stats.gov.cn/sj/zxfbhjd/20
+ 2612/t20261214_1966062.html\n比较钢材、有色、化工、煤炭等品
+ 种较上一旬的价格变化。\n\n官方发布：https://www.stats.gov.
+ cn/sj/zxfb/\n官方日程或规则：https://www.stats.gov.cn/xw/tjxw/tzgg
+ /202512/t20251224_1962137.html\n\n地区｜中国　分类｜商品供需\
+ n影响范围｜能源、材料、下游制造\n传导｜价格及库存
+ 变化影响产业链成本与利润分配\n双向情景｜供应趋紧可
+ 能改善上游定价；供应宽松可能缓解下游成本。\n时间｜
+ 按官方发布日程或规则\n最后核验｜2026-12-15
+URL:https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261214_1966062.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -844,18 +848,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tw-chip-2027-01-08@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261214T170503Z
+SEQUENCE:2
 DTSTART:20270108T053000Z
-SUMMARY:[A] 半导体｜半导体｜台积电月度营收
-DESCRIPTION:发布上月合并营收。可对照同比和环比观察晶圆
- 代工需求。\n\n官方发布：https://investor.tsmc.com/english/monthl
- y-revenue/2026\n官方日程或规则：https://investor.tsmc.com/schinese
- /financial-calendar\n\n地区｜中国台湾　分类｜半导体\n影响
- 范围｜晶圆代工、半导体设备\n传导｜营收与产品组合影
- 响供应链排产预期\n双向情景｜需求强可能支撑订单；去
- 库存可能延后设备采购。\n时间｜按官方发布日程或规则
- \n最后核验｜2026-12-09
+SUMMARY:[A] 半导体｜中国台湾｜台积电公布2026年12月合并营
+ 收
+DESCRIPTION:时间确认｜台积电投资者关系日程列北京时间202
+ 7年1月8日13:30。\n发布上月合并营收。可对照同比和环比
+ 观察晶圆代工需求。\n\n官方发布：https://investor.tsmc.com/en
+ glish/monthly-revenue/2026\n官方日程或规则：https://investor.tsmc.
+ com/schinese/financial-calendar\n\n地区｜中国台湾　分类｜半导
+ 体\n影响范围｜晶圆代工、半导体设备\n传导｜营收与产
+ 品组合影响供应链排产预期\n双向情景｜需求强可能支撑
+ 订单；去库存可能延后设备采购。\n时间｜按官方发布日
+ 程或规则\n最后核验｜2026-12-15
 URL:https://investor.tsmc.com/english/monthly-revenue/2026
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3999,38 +4005,41 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:g20-miami-2026@a-share-macro-calendar
-DTSTAMP:20261213T175249Z
-SEQUENCE:1
+DTSTAMP:20261214T170503Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261217
 SUMMARY:[S] 国际政治经济｜习近平赴迈阿密出席G20领导人峰
  会
 LOCATION:美国迈阿密
-DESCRIPTION:行程进展｜12月13日上午习近平已离京赴迈阿密
- ，王毅、何立峰等陪同。中方出访消息来源｜https://www.mf
- a.gov.cn/zyxw/202612/t20261213_12078825.shtml\n地区｜美国迈阿密\n
- 分类｜国际政治经济峰会\n时间｜正式峰会当地时间12月1
- 4日至15日；习近平赴美行程12月13日至16日（中国外交部12
- 月11日15:00确认）；具体双边会晤日期及时间尚未确认。
- 按赴美行程全天记录，迈阿密冬令时比北京时间晚13小时
- 。\n影响范围｜A股整体风险偏好、消费电子、跨境电商
- 、出口制造、AI算力、半导体、稀土及能源。\n已确认议
- 题｜全球经济增长与繁荣。潜在观察议题（非已确认双
- 边议程）｜中美贸易休战延期、关税及豁免、芯片与设
- 备出口管制、关键矿产、农产品采购、投资合作及地缘
- 风险。\n双向情景｜若经贸协议取得超预期进展，可能缓
- 解出口及风险溢价压力；若仅重申既有安排，新增影响
- 有限；若新增限制或谈判低于预期，相关板块可能承压
- 。当前仅有出席确认及谈判预期，未对未来结果预标利
- 好或利空。\n观察重点｜12月14日至16日A股交易时段及北
- 京时间晚间公告；中美元首会晤、联合声明、正式政策
- 文件待确认后更新。与2027年1月10日贸易休战到期事件关
- 联，避免重复计算利好。\n中国外交部公告｜https://www.fmp
- rc.gov.cn/wjdt_674879/wsrc_674883/202612/t20261211_12077749.shtml\n欧盟
- 理事会正式会期｜https://www.consilium.europa.eu/en/meetings/intern
- ational-summit/2026/12/14-15/\n中方记者会｜https://www.fmprc.gov.cn/
- web/gjhdq_676201/gjhdqzz_681964/zgzyjz_148230/fyrth_688966/202612/t2026121
- 1_12077954.shtml\n最后核验｜2026-12-14
+DESCRIPTION:已确认行程｜外交部确认，习近平已于迈阿密当
+ 地时间12月13日上午抵达。抵达本身未带来可定性的新增
+ 经贸措施。来源｜https://www.mfa.gov.cn/web/zyxw/202612/t20261214_1
+ 2078996.shtml\n行程进展｜12月13日上午习近平已离京赴迈阿
+ 密，王毅、何立峰等陪同。中方出访消息来源｜https://www
+ .mfa.gov.cn/zyxw/202612/t20261213_12078825.shtml\n地区｜美国迈阿密
+ \n分类｜国际政治经济峰会\n时间｜正式峰会当地时间12
+ 月14日至15日；习近平赴美行程12月13日至16日（中国外交
+ 部12月11日15:00确认）；具体双边会晤日期及时间尚未确
+ 认。按赴美行程全天记录，迈阿密冬令时比北京时间晚13
+ 小时。\n影响范围｜A股整体风险偏好、消费电子、跨境
+ 电商、出口制造、AI算力、半导体、稀土及能源。\n已确
+ 认议题｜全球经济增长与繁荣。潜在观察议题（非已确
+ 认双边议程）｜中美贸易休战延期、关税及豁免、芯片
+ 与设备出口管制、关键矿产、农产品采购、投资合作及
+ 地缘风险。\n双向情景｜若经贸协议取得超预期进展，可
+ 能缓解出口及风险溢价压力；若仅重申既有安排，新增
+ 影响有限；若新增限制或谈判低于预期，相关板块可能
+ 承压。当前仅有出席确认及谈判预期，未对未来结果预
+ 标利好或利空。\n观察重点｜12月14日至16日A股交易时段
+ 及北京时间晚间公告；中美元首会晤、联合声明、正式
+ 政策文件待确认后更新。与2027年1月10日贸易休战到期事
+ 件关联，避免重复计算利好。\n中国外交部公告｜https://w
+ ww.fmprc.gov.cn/wjdt_674879/wsrc_674883/202612/t20261211_12077749.shtml\n
+ 欧盟理事会正式会期｜https://www.consilium.europa.eu/en/meetings/
+ international-summit/2026/12/14-15/\n中方记者会｜https://www.fmprc.g
+ ov.cn/web/gjhdq_676201/gjhdqzz_681964/zgzyjz_148230/fyrth_688966/202612/t2
+ 0261211_12077954.shtml\n最后核验｜2026-12-15
 URL:https://www.fmprc.gov.cn/wjdt_674879/wsrc_674883/202612/t20261211_12077
  749.shtml
 TRANSP:TRANSPARENT
@@ -4205,18 +4214,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-tankan-2026q4@a-share-macro-calendar
-DTSTAMP:20261213T175249Z
-SEQUENCE:0
+DTSTAMP:20261214T170503Z
+SEQUENCE:1
 DTSTART:20261213T235000Z
-SUMMARY:[B] 景气调查｜日本｜12月央行短观调查概要
-DESCRIPTION:地区｜日本　分类｜企业景气调查\n影响范围｜
- 日元、亚洲利率及出口制造业\n传导与双向情景｜企业信
- 心与资本开支走强可能支撑设备需求，同时强化加息预
- 期；走弱则可能缓解利率压力并拖累订单预期。\n时间｜
- 日本央行日程列当地12月14日08:50，北京时间07:50。\n官方
- 来源｜https://www.boj.or.jp/en/about/calendar/\n最后核验｜2026-12-
- 14
-URL:https://www.boj.or.jp/en/about/calendar/
+SUMMARY:[B][中性] 景气调查｜日本｜大型制造企业短观升至
+ ＋27
+DESCRIPTION:A股整体｜中性（2026-12-15研判）。大型制造企业
+ 景气指数由＋24升至＋27，高于路透调查中值＋26；大型
+ 非制造企业由＋35升至＋36。设备订单预期改善，但日本
+ 加息预期也可能抬高亚洲资产折现率。实际值｜https://www
+ .boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf　调查来源｜https:
+ //www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-s
+ hows-2026-12-14/\n地区｜日本　分类｜企业景气调查\n影响范
+ 围｜日元、亚洲利率及出口制造业\n传导与双向情景｜企
+ 业信心与资本开支走强可能支撑设备需求，同时强化加
+ 息预期；走弱则可能缓解利率压力并拖累订单预期。\n时
+ 间｜日本央行日程列当地12月14日08:50，北京时间07:50。\n
+ 官方来源｜https://www.boj.or.jp/en/about/calendar/\n最后核验｜20
+ 26-12-15
+URL:https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4281,6 +4297,70 @@ DESCRIPTION:地区｜美国　分类｜指数调样\n影响范围｜美股
  验｜2026-12-14
 URL:https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announc
  es-annual-reconstitution-nasdaq-100-indexr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-credit-2026-11@a-share-macro-calendar
+DTSTAMP:20261214T170503Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[A][中性] 金融数据｜中国｜11月信贷回升，社融累
+ 计同比少增
+DESCRIPTION:A股整体｜中性（2026-12-15研判）。据路透按央行
+ 数据计算，11月新增人民币贷款2200亿元，高于调查中值14
+ 50亿元；企业贷款恢复增长，居民贷款仍减少，工业投资
+ 与住宅需求信号分化。前11个月新增社融30.21万亿元，同
+ 比少增3.18万亿元。央行原文转载｜https://dfjrjgj.hlj.gov.cn/h
+ ljjrjd/c113136/202612/c00_32004568.shtml　当月测算及调查｜https:/
+ /www.reuters.com/markets/asia/chinas-new-yuan-loans-rebound-more-than-expe
+ cted-policy-support-2026-12-14/\n地区｜中国　分类｜金融数据\n
+ 11月末M2同比增长7.1%，M1增长4.2%，社融存量增长7.0%。\n影
+ 响范围与传导｜银行、地产、工业。企业融资持续改善
+ 可支持资本开支；居民去杠杆则制约住房与耐用品需求
+ 。\n时间｜央行12月14日发布，首发时刻未核实，全天记
+ 录。\n最后核验｜2026-12-15
+URL:https://dfjrjgj.hlj.gov.cn/hljjrjd/c113136/202612/c00_32004568.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo6m-notice-20261214@a-share-macro-calendar
+DTSTAMP:20261214T170503Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[A] 央行流动性｜中国｜公告6个月期买断式逆回购
+ 缩量续作
+DESCRIPTION:公告结果｜拟续作5000亿元，当月同期限到期6000
+ 亿元，差额为负1000亿元。银行中期资金供给减少，其他
+ 期限工具可能抵消；单项操作不足以判断A股整体方向，
+ 待核验。研判日期｜2026-12-15。新华社引述央行公告｜http
+ s://www.news.cn/20261214/6369ee3186934ab097b887d1c115677d/c.html\n地区
+ ｜中国　分类｜货币政策公告\n影响范围与传导｜银行负
+ 债成本、券商融资及利率敏感行业。若短端资金平稳，
+ 缩量影响有限；若资金利率上行，风险资产估值承压。\n
+ 时间｜12月14日公告，首发时刻待核，全天记录。\n最后
+ 核验｜2026-12-15
+URL:https://www.news.cn/20261214/6369ee3186934ab097b887d1c115677d/c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo6m-operation-20261215@a-share-macro-calendar
+DTSTAMP:20261214T170503Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[A] 央行流动性｜中国｜6个月期买断式逆回购操作
+ 日
+DESCRIPTION:地区｜中国　分类｜公开市场操作\n确认安排｜
+ 根据12月14日公告，计划操作5000亿元、期限182天。最终成
+ 交结果待公布。\n影响范围与传导｜银行资金与利率敏感
+ 行业。按计划操作仅兑现已知安排；若实际数量调整，
+ 超量或缩量会分别增加或收紧该期限资金供给。\n时间｜
+ 已确认操作日期，未核实具体时刻，全天记录。\n新华社
+ 引述央行公告｜https://www.news.cn/20261214/6369ee3186934ab097b887d1
+ c115677d/c.html\n最后核验｜2026-12-15
+URL:https://www.news.cn/20261214/6369ee3186934ab097b887d1c115677d/c.html
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
