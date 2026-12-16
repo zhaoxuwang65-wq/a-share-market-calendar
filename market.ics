@@ -1863,18 +1863,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-oil-2026-12-16@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261216T174008Z
+SEQUENCE:2
 DTSTART:20261216T153000Z
-SUMMARY:[B] 商品供需｜能源｜EIA 美国原油与成品油库存
-DESCRIPTION:关注商业原油、汽油、馏分油库存及炼厂开工率
- 。\n\n官方发布：https://www.eia.gov/petroleum/supply/weekly/\n官方
- 日程或规则：https://www.eia.gov/petroleum/supply/weekly/schedule.php
- \n\n地区｜美国　分类｜商品供需\n影响范围｜能源、材
- 料、下游制造\n传导｜价格及库存变化影响产业链成本与
- 利润分配\n双向情景｜供应趋紧可能改善上游定价；供应
- 宽松可能缓解下游成本。\n时间｜按官方发布日程或规则
- \n最后核验｜2026-12-09
+SUMMARY:[B][中性] 商品供需｜美国｜商业原油去库210万桶，
+ 成品油累库
+DESCRIPTION:截至12月11日，美国商业原油库存（不含战略储
+ 备）下降210万桶至4.225亿桶，《华尔街日报》调查预计增
+ 加120万桶。原油去库支持上游定价，汽油与馏分油仍累
+ 库，炼化、航空与油气板块影响分化。研判｜2026-12-17。E
+ IA｜https://www.eia.gov/petroleum/supply/weekly/　当期数据及调查
+ ｜https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-w
+ eekly-decline-e03bec8c\n关注商业原油、汽油、馏分油库存及
+ 炼厂开工率。\n\n官方发布：https://www.eia.gov/petroleum/supply/
+ weekly/\n官方日程或规则：https://www.eia.gov/petroleum/supply/week
+ ly/schedule.php\n\n地区｜美国　分类｜商品供需\n影响范围
+ ｜能源、材料、下游制造\n传导｜价格及库存变化影响产
+ 业链成本与利润分配\n双向情景｜供应趋紧可能改善上游
+ 定价；供应宽松可能缓解下游成本。\n时间｜按官方发布
+ 日程或规则\n最后核验｜2026-12-17
 URL:https://www.eia.gov/petroleum/supply/weekly/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2477,17 +2484,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-retail-20261216@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261216T174008Z
+SEQUENCE:1
 DTSTART:20261216T133000Z
-SUMMARY:[A] 消费｜美国｜零售及餐饮销售初值
-DESCRIPTION:地区｜美国　分类｜消费\n影响范围｜可选消费
- 、出口链\n传导｜美国终端销售影响进口订单预期\n双向
- 情景｜销售偏强可支持补库；偏弱可能导致零售商去库
- 存。\n时间｜官方列明发布时间，按发布地时区换算\n最
- 后核验｜2026-12-09\n官方来源：https://www.census.gov/retail/relea
- se_schedule.html
-URL:https://www.census.gov/retail/release_schedule.html
+SUMMARY:[A][中性] 消费｜美国｜11月零售额环比持平，核心
+ 零售增长0.7%
+DESCRIPTION:美国11月零售及餐饮销售额7487亿美元，季调环比
+ 0.0%，10月修订为＋0.3%。剔除汽车、汽油、建材及餐饮的
+ 核心零售增长0.7%，前值＋0.4%，路透调查＋0.4%。商品消
+ 费韧性支持出口链，但也限制利率下行空间，对大盘整
+ 体中性。研判｜2026-12-17。人口普查局报告CB26-203｜https://
+ www.census.gov/retail/marts/www/marts_current.pdf　当期调查｜https:/
+ /www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026
+ -12-16/\n地区｜美国　分类｜消费\n影响范围｜可选消费、
+ 出口链\n传导｜美国终端销售影响进口订单预期\n双向情
+ 景｜销售偏强可支持补库；偏弱可能导致零售商去库存
+ 。\n时间｜官方列明发布时间，按发布地时区换算\n最后
+ 核验｜2026-12-17\n官方来源：https://www.census.gov/retail/release_
+ schedule.html
+URL:https://www.census.gov/retail/marts/www/marts_current.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3977,8 +3992,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:openai-shanghai-supply-chain-disclosure-20261211@a-share-macro-calendar
-DTSTAMP:20261211T170927Z
-SEQUENCE:2
+DTSTAMP:20261216T174008Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[A][中性] AI硬件｜OpenAI确认上海子公司支持供应链
@@ -4001,80 +4016,96 @@ DESCRIPTION:A股整体短期增量｜中性（影响有限）；消费电
  供应商公告、试产量产、备货及订单披露；日期未公布
  不预填。\n来源｜https://www.reuters.com/world/china/openai-sets-up-
  first-mainland-china-subsidiary-2026-12-11/\n补充来源｜https://www.za
- obao.com.sg/news/china/story20261211-10141840\n最后核验｜2026-12-12
+ obao.com.sg/news/china/story20261211-10141840\n12月16日跟踪｜媒体
+ 转述郭明錤对2027年第二季度量产和全年出货量的估算。
+ 此为分析师预测，立讯组装订单的金额、歌尔声学模组
+ 定点和交付日期仍待公司公告。该线索仅更新备注。来
+ 源｜https://finance.eastmoney.com/a/202612163956423044.html\n最后核
+ 验｜2026-12-17
 URL:https://www.reuters.com/world/china/openai-sets-up-first-mainland-china
  -subsidiary-2026-12-11/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-china-trade-truce-deadline-20270110@a-share-macro-calendar
-DTSTAMP:20261211T121500Z
-SEQUENCE:0
+DTSTAMP:20261216T174008Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[S] 中美经贸｜贸易休战安排到期（关注延期）
-DESCRIPTION:地区｜中国、美国\n分类｜经贸政策到期\n影响
- 范围｜A股风险偏好、出口链、消费电子、跨境电商、家
- 电、稀土及半导体。\n背景｜商务部确认吉隆坡经贸磋商
- 联合安排延期至2027年1月10日，涉及部分关税及非关税措
- 施，并非全部关税或科技管制。\n最新进展｜2026年12月10
- 日特朗普表示将延长贸易休战；截至12月11日中方尚未确
- 认新延期条款。\n传导及双向情景｜正式延期可降低贸易
- 不确定性；额外减税或放宽限制可能带来新增利好；若
- 未延期或措施升级，出口企业成本及市场风险溢价可能
- 上升。仅如期延期不重复计为新增利好。\n时间｜现行安
- 排到期日，按全天记录；2027年1月10日为周日，关注此前
- 公告及1月11日交易反应。若正式延期，更新本事件状态
- 及新到期日期并保留历史。\n官方来源｜https://us.mofcom.gov
- .cn/zcfg/art/2026/art_5df45b62eabd45cb88c118ad4adf2d20.html\n最新报道
- ｜https://www.reuters.com/world/china/trump-says-us-will-extend-trade-tru
- ce-with-china-2026-12-10/\n中方回应｜https://apnews.com/article/94e89
- 82d64faf43f20c6ef1e95e9efc1\n最后核验｜2026-12-11
+DESCRIPTION:截至北京时间12月17日，迈阿密晚宴通稿确认芯
+ 片合作意向，尚无可核实的新关税安排到期日。原期限
+ 继续按已公布文本跟踪。来源｜https://www.mfa.gov.cn/wjb_67308
+ 5/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml\n地
+ 区｜中国、美国\n分类｜经贸政策到期\n影响范围｜A股风
+ 险偏好、出口链、消费电子、跨境电商、家电、稀土及
+ 半导体。\n背景｜商务部确认吉隆坡经贸磋商联合安排延
+ 期至2027年1月10日，涉及部分关税及非关税措施，并非全
+ 部关税或科技管制。\n最新进展｜2026年12月10日特朗普表
+ 示将延长贸易休战；截至12月11日中方尚未确认新延期条
+ 款。\n传导及双向情景｜正式延期可降低贸易不确定性；
+ 额外减税或放宽限制可能带来新增利好；若未延期或措
+ 施升级，出口企业成本及市场风险溢价可能上升。仅如
+ 期延期不重复计为新增利好。\n时间｜现行安排到期日，
+ 按全天记录；2027年1月10日为周日，关注此前公告及1月11
+ 日交易反应。若正式延期，更新本事件状态及新到期日
+ 期并保留历史。\n官方来源｜https://us.mofcom.gov.cn/zcfg/art/20
+ 26/art_5df45b62eabd45cb88c118ad4adf2d20.html\n最新报道｜https://www.r
+ euters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-20
+ 26-12-10/\n中方回应｜https://apnews.com/article/94e8982d64faf43f20c6e
+ f1e95e9efc1\n最后核验｜2026-12-17
 URL:https://us.mofcom.gov.cn/zcfg/art/2026/art_5df45b62eabd45cb88c118ad4adf
  2d20.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:g20-miami-2026@a-share-macro-calendar
-DTSTAMP:20261215T171142Z
-SEQUENCE:3
+DTSTAMP:20261216T174008Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261217
-SUMMARY:[S] 国际政治经济｜习近平赴迈阿密出席G20领导人峰
- 会
+SUMMARY:[S][利好] 国际政治经济｜迈阿密G20期间中美元首同
+ 意开展芯片合作
 LOCATION:美国迈阿密
-DESCRIPTION:峰会进展｜当地时间12月14日上午，习近平出席
- 第一阶段会议并发表讲话，议题为增长与去监管。已确
- 认讲话，具体关税或出口管制调整仍待正式文本。中国
- 外交部｜https://www.mfa.gov.cn/fyrbt_673021/202612/t20261215_12080229.
- shtml\n已确认行程｜外交部确认，习近平已于迈阿密当地
- 时间12月13日上午抵达。抵达本身未带来可定性的新增经
- 贸措施。来源｜https://www.mfa.gov.cn/web/zyxw/202612/t20261214_1207
- 8996.shtml\n行程进展｜12月13日上午习近平已离京赴迈阿密
- ，王毅、何立峰等陪同。中方出访消息来源｜https://www.mf
- a.gov.cn/zyxw/202612/t20261213_12078825.shtml\n地区｜美国迈阿密\n
- 分类｜国际政治经济峰会\n时间｜正式峰会当地时间12月1
- 4日至15日；习近平赴美行程12月13日至16日（中国外交部12
- 月11日15:00确认）；双边会晤另以正式通稿核实。按赴美
- 行程全天记录，迈阿密冬令时比北京时间晚13小时。\n影
- 响范围｜A股整体风险偏好、消费电子、跨境电商、出口
- 制造、AI算力、半导体、稀土及能源。\n已确认议题｜全
- 球经济增长与繁荣。潜在观察议题（非已确认双边议程
- ）｜中美贸易休战延期、关税及豁免、芯片与设备出口
- 管制、关键矿产、农产品采购、投资合作及地缘风险。\n
- 双向情景｜若经贸协议取得超预期进展，可能缓解出口
- 及风险溢价压力；若仅重申既有安排，新增影响有限；
- 若新增限制或谈判低于预期，相关板块可能承压。\n观察
- 重点｜12月14日至16日A股交易时段及北京时间晚间公告；
- 中美元首会晤、联合声明、正式政策文件待确认后更新
- 。与2027年1月10日贸易休战到期事件关联，避免重复计算
- 利好。\n中国外交部公告｜https://www.fmprc.gov.cn/wjdt_674879/ws
- rc_674883/202612/t20261211_12077749.shtml\n欧盟理事会正式会期｜h
- ttps://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14
- -15/\n中方记者会｜https://www.fmprc.gov.cn/web/gjhdq_676201/gjhdqzz_
- 681964/zgzyjz_148230/fyrth_688966/202612/t20261211_12077954.shtml\n最后
- 核验｜2026-12-16
-URL:https://www.mfa.gov.cn/fyrbt_673021/202612/t20261215_12080229.shtml
+DESCRIPTION:中方通稿确认，当地12月15日晚两国元首同意开
+ 展芯片领域合作，美方表达增加对华芯片出口的意愿。
+ 研判｜2026-12-17，短期对A股风险偏好偏利好。算力应用及
+ 服务器有望受益，国产芯片替代链面临竞争。具体型号
+ 、许可、交付规模及贸易休战新到期日仍待正式文件。
+ 来源｜https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674
+ 683/202612/t20261216_12080788.shtml\n峰会进展｜当地时间12月14日
+ 上午，习近平出席第一阶段会议并发表讲话，议题为增
+ 长与去监管。已确认讲话，具体关税或出口管制调整仍
+ 待正式文本。中国外交部｜https://www.mfa.gov.cn/fyrbt_673021/20
+ 2612/t20261215_12080229.shtml\n已确认行程｜外交部确认，习近
+ 平已于迈阿密当地时间12月13日上午抵达。抵达本身未带
+ 来可定性的新增经贸措施。来源｜https://www.mfa.gov.cn/web/zy
+ xw/202612/t20261214_12078996.shtml\n行程进展｜12月13日上午习近
+ 平已离京赴迈阿密，王毅、何立峰等陪同。中方出访消
+ 息来源｜https://www.mfa.gov.cn/zyxw/202612/t20261213_12078825.shtml\n
+ 地区｜美国迈阿密\n分类｜国际政治经济峰会\n时间｜正
+ 式峰会当地时间12月14日至15日；习近平赴美行程12月13日
+ 至16日（中国外交部12月11日15:00确认）；双边会晤另以正
+ 式通稿核实。按赴美行程全天记录，迈阿密冬令时比北
+ 京时间晚13小时。\n影响范围｜A股整体风险偏好、消费电
+ 子、跨境电商、出口制造、AI算力、半导体、稀土及能源
+ 。\n已确认议题｜全球经济增长与繁荣。潜在观察议题（
+ 非已确认双边议程）｜中美贸易休战延期、关税及豁免
+ 、芯片与设备出口管制、关键矿产、农产品采购、投资
+ 合作及地缘风险。\n双向情景｜若经贸协议取得超预期进
+ 展，可能缓解出口及风险溢价压力；若仅重申既有安排
+ ，新增影响有限；若新增限制或谈判低于预期，相关板
+ 块可能承压。\n观察重点｜12月14日至16日A股交易时段及
+ 北京时间晚间公告；后续关注双方公布的执行文件。与20
+ 27年1月10日贸易休战到期事件关联，避免重复计算利好。
+ \n中国外交部公告｜https://www.fmprc.gov.cn/wjdt_674879/wsrc_674883
+ /202612/t20261211_12077749.shtml\n欧盟理事会正式会期｜https://ww
+ w.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/\n中
+ 方记者会｜https://www.fmprc.gov.cn/web/gjhdq_676201/gjhdqzz_681964/zg
+ zyjz_148230/fyrth_688966/202612/t20261211_12077954.shtml\n最后核验｜2
+ 026-12-17
+URL:https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/20
+ 2612/t20261216_12080788.shtml
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4508,6 +4539,248 @@ DESCRIPTION:地区｜美国菲尼克斯　分类｜半导体产业展会\n
  间｜主办方已公布当地展期，按展期全天记录。\n来源｜
  https://www.semiconwest.org/about/welcome\n最后核验｜2026-12-16
 URL:https://www.semiconwest.org/about/welcome
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai-device-reveal-delay-20261211@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART:20261212T001700Z
+SUMMARY:[B][中性] AI硬件｜OpenAI确认首款设备首次展示推迟
+ 至2027年
+DESCRIPTION:OpenAI向《财富》确认，原计划2026年内进行的首
+ 次展示推迟至2027年。原销售预期已在2027年，单凭展示调
+ 整无法确认销售或出货延迟。研判｜2026-12-17。首发采访
+ ｜https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-i
+ n-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/\n地区
+ ｜美国、中国　分类｜产品展示延期\n板块影响｜消费电
+ 子与AI硬件的近期主题催化延后，声学供应商订单影响待
+ 核。后续若公布定点与交付可改善预期，若进一步延期
+ 则可能压制估值。\n时间｜采访报道发布于美东12月11日19
+ :17，北京时间12月12日08:17。产品具体展示日期未定。\n来
+ 源｜https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-devic
+ e-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/\n最
+ 后核验｜2026-12-17
+URL:https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-i
+ n-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-ssf-invest-rules-announced@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[A][利好] 长期资金｜全国社保基金境内投资新规公
+ 布
+DESCRIPTION:两部门明确扩展可投资品种及套保工具，直接投
+ 资经批准可涵盖股票指数投资与ETF。股票等六类资产合
+ 计上限40%，实际入市额度及速度未公布。研判｜2026-12-17
+ ，制度拓宽长线配置渠道，对市场风险承接能力偏利好
+ 。财政部｜https://tfs.mof.gov.cn/caizhengbuling/202612/t20261207_4006
+ 050.htm\n地区｜中国　分类｜长期资金入市\n影响｜宽基ETF
+ 、券商及指数成分股。新增配置可以支持需求，实际配
+ 置偏谨慎则短期流量有限。\n时间｜官方确认日期，全天
+ 记录。\n来源｜https://tfs.mof.gov.cn/caizhengbuling/202612/t20261207
+ _4006050.htm\n最后核验｜2026-12-17
+URL:https://tfs.mof.gov.cn/caizhengbuling/202612/t20261207_4006050.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-ssf-invest-rules-effective@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[A] 长期资金｜全国社保基金境内投资新规施行
+DESCRIPTION:两部门第117号令规定于本日施行。公告日为2026
+ 年12月7日。\n地区｜中国　分类｜长期资金制度生效\n影
+ 响｜新规便利长期资金配置及套保；实际买入支持流动
+ 性，若仅完成制度切换，当日增量有限。\n时间｜官方确
+ 认日期，全天记录。\n来源｜https://tfs.mof.gov.cn/caizhengbulin
+ g/202612/t20261207_4006050.htm\n最后核验｜2026-12-17
+URL:https://tfs.mof.gov.cn/caizhengbuling/202612/t20261207_4006050.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-safe-crossborder-53-notice@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[A][中性] 外汇政策｜外汇局公布跨境投融资便利化
+ 措施
+DESCRIPTION:汇发〔2026〕53号便利资本项目结汇支付、推广绿
+ 色外债并简化登记。主要改善企业资金使用效率，对大
+ 盘短期增量有限。研判｜2026-12-17。外汇局｜https://www.safe
+ .gov.cn/chongqing/2026/1214/3702.html\n地区｜中国　分类｜跨境
+ 投融资\n影响｜跨国经营企业、融资租赁及银行。办理提
+ 速有助于降低资金占用，若融资需求偏弱，实际新增融
+ 资有限。\n时间｜官方确认日期，全天记录。\n来源｜http
+ s://www.safe.gov.cn/chongqing/2026/1214/3702.html\n最后核验｜2026-12-
+ 17
+URL:https://www.safe.gov.cn/chongqing/2026/1214/3702.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-safe-crossborder-53-effective@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[A] 外汇政策｜跨境投融资便利化措施施行
+DESCRIPTION:汇发〔2026〕53号自本日施行。文件落款为12月12
+ 日，外汇局于12月14日公开。\n地区｜中国　分类｜外汇
+ 政策实施\n影响｜银行与涉外企业。便利结汇与融资可缩
+ 短资金周转，实际效果取决于业务需求和银行审核。\n时
+ 间｜官方确认日期，全天记录。\n来源｜https://www.safe.gov.
+ cn/chongqing/2026/1214/3702.html\n最后核验｜2026-12-17
+URL:https://www.safe.gov.cn/chongqing/2026/1214/3702.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-shanghai-2027@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:[B] 产业展会｜中国上海｜世界移动通信大会上海展
+DESCRIPTION:主办方确认上海展期为6月23日至25日。\n地区｜
+ 中国上海　分类｜移动通信展会\n影响｜通信设备、消费
+ 电子、端侧AI。正式采购或商用部署有助于验证收入，仅
+ 展示原型对业绩影响有限。\n时间｜官方确认日期，全天
+ 记录。\n来源｜https://www.mwcshanghai.com/register-your-interest/\n
+ 最后核验｜2026-12-17
+URL:https://www.mwcshanghai.com/register-your-interest/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202611@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART:20261216T070000Z
+SUMMARY:[B][中性] 通胀｜英国｜11月CPI同比维持3.6%
+DESCRIPTION:11月CPI同比上涨3.6%，与10月持平，略低于路透调
+ 查的3.7%。油价回落有利于实际购买力，通胀仍可能约束
+ 英国央行政策。对A股大盘传导有限。研判｜2026-12-17。调
+ 查｜https://www.reuters.com/world/uk/uk-inflation-unexpectedly-holds-36-
+ november-2026-12-16/\n地区｜英国　分类｜通胀\n影响｜对英
+ 出口及全球利率敏感资产。通胀放缓可缓解利率压力，
+ 再加速则相反。\n时间｜伦敦12月16日07:00，北京时间15:00
+ 。\n来源｜https://www.ons.gov.uk/releases/consumerpriceinflationuknove
+ mber2026\n最后核验｜2026-12-17
+URL:https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-trade-202611@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART:20261215T235000Z
+SUMMARY:[B][中性] 外贸｜日本｜11月进出口初值
+DESCRIPTION:11月出口同比增长11.5%，低于路透调查15.1%，进口
+ 增长27.5%。出口扩张与能源进口成本上升并存，对A股整
+ 体影响分化。研判｜2026-12-17。财务省｜https://www.customs.go
+ .jp/toukei/shinbun/trade-st_e/2026/2026114e.pdf　调查｜https://www.reu
+ ters.com/markets/asia/japan-exports-rise-115-yearyear-november-2026-12-16/
+ \n地区｜日本　分类｜国际贸易\n影响｜亚洲设备、电子
+ 、汽车及能源链。出口订单走强可支撑生产，进口价格
+ 上行则压缩利润。\n时间｜财务省日程，日本时间08:50，
+ 北京时间07:50。\n来源｜https://www.customs.go.jp/toukei/shinbun/tr
+ ade-st_e/2026/2026114e.pdf\n最后核验｜2026-12-17
+URL:https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026114e.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-trade-202612@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART:20270120T235000Z
+SUMMARY:[B] 外贸｜日本｜12月及全年进出口初值
+DESCRIPTION:日本财务省定期发布贸易统计初值。\n地区｜日
+ 本　分类｜国际贸易\n影响｜亚洲设备、电子、汽车及能
+ 源链。出口订单走强可支撑生产，进口价格上行则压缩
+ 利润。\n时间｜财务省日程，日本时间08:50，北京时间07:5
+ 0。\n来源｜https://www.customs.go.jp/toukei/calendar/calend_e.htm\n最
+ 后核验｜2026-12-17
+URL:https://www.customs.go.jp/toukei/calendar/calend_e.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-trade-202701@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART:20270216T235000Z
+SUMMARY:[B] 外贸｜日本｜1月进出口初值
+DESCRIPTION:日本财务省定期发布贸易统计初值。\n地区｜日
+ 本　分类｜国际贸易\n影响｜亚洲设备、电子、汽车及能
+ 源链。出口订单走强可支撑生产，进口价格上行则压缩
+ 利润。\n时间｜财务省日程，日本时间08:50，北京时间07:5
+ 0。\n来源｜https://www.customs.go.jp/toukei/calendar/calend_e.htm\n最
+ 后核验｜2026-12-17
+URL:https://www.customs.go.jp/toukei/calendar/calend_e.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-trade-202702@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART:20270316T235000Z
+SUMMARY:[B] 外贸｜日本｜2月进出口初值
+DESCRIPTION:日本财务省定期发布贸易统计初值。\n地区｜日
+ 本　分类｜国际贸易\n影响｜亚洲设备、电子、汽车及能
+ 源链。出口订单走强可支撑生产，进口价格上行则压缩
+ 利润。\n时间｜财务省日程，日本时间08:50，北京时间07:5
+ 0。\n来源｜https://www.customs.go.jp/toukei/calendar/calend_e.htm\n最
+ 后核验｜2026-12-17
+URL:https://www.customs.go.jp/toukei/calendar/calend_e.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-trade-202703@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART:20270420T235000Z
+SUMMARY:[B] 外贸｜日本｜3月及财年进出口初值
+DESCRIPTION:日本财务省定期发布贸易统计初值。\n地区｜日
+ 本　分类｜国际贸易\n影响｜亚洲设备、电子、汽车及能
+ 源链。出口订单走强可支撑生产，进口价格上行则压缩
+ 利润。\n时间｜财务省日程，日本时间08:50，北京时间07:5
+ 0。\n来源｜https://www.customs.go.jp/toukei/calendar/calend_e.htm\n最
+ 后核验｜2026-12-17
+URL:https://www.customs.go.jp/toukei/calendar/calend_e.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20270120@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:[B] 原油供需｜国际｜IEA 1月石油市场报告
+DESCRIPTION:地区｜全球　分类｜能源供需\n影响范围｜石油
+ 开采、炼化、航空、化工。报告更新供需预测及库存；
+ 供应趋紧可能支持上游利润，供应宽松则有利下游成本
+ 。\n时间｜主办方已列报告日期，具体发布时间待核，全
+ 天记录。\n官方来源｜https://www.iea.org/events/oil-market-report-
+ january-2027\n最后核验｜2026-12-17
+URL:https://www.iea.org/events/oil-market-report-january-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20270212@a-share-macro-calendar
+DTSTAMP:20261216T174008Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[B] 原油供需｜国际｜IEA 2月石油市场报告
+DESCRIPTION:地区｜全球　分类｜能源供需\n影响范围｜石油
+ 开采、炼化、航空、化工。报告更新供需预测及库存；
+ 供应趋紧可能支持上游利润，供应宽松则有利下游成本
+ 。\n时间｜主办方已列报告日期，具体发布时间待核，全
+ 天记录。\n官方来源｜https://www.iea.org/events/oil-market-report-
+ february-2027\n最后核验｜2026-12-17
+URL:https://www.iea.org/events/oil-market-report-february-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
