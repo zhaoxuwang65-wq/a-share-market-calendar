@@ -1039,19 +1039,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-2026-12-17@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261217T170647Z
+SEQUENCE:2
 DTSTART:20261217T131500Z
-SUMMARY:[A] 货币政策｜欧元区｜欧洲央行利率决议
-DESCRIPTION:关注存款便利利率与政策声明，观察欧元和欧洲
- 融资环境。\n\n官方发布：https://www.ecb.europa.eu/press/govcdec/
- mopo/html/index.en.html\n官方日程或规则：https://www.ecb.europa.eu
- /press/calendars/mgcgc/html/index.en.html\n\n地区｜欧元区　分类
- ｜货币政策\n影响范围｜外汇、跨境资金、海外需求\n传
- 导｜利率变化影响相对收益率及融资成本\n双向情景｜偏
- 紧可能支撑当地货币；偏松可能改善融资条件。\n时间｜
- 按官方发布日程或规则\n最后核验｜2026-12-09
-URL:https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html
+SUMMARY:[A][中性] 货币政策｜欧洲央行加息25个基点，存款
+ 利率升至2.75%
+DESCRIPTION:存款便利利率从2.50%升至2.75%，符合路透事前调
+ 查。欧洲融资成本上升对出口需求与成长估值形成压力
+ ，但加息幅度已在预期内，对A股整体的短期新增影响判
+ 断为中性。研判｜2026-12-18。官方决议｜https://www.ecb.europa
+ .eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds2612
+ 17~7bd3260d91.en.pdf　调查｜https://www.reuters.com/world/ecb-hike-rat
+ es-december-17-again-next-quarter-economists-say-2026-12-09/\n关注存款
+ 便利利率与政策声明，观察欧元和欧洲融资环境。\n\n官
+ 方发布：https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.htm
+ l\n官方日程或规则：https://www.ecb.europa.eu/press/calendars/mgcgc
+ /html/index.en.html\n\n地区｜欧元区　分类｜货币政策\n影响
+ 范围｜外汇、跨境资金、海外需求\n传导｜利率变化影响
+ 相对收益率及融资成本\n双向情景｜偏紧可能支撑当地货
+ 币；偏松可能改善融资条件。\n时间｜按官方发布日程或
+ 规则\n最后核验｜2026-12-18
+URL:https://www.ecb.europa.eu/press/press_conference/monetary-policy-statem
+ ent/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2687,17 +2696,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:uk-boe-20261217@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261217T170647Z
+SEQUENCE:1
 DTSTART:20261217T120000Z
-SUMMARY:[A] 货币政策｜英国｜英国央行利率决定与纪要
-DESCRIPTION:地区｜英国　分类｜货币政策\n影响范围｜英镑
- 、英国国债、欧洲资产\n传导｜投票分布影响英镑利率路
- 径定价\n双向情景｜偏紧可能推高英债收益率；偏松可能
- 降低融资成本。\n时间｜官方列明发布时间，按发布地时
- 区换算\n最后核验｜2026-12-09\n官方来源：https://www.bankofeng
- land.co.uk/monetary-policy/upcoming-mpc-dates
-URL:https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+SUMMARY:[A][中性] 货币政策｜英国央行以5比4维持利率4%
+DESCRIPTION:政策利率维持4%，四名委员支持加息25个基点。
+ 路透事前调查中略过半数预计升至4.25%。暂缓收紧有利于
+ 英国融资需求，接近对半的投票仍限制利率下行空间；
+ 对A股出口和估值的综合影响有限。研判｜2026-12-18。央行
+ 纪要｜https://www.bankofengland.co.uk/monetary-policy-summary-and-minut
+ es/2026/december-2026　调查｜https://www.reuters.com/world/boe-hike-ra
+ tes-425-december-17-majority-view-flips-hold-2026-12-11/\n地区｜英国
+ 　分类｜货币政策\n影响范围｜英镑、英国国债、欧洲资
+ 产\n传导｜投票分布影响英镑利率路径定价\n双向情景｜
+ 偏紧可能推高英债收益率；偏松可能降低融资成本。\n时
+ 间｜官方列明发布时间，按发布地时区换算\n最后核验｜
+ 2026-12-18\n官方来源：https://www.bankofengland.co.uk/monetary-policy
+ /upcoming-mpc-dates
+URL:https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/202
+ 6/december-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4028,34 +4045,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-china-trade-truce-deadline-20270110@a-share-macro-calendar
-DTSTAMP:20261216T174008Z
-SEQUENCE:1
+DTSTAMP:20261217T170647Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:[S] 中美经贸｜贸易休战安排到期（关注延期）
-DESCRIPTION:截至北京时间12月17日，迈阿密晚宴通稿确认芯
- 片合作意向，尚无可核实的新关税安排到期日。原期限
- 继续按已公布文本跟踪。来源｜https://www.mfa.gov.cn/wjb_67308
- 5/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml\n地
- 区｜中国、美国\n分类｜经贸政策到期\n影响范围｜A股风
- 险偏好、出口链、消费电子、跨境电商、家电、稀土及
- 半导体。\n背景｜商务部确认吉隆坡经贸磋商联合安排延
- 期至2027年1月10日，涉及部分关税及非关税措施，并非全
- 部关税或科技管制。\n最新进展｜2026年12月10日特朗普表
- 示将延长贸易休战；截至12月11日中方尚未确认新延期条
- 款。\n传导及双向情景｜正式延期可降低贸易不确定性；
- 额外减税或放宽限制可能带来新增利好；若未延期或措
- 施升级，出口企业成本及市场风险溢价可能上升。仅如
- 期延期不重复计为新增利好。\n时间｜现行安排到期日，
- 按全天记录；2027年1月10日为周日，关注此前公告及1月11
- 日交易反应。若正式延期，更新本事件状态及新到期日
- 期并保留历史。\n官方来源｜https://us.mofcom.gov.cn/zcfg/art/20
- 26/art_5df45b62eabd45cb88c118ad4adf2d20.html\n最新报道｜https://www.r
- euters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-20
- 26-12-10/\n中方回应｜https://apnews.com/article/94e8982d64faf43f20c6e
- f1e95e9efc1\n最后核验｜2026-12-17
-URL:https://us.mofcom.gov.cn/zcfg/art/2026/art_5df45b62eabd45cb88c118ad4adf
- 2d20.html
+SUMMARY:[S] 中美经贸｜原1月10日期限跟踪：商务部明确推进
+ 延期
+DESCRIPTION:12月17日商务部明确双方经贸团队将落实吉隆坡
+ 经贸磋商联合安排进一步延期。通稿未列新到期日、税
+ 率或下一轮谈判日期。此条保留原安排的日期作为核查
+ 节点。来源｜https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n1
+ 2y17r/index.html\n截至北京时间12月17日，迈阿密晚宴通稿确
+ 认芯片合作意向，尚无可核实的新关税安排到期日。原
+ 期限继续按已公布文本跟踪。来源｜https://www.mfa.gov.cn/wjb
+ _673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml
+ \n地区｜中国、美国\n分类｜经贸政策到期\n影响范围｜A
+ 股风险偏好、出口链、消费电子、跨境电商、家电、稀
+ 土及半导体。\n背景｜商务部确认吉隆坡经贸磋商联合安
+ 排延期至2027年1月10日，涉及部分关税及非关税措施，并
+ 非全部关税或科技管制。\n最新进展｜2026年12月10日特朗
+ 普表示将延长贸易休战；截至12月11日中方尚未确认新延
+ 期条款。\n传导及双向情景｜正式延期可降低贸易不确定
+ 性；额外减税或放宽限制可能带来新增利好；若未延期
+ 或措施升级，出口企业成本及市场风险溢价可能上升。
+ 仅如期延期不重复计为新增利好。\n时间｜现行安排到期
+ 日，按全天记录；2027年1月10日为周日，关注此前公告及1
+ 月11日交易反应。若正式延期，更新本事件状态及新到期
+ 日期并保留历史。\n官方来源｜https://us.mofcom.gov.cn/zcfg/art
+ /2026/art_5df45b62eabd45cb88c118ad4adf2d20.html\n最新报道｜https://ww
+ w.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china
+ -2026-12-10/\n中方回应｜https://apnews.com/article/94e8982d64faf43f20
+ c6ef1e95e9efc1\n最后核验｜2026-12-18
+URL:https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.htm
+ l
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4110,18 +4132,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iea-coal-2026@a-share-macro-calendar
-DTSTAMP:20261211T170927Z
-SEQUENCE:0
+DTSTAMP:20261217T170647Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:[B] 商品供需｜国际｜IEA《煤炭2026》年度报告
-DESCRIPTION:地区｜国际　分类｜煤炭供需\n影响范围｜煤炭
- 、火电与高耗能制造\n传导与双向情景｜报告评估至2031
- 年的供需与贸易。供应宽松可能降低火电燃料成本，供
- 应趋紧则可能改善煤企定价。\n时间｜官方公布日期，全
- 天记录。\n官方来源｜https://www.iea.org/events/coal-2026\n最后
- 核验｜2026-12-12
-URL:https://www.iea.org/events/coal-2026
+SUMMARY:[B][中性] 商品供需｜IEA预计2026年全球煤炭需求升至
+ 89亿吨
+DESCRIPTION:IEA估算2026年全球煤炭需求比上年增加6500万吨至
+ 约89亿吨，全年数字仍为估算。天然气价格走高支持煤炭
+ 替代需求；煤企定价与火电、耗能制造的成本方向相反
+ ，对大盘短期增量判断中性。研判｜2026-12-18。报告｜http
+ s://www.iea.org/reports/coal-2026/demand\n地区｜国际　分类｜煤
+ 炭供需\n影响范围｜煤炭、火电与高耗能制造\n传导与双
+ 向情景｜报告评估至2031年的供需与贸易。供应宽松可能
+ 降低火电燃料成本，供应趋紧则可能改善煤企定价。\n时
+ 间｜官方公布日期，全天记录。\n官方来源｜https://www.iea
+ .org/events/coal-2026\n最后核验｜2026-12-18
+URL:https://www.iea.org/reports/coal-2026/demand
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4781,6 +4808,287 @@ DESCRIPTION:地区｜全球　分类｜能源供需\n影响范围｜石油
  天记录。\n官方来源｜https://www.iea.org/events/oil-market-report-
  february-2027\n最后核验｜2026-12-17
 URL:https://www.iea.org/events/oil-market-report-february-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-us-kuala-lumpur-extension-briefing-20261217@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[S][利好] 中美经贸｜商务部明确将落实吉隆坡联合
+ 安排进一步延期
+DESCRIPTION:对比此前美方表态，中方此次公开明确落实延期
+ 方向，有助降低出口商近期关税不确定性，短期对A股风
+ 险偏好偏利好。新增减税幅度与新期限均待双方文本。
+ 研判｜2026-12-18。商务部实录｜https://www.mofcom.gov.cn/xwfbzt/2
+ 026/swbzklxxwfbh2026n12y17r/index.html\n地区｜中国、美国　分类
+ ｜经贸表态\n影响范围｜出口制造、家电、消费电子及跨
+ 境电商。延期有助于安排订单和库存；若落地范围较窄
+ ，改善幅度有限。\n时间｜按12月17日公开答问日全天记
+ 录，答问时刻待核。\n官方来源｜https://www.mofcom.gov.cn/xwfb
+ zt/2026/swbzklxxwfbh2026n12y17r/index.html\n最后核验｜2026-12-18
+URL:https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.htm
+ l
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-rates-effective-20261223@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:[A] 货币政策｜欧洲央行三项新利率生效
+DESCRIPTION:地区｜欧元区　分类｜利率生效\n12月17日公布的
+ 存款便利、主要再融资、边际贷款利率分别调整至2.75%、
+ 2.90%、3.15%。\n影响范围｜银行、欧元及对欧出口。融资
+ 成本上升可能压低需求；若预期已充分反映，执行日新
+ 增影响有限。\n时间｜官方列出生效日，全天记录。\n官
+ 方来源｜https://www.ecb.europa.eu/press/press_conference/monetary-poli
+ cy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf\n最后核验｜202
+ 6-12-18
+URL:https://www.ecb.europa.eu/press/press_conference/monetary-policy-statem
+ ent/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-hicp-final-202611@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20261217T100000Z
+SUMMARY:[B][中性] 通胀｜欧元区11月HICP终值同比上涨3.7%
+DESCRIPTION:终值3.7%，低于10月4.0%，与12月1日初值相同。通
+ 胀回落有利于购买力，但终值确认对欧债及对欧出口估
+ 值的新增信息有限。研判｜2026-12-18。欧盟统计局｜https:/
+ /ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap\n地
+ 区｜欧元区　分类｜通胀终值\n影响范围与情景｜通胀降
+ 温有助缓解融资压力，能源成本反弹则挤压制造利润。\n
+ 时间｜12月17日北京时间18:00。时刻核对｜https://investember.
+ com/calendar/ea/inflation\n官方来源｜https://ec.europa.eu/eurostat/we
+ b/products-euro-indicators/w/2-17122026-ap\n最后核验｜2026-12-18
+URL:https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026
+ -ap
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-hicp-flash-202612@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270106T100000Z
+SUMMARY:[B] 通胀｜欧元区12月HICP初值
+DESCRIPTION:地区｜欧元区　分类｜通胀初值\n影响范围｜欧
+ 债、欧元与对欧出口制造。通胀高于预期可能推高利率
+ 与企业成本，低于预期则可能改善融资条件。\n时间｜欧
+ 盟统计局11月终值报告列明下期日期，财经日程列10:00 UTC
+ ，北京时间18:00。时刻来源｜https://investember.com/calendar/ea/
+ inflation-flash\n官方来源｜https://ec.europa.eu/eurostat/web/products
+ -euro-indicators/w/2-17122026-ap\n最后核验｜2026-12-18
+URL:https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026
+ -ap
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202612@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270120T070000Z
+SUMMARY:[B] 通胀｜英国｜2026年12月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间15:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202701@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270217T070000Z
+SUMMARY:[B] 通胀｜英国｜2027年1月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间15:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202702@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270324T070000Z
+SUMMARY:[B] 通胀｜英国｜2027年2月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间15:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202703@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270421T060000Z
+SUMMARY:[B] 通胀｜英国｜2027年3月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间14:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202704@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270519T060000Z
+SUMMARY:[B] 通胀｜英国｜2027年4月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间14:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202705@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270616T060000Z
+SUMMARY:[B] 通胀｜英国｜2027年5月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间14:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202706@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270721T060000Z
+SUMMARY:[B] 通胀｜英国｜2027年6月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间14:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202707@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270818T060000Z
+SUMMARY:[B] 通胀｜英国｜2027年7月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间14:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202708@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20270915T060000Z
+SUMMARY:[B] 通胀｜英国｜2027年8月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间14:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202709@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20271020T060000Z
+SUMMARY:[B] 通胀｜英国｜2027年9月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间14:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202710@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20271117T070000Z
+SUMMARY:[B] 通胀｜英国｜2027年10月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间15:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-cpi-202711@a-share-macro-calendar
+DTSTAMP:20261217T170647Z
+SEQUENCE:0
+DTSTART:20271215T070000Z
+SUMMARY:[B] 通胀｜英国｜2027年11月居民消费价格指数
+DESCRIPTION:地区｜英国　分类｜通胀\n关注总CPI、核心CPI及
+ 服务价格。通胀偏高可能抬高英债收益率并影响利率敏
+ 感资产；通胀降温有助缓解英国消费压力，可能支持对
+ 英出口。\n时间｜英国统计局已确认伦敦时间07:00，北京
+ 时间15:00。\n官方来源｜https://www.ons.gov.uk/releasecalendar?keyw
+ ords=consumer+price+inflation&limit=100&release-type=type-upcoming\n最后
+ 核验｜2026-12-18
+URL:https://www.ons.gov.uk/releasecalendar?keywords=consumer+price+inflatio
+ n&limit=100&release-type=type-upcoming
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
