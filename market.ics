@@ -3663,21 +3663,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ftse-a50-effective-202612@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261219T172347Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[A] 指数调样｜中国｜富时中国A50等指数季度调整生
  效
-DESCRIPTION:地区｜中国　分类｜指数调样\n影响范围｜A股大
- 盘股及指数基金\n传导｜季度调样改变跟踪组合权重\n双
- 向情景｜调入可能产生配置需求；调出可能产生反向交
- 易。\n时间｜已核实日期，按全天记录\n最后核验｜2026-12
- -09\n自当日开市生效。\n官方来源：https://www.lseg.com/en/medi
- a-centre/press-releases/ftse-russell/2026/ftse-china-index-series-quarterl
- y-review-q4-2026
+DESCRIPTION:新增变化｜本轮名单已于12月2日公布，12月21日
+ 开市按新权重运行。按公告执行。\n直接影响板块与方向
+ ｜调入的银行、电力等权重获得被动配置，部分半导体
+ 、电子股面临减配。\n下一交易日关注度及依据｜高。12
+ 月21日开市启用新名单。\n验证信号｜调整前收盘成交集
+ 中度、启用后的指数成分和权重。提前调仓可能削弱生
+ 效日交易冲击。\n首次公开/生效时间｜12月2日公告，12月
+ 18日收市后调整，12月21日开市采用。\n地区｜中国　分类
+ ｜指数调整公告\n原文｜https://www.lseg.com/en/media-centre/press
+ -releases/ftse-russell/2026/ftse-china-index-series-quarterly-review-q4-20
+ 26\n时间确认｜开市生效。最后核验｜2026-12-20
 URL:https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/f
  tse-china-index-series-quarterly-review-q4-2026
+RELATED-TO:ftse-a50-announcement-202612@a-share-macro-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5337,6 +5342,136 @@ DESCRIPTION:地区｜日本　分类｜货币政策\n影响范围｜日元
  3日日本时间08:50，北京时间同日07:50。\n官方来源｜https:/
  /www.boj.or.jp/en/about/calendar\n最后核验｜2026-12-19
 URL:https://www.boj.or.jp/en/about/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nia-hainan-20261217@a-share-macro-calendar
+DTSTAMP:20261219T172347Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[B][中性] 入境旅游政策｜海南专项免签由61国扩大
+ 至81国
+DESCRIPTION:新增变化｜海南专项新增20国。叠加全国性免签
+ 后共覆盖108国，两者适用条件有别。范围集中于海南，
+ 研判对A股整体短期中性。\n直接影响板块与方向｜机场
+ 、酒店、景区和入境游服务商有望受益，航班供给与游
+ 客消费决定兑现幅度，免税销售仍取决于实际购物。\n下
+ 一交易日关注度及依据｜高。12月18日已有多只海南概念
+ 股涨停。\n验证信号｜新增客源国到港人次、国际航班客
+ 座率、酒店入住率及人均消费。\n首次公开/生效时间｜20
+ 26-12-17公告，首四项12月18日实施，后两项2027年2月1日实
+ 施。新增国普通护照持有人经海南开放口岸入境，限海
+ 南省内短期停留最多30天；工作、学习、新闻采访仍须事
+ 先办签证。\n地区｜中国海南　分类｜入境旅游政策\n口
+ 径说明｜https://www.nia.gov.cn/n897453/c1832164/content.html\n原文
+ ｜https://www.nia.gov.cn/n741440/n741542/c1832135/content.html\n时间确
+ 认｜官方日期，按全天记录。\n最后核验及研判｜2026-12-2
+ 0
+URL:https://www.nia.gov.cn/n741440/n741542/c1832135/content.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nia-hainan-phase1-20261218@a-share-macro-calendar
+DTSTAMP:20261219T172347Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[B][中性] 政策实施｜海南免签扩围落地，首批旅客
+ 入境
+DESCRIPTION:新增变化｜首四项实施。海口首批有11名老挝旅
+ 客适用扩围政策入境，证实通道可用。单一航班不足以
+ 判断客流增速。属原公告兑现，对大盘短期中性。\n直接
+ 影响板块与方向｜航空、酒店及医疗旅游受益于入境和
+ 就医停留便利；运力与接待需求仍约束收入。\n下一交易
+ 日关注度及依据｜高。首批客流已可观察，海南板块12月
+ 18日多股涨停。\n验证信号｜边检后续入境人次及医疗机
+ 构接诊量。\n首次公开/生效时间｜12月17日公告，12月18日
+ 实施；同日起便利快捷通关、船员换班及指定机构外籍
+ 患者办理就医停留手续。\n地区｜中国海南　分类｜入境
+ 旅游政策实施\n首日来源｜https://hi.people.com.cn/n2/2026/1219/c
+ 231190-41783769.html\n原文｜https://www.nia.gov.cn/n741440/n741542/c183
+ 2135/content.html\n时间确认｜官方日期，按全天记录。\n最
+ 后核验及研判｜2026-12-20
+URL:https://www.nia.gov.cn/n741440/n741542/c1832135/content.html
+RELATED-TO:cn-nia-hainan-20261217@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nia-hainan-phase2-20270201@a-share-macro-calendar
+DTSTAMP:20261219T172347Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[B] 政策实施｜海南免签开放广州白云机场中转并试
+ 点证件服务码
+DESCRIPTION:新增变化｜符合海南专项免签条件者可经广州白
+ 云机场办理入境，24小时内搭乘国内航班赴琼；返程也可
+ 经白云机场在24小时内出境。中转期间活动限广州市。同
+ 期试点出入境证件服务码。\n直接影响板块与方向｜广州
+ 枢纽、海南机场及入境游服务商可能获得中转客流；分
+ 流既有直飞旅客时净增量较小。\n下一交易日关注度及依
+ 据｜中。实施日在即的验证点为航司和口岸实际办理情
+ 况。\n验证信号｜经广州赴琼中转量、航线班次、服务码
+ 使用量。\n首次公开/生效时间｜2026-12-17公告，2027-02-01实
+ 施，日期已确认。\n地区｜中国广东、海南　分类｜入境
+ 旅游政策实施\n原文｜https://www.nia.gov.cn/n741440/n741542/c18321
+ 35/content.html\n时间确认｜官方日期，按全天记录。\n最后
+ 核验｜2026-12-20
+URL:https://www.nia.gov.cn/n741440/n741542/c1832135/content.html
+RELATED-TO:cn-nia-hainan-20261217@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-miit-humanoid-20261218@a-share-macro-calendar
+DTSTAMP:20261219T172347Z
+SEQUENCE:0
+DTSTART:20261218T004700Z
+SUMMARY:[B][中性] 机器人产业政策｜九部门公布人形机器人
+ 标准体系建设指南
+DESCRIPTION:新增变化｜征求意见稿转为正式指南，目标到202
+ 8年制定至少100项关键标准，推动超过200家企事业单位参
+ 与推广。对A股整体短期中性，目标未直接形成采购订单
+ 。\n直接影响板块与方向｜整机、零部件、检测认证机构
+ 有望获得接口统一和测试需求，适配与认证亦可能增加
+ 成本。\n下一交易日关注度及依据｜中。政策在开盘前发
+ 布，当日电机、自动化设备收跌，尚无充分证据将跌幅
+ 归因于指南。\n验证信号｜具体标准立项、检测要求、招
+ 标采用情况。\n首次公开/生效时间｜文件12月10日成文，
+ 工信部网页12月18日北京时间08:47发布。\n地区｜中国　分
+ 类｜产业标准\n官方附件｜https://www.miit.gov.cn/cms_files/filem
+ anager/1226211233/attach/202612/2fc9fa3bc63b4afa833da9a75f489aab.pdf\n原
+ 文｜https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739
+ 883264e1f5e65be.html\n时间确认｜官方发布时间已确认。\n最
+ 后核验及研判｜2026-12-20
+URL:https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883
+ 264e1f5e65be.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ftse-a50-announcement-202612@a-share-macro-calendar
+DTSTAMP:20261219T172347Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:[A][中性] 指数调样｜富时中国A50公布季度名单，八
+ 进八出
+DESCRIPTION:新增变化｜A50调入江苏银行、宁波银行、平安银
+ 行等8只，调出兆易创新、澜起科技、天孚通信等8只。跟
+ 踪资金在个股间再配置，对大盘短期中性。\n直接影响板
+ 块与方向｜调入的银行、电力等权重获得被动配置，部
+ 分半导体、电子股面临减配。\n下一交易日关注度及依据
+ ｜高。12月21日开市启用新名单。\n验证信号｜调整前收
+ 盘成交集中度、启用后的指数成分和权重。提前调仓可
+ 能削弱生效日交易冲击。\n首次公开/生效时间｜12月2日
+ 公告，12月18日收市后调整，12月21日开市采用。\n地区｜
+ 中国　分类｜指数调整公告\n原文｜https://www.lseg.com/en/med
+ ia-centre/press-releases/ftse-russell/2026/ftse-china-index-series-quarter
+ ly-review-q4-2026\n时间确认｜官方日期，按全天记录。\n最
+ 后核验及研判｜2026-12-20
+URL:https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/f
+ tse-china-index-series-quarterly-review-q4-2026
+RELATED-TO:ftse-a50-effective-202612@a-share-macro-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
