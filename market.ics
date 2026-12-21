@@ -751,20 +751,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-lpr-2026-12-21@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261221T174012Z
+SEQUENCE:2
 DTSTART:20261221T010000Z
-SUMMARY:[A] 信贷利率｜中国｜1 年期及 5 年期以上 LPR
-DESCRIPTION:按全国银行间同业拆借中心规则排期，12 月 20 
- 日为周日。对照两档报价，观察企业和住房贷款的定价
- 基准。\n\n官方发布：https://www.chinamoney.com.cn/chinese/bklpr/\n
- 官方日程或规则：https://www.chinamoney.com.cn/chinese/rdgz/2024072
- 2/2921782.html\n\n地区｜中国　分类｜信贷利率\n影响范围｜
- 银行、房地产、实体融资\n传导｜报价变化影响浮息贷款
- 定价\n双向情景｜下调可能降低借款人成本并压缩息差；
- 持平可能减轻重定价压力。\n时间｜按官方发布日程或规
- 则\n最后核验｜2026-12-09
-URL:https://www.chinamoney.com.cn/chinese/bklpr/
+SUMMARY:[A][中性] 信贷利率｜12月LPR持平，1年期3.00%、5年期
+ 以上3.50%
+DESCRIPTION:新增变化｜两档报价与11月20日同口径均持平，
+ 变动均为0个基点。基准未提供新的降息刺激，对大盘短
+ 期中性。 研判日期：2026-12-22。\n直接影响板块与方向｜
+ 银行避免本轮基准下调带来的息差压力，企业和住房借
+ 款人也未从本轮报价获得额外降息。\n下一交易日关注度
+ 及依据｜中。报价已落地，贷款实际加点仍可变动。\n验
+ 证信号｜新发贷款实际利率、按揭加点、后续月度报价
+ 。\n首次公开/生效时间｜北京时间12月21日09:00公布。前
+ 值原文 https://www.chinamoney.com.cn/chinese/rdgz/20261120/3453464.html
+  ；当期公告转载 https://dfjrjgj.hlj.gov.cn/hljjrjd/c113136/202612/c
+ 00_32006587.shtml\n原文｜https://www.chinamoney.org.cn/chinese/bklpr/\n
+ 地区｜中国　分类｜信贷利率\n最后核验｜2026-12-22
+URL:https://www.chinamoney.org.cn/chinese/bklpr/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -806,20 +810,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-option-2026-12-23@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261221T174012Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:[B] 衍生品｜A 股｜上证 50ETF 期权到期日
-DESCRIPTION:按交易所规则排期。可对照近月合约持仓变化与
- 标的成交量。\n\n官方发布：https://www.sse.com.cn/lawandrules/ss
- elawsrules2025/option/c/c_20250611_10781552.shtml\n\n地区｜中国　分
- 类｜衍生品\n影响范围｜上证50ETF及其权重股\n传导｜临
- 近行权时套保与移仓改变成交分布\n双向情景｜集中平仓
- 可能放大波动；提前移仓可能减轻到期影响。\n时间｜已
- 核实日期，按全天记录\n最后核验｜2026-12-08
-URL:https://www.sse.com.cn/lawandrules/sselawsrules2025/option/c/c_20250611
- _10781552.shtml
+SUMMARY:[B] 衍生品｜沪深9个ETF期权品种的12月合约到期行权
+DESCRIPTION:新增变化｜沪深交易所确认最后交易日、行权日
+ 和到期日均为12月23日。上海涵盖50、300、500和两只科创50
+ ETF期权；深圳涵盖300、创业板、500及深证100ETF期权。\n直
+ 接影响板块与方向｜移仓和对冲可能放大标的ETF尾盘成
+ 交；合约已提前移仓时影响较小。\n下一交易日关注度及
+ 依据｜中。到期临近，影响取决于剩余持仓。\n验证信号
+ ｜近月持仓、行权量、ETF尾盘成交。\n首次公开/生效时
+ 间｜沪市12月18日公告，深市公告见 https://www.szse.cn/option/
+ notice/notify/t20261217_624453.html?updatetime=short 。12月23日为交
+ 易日节点，全天记录。\n原文｜https://star.sse.com.cn/assortmen
+ t/options/disclo/update/c/c_20261215_10840884.shtml\n地区｜中国　分
+ 类｜衍生品\n最后核验｜2026-12-22
+URL:https://star.sse.com.cn/assortment/options/disclo/update/c/c_20261215_1
+ 0840884.shtml
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3663,23 +3672,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ftse-a50-effective-202612@a-share-macro-calendar
-DTSTAMP:20261219T172347Z
-SEQUENCE:1
+DTSTAMP:20261221T174012Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:[A] 指数调样｜中国｜富时中国A50等指数季度调整生
- 效
-DESCRIPTION:新增变化｜本轮名单已于12月2日公布，12月21日
- 开市按新权重运行。按公告执行。\n直接影响板块与方向
- ｜调入的银行、电力等权重获得被动配置，部分半导体
- 、电子股面临减配。\n下一交易日关注度及依据｜高。12
- 月21日开市启用新名单。\n验证信号｜调整前收盘成交集
- 中度、启用后的指数成分和权重。提前调仓可能削弱生
- 效日交易冲击。\n首次公开/生效时间｜12月2日公告，12月
- 18日收市后调整，12月21日开市采用。\n地区｜中国　分类
- ｜指数调整公告\n原文｜https://www.lseg.com/en/media-centre/press
- -releases/ftse-russell/2026/ftse-china-index-series-quarterly-review-q4-20
- 26\n时间确认｜开市生效。最后核验｜2026-12-20
+SUMMARY:[A][中性] 指数调样｜富时中国A50季度调整生效，八
+ 进八出
+DESCRIPTION:新增变化｜已到公告指定启用日，八进八出属于
+ 既有名单兑现。被动配置在成分股之间调整，对大盘短
+ 期增量中性。 研判日期：2026-12-22。\n直接影响板块与方
+ 向｜调入的银行、电力股获配置，部分电子股被减配；
+ 提前调仓可减弱生效日冲击。\n下一交易日关注度及依据
+ ｜低。名单已提前公布且主要换仓窗口已过。\n验证信号
+ ｜跟踪组合权重及偏离度。\n首次公开/生效时间｜12月2
+ 日公告，18日收盘后调整，21日开市生效。\n原文｜https://
+ www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-china-i
+ ndex-series-quarterly-review-q4-2026\n地区｜中国　分类｜指数调
+ 样\n最后核验｜2026-12-22
 URL:https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/f
  tse-china-index-series-quarterly-review-q4-2026
 RELATED-TO:ftse-a50-announcement-202612@a-share-macro-calendar
@@ -4398,21 +4407,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ndx-annual-eff-2026@a-share-macro-calendar
-DTSTAMP:20261213T175249Z
-SEQUENCE:0
+DTSTAMP:20261221T174012Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:[B] 指数调样｜美国｜纳斯达克100年度调整生效
-DESCRIPTION:地区｜美国　分类｜指数调样\n影响范围｜美股
- 指数基金、跨境ETF与科技板块情绪\n传导与双向情景｜被
- 动调仓可能支持调入股、压低调出股，具体交易影响取
- 决于跟踪规模和提前布局。\n时间｜当地12月21日开盘前
- 生效，具体分钟未披露，全天记录。对应12月11日名单公
- 告。\n官方来源｜https://ir.nasdaq.com/news-releases/news-release-de
- tails/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr\n最后核
- 验｜2026-12-14
-URL:https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announc
- es-annual-reconstitution-nasdaq-100-indexr
+SUMMARY:[B][中性] 指数调样｜纳斯达克100年度调整生效
+DESCRIPTION:新增变化｜年度调样按公告自美东12月21日开盘
+ 前生效，五家公司调出。权重重配对A股大盘短期增量中
+ 性。 研判日期：2026-12-22。\n直接影响板块与方向｜跟踪
+ 纳指100的跨境ETF随指数调仓；个股调入带来被动买盘、
+ 调出则相反。\n下一交易日关注度及依据｜低。名单和换
+ 仓节点均已公告。\n验证信号｜ETF持仓变化和跟踪误差。
+ \n首次公开/生效时间｜美东12月11日公告，21日开盘前生
+ 效，未指定分钟。\n原文｜https://www.nasdaq.com/press-release/na
+ sdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12\n地区
+ ｜美国　分类｜指数调样\n最后核验｜2026-12-22
+URL:https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitu
+ tion-nasdaq-100-indexr-2026-12-12
+RELATED-TO:ndx-annual-ann-2026@a-share-macro-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5139,19 +5151,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-boj-effective-20261221@a-share-macro-calendar
-DTSTAMP:20261218T170526Z
-SEQUENCE:0
+DTSTAMP:20261221T174012Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:[B] 货币政策｜日本央行新利率生效
-DESCRIPTION:地区｜日本　分类｜货币政策\n影响范围｜日元
- 融资、亚洲成长股及对日贸易\n双向情景｜若紧缩预期升
- 温，日元融资成本和成长股估值压力可能上升；若收紧
- 步伐放缓，相关压力可能减轻。\n时间｜12月18日决议指
- 定的生效日；隔夜利率目标约1.50%，基本贷款利率1.75%。\
- n官方来源｜https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pd
- f\n最后核验｜2026-12-19
+SUMMARY:[B][中性] 货币政策｜日本央行新利率按决议生效
+DESCRIPTION:新增变化｜12月18日已公布的加息自21日适用：隔
+ 夜利率目标约1.50%，基本贷款利率1.75%。实施未增加新的
+ 加息幅度，对A股整体短期增量中性。 研判日期：2026-12-2
+ 2。\n直接影响板块与方向｜日元融资成本抬升可能约束
+ 风险资产，日元走强则有利于部分对日出口商。\n下一交
+ 易日关注度及依据｜中。首批资金价格可验证政策传导
+ 。\n验证信号｜实际隔夜拆借利率与目标之差。\n首次公
+ 开/生效时间｜12月18日决议，12月21日起实施，官方仅列
+ 生效日期。\n原文｜https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k
+ 261218a.pdf\n地区｜日本　分类｜货币政策\n最后核验｜2026-
+ 12-22
 URL:https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf
+RELATED-TO:jp-boj-2026-12-18@a-share-macro-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6068,6 +6085,253 @@ DESCRIPTION:新增变化｜EIA已公布12月报告日期，预测值待发
  ｜https://www.eia.gov/outlooks/steo/release_schedule.php\n地区｜美国
  、全球　分类｜能源供需展望\n最后核验｜2026-12-21
 URL:https://www.eia.gov/outlooks/steo/release_schedule.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nda-infra-consult-202612@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261227
+SUMMARY:[B] 数字经济政策｜国家数据基础设施建设行动计划
+ 公开征求意见
+DESCRIPTION:新增变化｜国家数据局开放为期7天的公开反馈
+ 窗口，拟推动数据基础设施覆盖重点行业。尚在征求意
+ 见，最终条款和资金规模待核。\n直接影响板块与方向｜
+ 数据流通平台、基础软件及系统集成商可能受益于建设
+ 需求；项目收益取决于招采和实际使用。\n下一交易日关
+ 注度及依据｜高。草案于周一开盘前公开，相关软件板
+ 块交易活跃。\n验证信号｜正式文本变化、预算、公开招
+ 标和中标合同。\n首次公开/生效时间｜12月20日发布，征
+ 求意见至26日（含）。仅记征询窗口。\n原文｜https://www.n
+ da.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a22a1167
+ -01a2-91ce04d0-5e1f\n地区｜中国　分类｜数字经济政策\n最后
+ 核验｜2026-12-22
+URL:https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=f
+ f808081-a22a1167-01a2-91ce04d0-5e1f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nhsa-launch-pricing-20261221@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[A][中性] 医药定价｜新药首发挂网增加集中受理渠
+ 道
+DESCRIPTION:新增变化｜在4月政策方向基础上，医保局公布
+ 分类挂网程序及10家受理单位；新上市化药和生物药可选
+ 择一家申报。价值较高的创新药与同质化产品影响分化
+ ，对大盘短期中性。 研判日期：2026-12-22。\n直接影响板
+ 块与方向｜临床获益明确的创新药有望缩短多省挂网流
+ 程；可替代品定价仍受同类药价格约束。\n下一交易日关
+ 注度及依据｜高。全国性办理路径确定，年初即将实施
+ 。\n验证信号｜首批受理、公示、跨省挂网时长和实际采
+ 购量。\n首次公开/生效时间｜12月21日公开，2027年1月1日
+ 起实施。官网仅列发布日期。操作口径 https://www.nhsa.gov.c
+ n/art/2026/12/21/art_105_23720.html\n原文｜https://www.nhsa.gov.cn/art/
+ 2026/12/21/art_104_23718.html\n地区｜中国　分类｜医药定价\n
+ 最后核验｜2026-12-22
+URL:https://www.nhsa.gov.cn/art/2026/12/21/art_104_23718.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nhsa-launch-start-20270101@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[A] 医药准入｜新上市化药和生物药可集中申报首发
+ 挂网
+DESCRIPTION:新增变化｜按已发通知启用集中受理渠道，合资
+ 格企业可选择10家指定省级医保部门之一，并回避持有人
+ 注册地和药品生产地。\n直接影响板块与方向｜有望加快
+ 跨省挂网；市场准入仍取决于评价、公示及医院采购。\n
+ 下一交易日关注度及依据｜中。首次受理和办结情况是
+ 制度兑现信号。\n验证信号｜首例受理、公示及其他省份
+ 协同挂网时间。\n首次公开/生效时间｜2026年12月21日公告
+ ，2027年1月1日起实施，按全天记录。\n原文｜https://www.nhs
+ a.gov.cn/art/2026/12/21/art_109_23721.html\n地区｜中国　分类｜医
+ 药准入\n最后核验｜2026-12-22
+URL:https://www.nhsa.gov.cn/art/2026/12/21/art_109_23721.html
+RELATED-TO:cn-nhsa-launch-pricing-20261221@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-mab-tender-20261218@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[B][中性] 药品集采｜全国单抗联盟发布正式采购文
+ 件
+DESCRIPTION:新增变化｜采购从前期信息申报进入正式采购阶
+ 段，文件编号DK-ACP2026-1。尚无中选价或中选企业。影响
+ 集中在参与品种，对大盘短期中性。 研判日期：2026-12-22
+ 。\n直接影响板块与方向｜中选药企可获得采购量，但报
+ 价让利可能摊薄毛利；未中选企业面临份额流失。\n下一
+ 交易日关注度及依据｜高。正式文件在12月21日开盘前已
+ 公开，市场关注首轮报价。\n验证信号｜官方报价、拟中
+ 选公示及约定采购量。\n首次公开/生效时间｜12月18日发
+ 布第2号公告；11月21日第1号公告涉及申报。官网未注明
+ 具体时分。\n原文｜https://www.nhsa.gov.cn/art/2026/12/18/art_185_2
+ 3695.html\n地区｜中国　分类｜药品集采\n最后核验｜2026-12
+ -22
+URL:https://www.nhsa.gov.cn/art/2026/12/18/art_185_23695.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-npcsc26-20261228@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:[A] 立法会议｜全国人大常委会第二十六次会议
+DESCRIPTION:新增变化｜委员长会议确定12月28日至31日会期，
+ 建议审议金融法、银行业监督管理法等草案，并审议提
+ 请审议人工智能法草案的议案。\n直接影响板块与方向｜
+ 银行、金融科技、AI服务和国资相关企业面临制度变化的
+ 可能；实际成本和机会取决于通过条款及生效时间。\n下
+ 一交易日关注度及依据｜中。会期已定，草案审议结果
+ 尚待公布。\n验证信号｜正式议程、表决结果、公布法律
+ 文本和施行日。\n首次公开/生效时间｜12月21日公布，12
+ 月28日至31日在北京举行，场次时刻未核。\n原文｜https://
+ www.news.cn/politics/20261221/faae36f31b9f4bc19f499dafa0bf7d4f/c.html\n地
+ 区｜中国　分类｜立法会议\n最后核验｜2026-12-22
+URL:https://www.news.cn/politics/20261221/faae36f31b9f4bc19f499dafa0bf7d4f/
+ c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-msft-migration-20261218@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[B][中性] 企业技术计划｜微软将关键产品和服务的
+ 安全迁移目标提前两年
+DESCRIPTION:新增变化｜微软将关键产品和服务向含后量子方
+ 案的混合密码体系过渡的目标，从2029年提前至2027年底。
+ 属于企业计划，未披露对华采购额，对大盘短期中性。 
+ 研判日期：2026-12-22。\n直接影响板块与方向｜安全软件
+ 、适配与测试服务可能迎来升级需求，同时产生迁移成
+ 本；A股厂商能否获得收入取决于实际合同。\n下一交易
+ 日关注度及依据｜高。公告早于12月21日A股开盘，相关主
+ 题出现涨停扩散。\n验证信号｜正式产品路线图、部署进
+ 展、采购合同及收入披露。\n首次公开/生效时间｜微软
+ 官网当地日期12月18日，页面更新时间未注明时区，按日
+ 期记录。2027年底为目标期限。\n原文｜https://news.microsoft.
+ com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-a
+ n-accelerated-post-quantum-cryptography-timeline/\n地区｜美国　分
+ 类｜企业技术计划\n最后核验｜2026-12-22
+URL:https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-resp
+ onds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-hkma-quantum-group-20261221@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[B][中性] 金融科技｜香港金管局成立量子金融专家
+ 小组
+DESCRIPTION:新增变化｜监管机构确认成立专家小组，推动金
+ 融系统迁移试点、通信安全试验和量子计算应用评估。
+ 未公布采购金额，对A股整体短期中性。 研判日期：2026-1
+ 2-22。\n直接影响板块与方向｜香港金融机构及服务商可
+ 能新增测试与适配需求，商业收入仍取决于试点预算和
+ 招标。\n下一交易日关注度及依据｜中。小组已成立，尚
+ 待具体试点。\n验证信号｜参与机构、试点范围、预算及
+ 采购公告。\n首次公开/生效时间｜12月21日公布；香港电
+ 台14:38已有报道，但官方首发时分未核。\n原文｜https://ww
+ w.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20261221-4/\n
+ 地区｜中国香港　分类｜金融科技\n最后核验｜2026-12-22
+URL:https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20
+ 261221-4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-ecb-accounts-20270121@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[B] 货币政策｜欧洲央行公布12月议息会议纪要
+DESCRIPTION:新增变化｜官网列出下一次纪要发布日期。纪要
+ 将披露讨论背景与政策选项。\n直接影响板块与方向｜偏
+ 紧信号可能推高欧债收益率，偏松信号则可能缓和融资
+ 压力；关注欧元及对欧出口链。\n下一交易日关注度及依
+ 据｜中。用于辨别委员对通胀和增长风险的分歧。\n验证
+ 信号｜通胀判断、政策选项和市场利率反应。\n首次公开
+ /生效时间｜官网确认2027年1月21日，未核实具体分钟。\n
+ 原文｜https://www.ecb.europa.eu/press/accounts/html/index.en.html\n地
+ 区｜欧元区　分类｜货币政策\n最后核验｜2026-12-22
+URL:https://www.ecb.europa.eu/press/accounts/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-treasury-refunding-20270203@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:[A] 国债发行｜美国财政部公布季度再融资安排
+DESCRIPTION:新增变化｜财政部已指定下一次季度再融资公告
+ 日期；当期各期限规模待披露。\n直接影响板块与方向｜
+ 长债供给增加可能抬高期限溢价并压制成长股估值，较
+ 少供给则可能缓解利率压力。\n下一交易日关注度及依据
+ ｜中。发行期限结构是美元资产定价的重要输入。\n验证
+ 信号｜各期限拍卖规模、回购安排和美债曲线。\n首次公
+ 开/生效时间｜财政部上季公告确认2027年2月3日，具体发
+ 布分钟未核。\n原文｜https://www.ustreas.gov/news/press-releases/s
+ b0678\n地区｜美国　分类｜国债发行\n最后核验｜2026-12-22
+URL:https://www.ustreas.gov/news/press-releases/sb0678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-bis-intransit-20261221@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[A] 出口管制｜特定在途先进计算硬件过渡条款截止
+DESCRIPTION:新增变化｜BIS明确，仅11月19日已按实际订单在
+ 途的相关实物货件可适用该条款，须不迟于12月21日完成
+ 出口、再出口或境内转移。实际完成量待披露。\n直接影
+ 响板块与方向｜受影响的是芯片交付与数据中心采购；
+ 个别货件延期可能拖慢部署，已完成交付的货件影响较
+ 小。\n下一交易日关注度及依据｜中。截止日可核，企业
+ 敞口未披露。\n验证信号｜企业交付说明、订单延期或获
+ 批披露。\n首次公开/生效时间｜规则11月19日生效，BIS于1
+ 2月1日更新FAQ。12月21日为美国当地截止日，具体时分未
+ 列。\n原文｜https://media.bis.gov/media/documents/faq-12.1.2026.pdf\n
+ 地区｜美国及受规则影响的跨境算力供应链　分类｜出
+ 口管制\n最后核验｜2026-12-22
+URL:https://media.bis.gov/media/documents/faq-12.1.2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-bis-remote-20270217@a-share-macro-calendar
+DTSTAMP:20261221T174012Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:[A] 出口管制｜部分存量远程算力服务的90天授权过
+ 渡期届满
+DESCRIPTION:新增变化｜BIS明确了两类存量远程服务的授权截
+ 止日，涉及符合有关门槛的D:5或澳门相关实体算力访问
+ ，以及规定范围的商业推荐系统。\n直接影响板块与方向
+ ｜涉事数据中心如未获授权，持续服务受限；授权结果
+ 及客户结构决定收入影响。\n下一交易日关注度及依据｜
+ 中。尚待授权和服务调整披露。\n验证信号｜BIS后续解释
+ 、运营商的授权或业务调整公告。\n首次公开/生效时间
+ ｜12月1日官方FAQ明确列出2027年2月17日；仅限指定存量服
+ 务，按当地日期记录。\n原文｜https://media.bis.gov/media/docum
+ ents/faq-12.1.2026.pdf\n地区｜美国及受规则影响的跨境算力
+ 供应链　分类｜出口管制\n最后核验｜2026-12-22
+URL:https://media.bis.gov/media/documents/faq-12.1.2026.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
