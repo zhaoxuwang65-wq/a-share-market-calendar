@@ -4817,34 +4817,44 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iea-omr-20270120@a-share-macro-calendar
-DTSTAMP:20261216T174008Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
+DTSTAMP:20261222T171405Z
+SEQUENCE:1
+DTSTART:20270120T090000Z
 SUMMARY:[B] 原油供需｜国际｜IEA 1月石油市场报告
-DESCRIPTION:地区｜全球　分类｜能源供需\n影响范围｜石油
- 开采、炼化、航空、化工。报告更新供需预测及库存；
- 供应趋紧可能支持上游利润，供应宽松则有利下游成本
- 。\n时间｜主办方已列报告日期，具体发布时间待核，全
- 天记录。\n官方来源｜https://www.iea.org/events/oil-market-report-
- january-2027\n最后核验｜2026-12-17
-URL:https://www.iea.org/events/oil-market-report-january-2027
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间17:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\nhttps://www.iea.org/events/oi
+ l-market-report-january-2027\n国家地区｜全球\n分类｜能源供需
+ \n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iea-omr-20270212@a-share-macro-calendar
-DTSTAMP:20261216T174008Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
+DTSTAMP:20261222T171405Z
+SEQUENCE:1
+DTSTART:20270212T090000Z
 SUMMARY:[B] 原油供需｜国际｜IEA 2月石油市场报告
-DESCRIPTION:地区｜全球　分类｜能源供需\n影响范围｜石油
- 开采、炼化、航空、化工。报告更新供需预测及库存；
- 供应趋紧可能支持上游利润，供应宽松则有利下游成本
- 。\n时间｜主办方已列报告日期，具体发布时间待核，全
- 天记录。\n官方来源｜https://www.iea.org/events/oil-market-report-
- february-2027\n最后核验｜2026-12-17
-URL:https://www.iea.org/events/oil-market-report-february-2027
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间17:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\nhttps://www.iea.org/events/oi
+ l-market-report-february-2027\n国家地区｜全球\n分类｜能源供
+ 需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6159,24 +6169,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-mab-tender-20261218@a-share-macro-calendar
-DTSTAMP:20261221T174012Z
-SEQUENCE:0
+DTSTAMP:20261222T171405Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[B][中性] 药品集采｜全国单抗联盟发布正式采购文
  件
-DESCRIPTION:新增变化｜采购从前期信息申报进入正式采购阶
- 段，文件编号DK-ACP2026-1。尚无中选价或中选企业。影响
- 集中在参与品种，对大盘短期中性。 研判日期：2026-12-22
- 。\n直接影响板块与方向｜中选药企可获得采购量，但报
- 价让利可能摊薄毛利；未中选企业面临份额流失。\n下一
- 交易日关注度及依据｜高。正式文件在12月21日开盘前已
- 公开，市场关注首轮报价。\n验证信号｜官方报价、拟中
- 选公示及约定采购量。\n首次公开/生效时间｜12月18日发
- 布第2号公告；11月21日第1号公告涉及申报。官网未注明
- 具体时分。\n原文｜https://www.nhsa.gov.cn/art/2026/12/18/art_185_2
- 3695.html\n地区｜中国　分类｜药品集采\n最后核验｜2026-12
- -22
+DESCRIPTION:新增变化｜采购文件DK-ACP2026-1发布后，联盟第3
+ 号公告补充全国填报需求量、各厂牌2025年医保结算数量
+ 。两表口径不同，尚无中选价，影响集中于参与品种，
+ 对大盘短期中性。 研判日期2026-12-23。\n直接影响板块与
+ 方向｜中选企业有望获得采购量但可能以价换量；未中
+ 选品种面临医院份额下降。\n下一交易日关注度及依据｜
+ 高。机构报量可核，12月29日将公开报价。\n验证信号｜
+ 企业报价、拟中选结果、约定量和最终执行价。\n首次公
+ 开/生效时间｜11月21日第1号公告涉及申报，12月18日发布
+ 第2号公告，12月22日平台公布第3号公告。公告无核实首
+ 发时分。\n原文｜https://www.nhsa.gov.cn/art/2026/12/18/art_185_2369
+ 5.html\nhttps://www.ahyycg.cn/detail/categoryDetail.html?id=4458\nhttps://
+ www.ahyycg.cn/upload/2026/12-19/16-24-2204911353189685.pdf\n国家地区
+ ｜中国\n分类｜药品集采\n最后核验｜2026-12-23
 URL:https://www.nhsa.gov.cn/art/2026/12/18/art_185_23695.html
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -6332,6 +6344,531 @@ DESCRIPTION:新增变化｜BIS明确了两类存量远程服务的授权截
  ents/faq-12.1.2026.pdf\n地区｜美国及受规则影响的跨境算力
  供应链　分类｜出口管制\n最后核验｜2026-12-22
 URL:https://media.bis.gov/media/documents/faq-12.1.2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-export-modernization-house-20261221@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20261221T213300Z
+SUMMARY:[S][利空] 出口管制｜美国众议院通过出口管制现代
+ 化法案
+DESCRIPTION:新增变化｜S.6088以331票赞成、0票反对通过众议
+ 院。中国商务部随后回应。限制先进计算和设备跨境流
+ 通的立法向前推进，短期增加A股科技供应链政策风险。 
+ 研判日期2026-12-23。\n直接影响板块与方向｜进口芯片、
+ 制造设备及云算力采购面临许可和成本压力，国产设备
+ 及替代方案可能获得验证机会。\n下一交易日关注度及依
+ 据｜高。众院表决早于12月22日A股开盘，商务部回应在午
+ 后。\n验证信号｜总统签署、官方生效条款及许可范围，
+ 国内供应商交付和验证。\n首次公开/生效时间｜美东12月
+ 21日16:33表决，北京时间22日05:33。商务部22日13:10回应。
+ 此条记录表决，实施日待正式文本。\n原文｜https://clerk.h
+ ouse.gov/Votes/2026382?Page=1\nhttps://www.mofcom.gov.cn/syxwfb/art/2026/a
+ rt_1a7ced8e0f584776bf1a671403cd6df6.html\n国家地区｜美国、中国\n
+ 分类｜经贸与出口管制\n最后核验｜2026-12-23
+URL:https://clerk.house.gov/Votes/2026382?Page=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-guoguang-openai-disclosure-20261221@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[B][中性] AI硬件｜国光电器披露尚未从OpenAI取得营
+ 业收入
+DESCRIPTION:新增变化｜公司异动公告披露，截至公告日从Ope
+ nAI取得的营业收入为零，前三季度搭载AI大模型产品的收
+ 入占比较小。澄清直接影响个股收入预期，对大盘短期
+ 中性。 研判日期2026-12-23。\n直接影响板块与方向｜消费
+ 电子、声学与AI硬件板块中，依赖订单预期的公司面临重
+ 估。国光未披露订单金额或量产日，其他供应商需分别
+ 核实。\n下一交易日关注度及依据｜高。公司连续两个交
+ 易日收盘涨幅偏离值累计达20%，并就客户收入专门澄清
+ 。\n验证信号｜后续公司公告中的客户合同、可归属收入
+ 、量产与实际交付。\n首次公开/生效时间｜12月21日晚已
+ 有公开报道，未核实首发时分，按全天记录。公司公告
+ 落款12月22日。\n原文｜https://static.cninfo.com.cn/finalpage/2026-
+ 12-22/1225737539.PDF\nhttps://www.nbd.com.cn/articles/2026-12-21/4683724.h
+ tml\n国家地区｜中国\n分类｜消费电子与声学\n最后核验
+ ｜2026-12-23
+URL:https://static.cninfo.com.cn/finalpage/2026-12-22/1225737539.PDF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-private-major-project-access-20261222@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[A][利好] 民间投资｜八部门完善民企参与国家重大
+ 项目机制
+DESCRIPTION:新增变化｜八部门要求统一发布项目信息，明确
+ 民企牵头发起项目的申报渠道，并在相关审批中审核民
+ 企参与可行性。覆盖多个行业，对A股短期投资预期偏利
+ 好。 研判日期2026-12-23。\n直接影响板块与方向｜民营电
+ 网、算力基础设施及高技术企业获取项目信息和参与投
+ 资的机会增加。项目回报、资金成本和竞争仍决定盈利
+ 。\n下一交易日关注度及依据｜中。进入项目前期论证的
+ 依据已明确，尚待具体清单和项目规模。\n验证信号｜首
+ 批行业清单、民企持股与融资条款、实际招标和投资额
+ 。\n首次公开/生效时间｜文件12月3日成文，发改委12月22
+ 日公开，未列发布时分。\n原文｜https://www.ndrc.gov.cn/xwdt/t
+ zgg/202612/t20261221_1410752.html\nhttps://www.ndrc.gov.cn/xwdt/tzgg/20261
+ 2/P020261222320837246788.pdf\n国家地区｜中国\n分类｜重大项目
+ 与民间投资\n最后核验｜2026-12-23
+URL:https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261221_1410752.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-rail-water-intermodal-20261221@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[B][中性] 交通物流｜集装箱铁水联运方案明确2028年
+ 目标
+DESCRIPTION:新增变化｜到2028年，“一箱制”铁水联运量目
+ 标年均增长7%以上，沿海多式联运港区铁路进港率目标78%
+ 。目标主要改变货运结构，短期大盘中性。 研判日期2026
+ -12-23。\n直接影响板块与方向｜疏港铁路、港机及联运运
+ 营商可能受益，部分公路长途货运面临分流；项目排期
+ 影响设备订单兑现。\n下一交易日关注度及依据｜中。已
+ 有量化目标，近期验证点是项目启动。\n验证信号｜疏港
+ 专用线开工、港区设备招标及实际联运量。\n首次公开/
+ 生效时间｜12月21日由发改委公开，官网仅列日期。2028年
+ 为目标年份。\n原文｜https://www.ndrc.gov.cn/xwdt/tzgg/202612/t202
+ 61221_1410723_ext.html\nhttps://www.ndrc.gov.cn/xwdt/tzgg/202612/P02026122
+ 1372740748607.pdf\n国家地区｜中国\n分类｜物流与交通投资\n
+ 最后核验｜2026-12-23
+URL:https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261221_1410723_ext.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cart-services-20261222@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[B][中性] 医保支付｜CAR-T配套诊疗服务新增收费与
+ 支付项目
+DESCRIPTION:新增变化｜医保局将评估、回输及血液样本冷冻
+ 存储等配套服务纳入支付，冷冻存储按甲类全额支付。
+ 服务项目覆盖范围扩大，对大盘短期中性。 研判日期2026
+ -12-23。\n直接影响板块与方向｜细胞治疗中心及配套服务
+ 可能受益。地方支付比例影响自付成本，CAR-T药品本身的
+ 支付以另行政策为准。\n下一交易日关注度及依据｜中。
+ 全国规则已发布，各地价格基准决定支付力度。\n验证信
+ 号｜各省收费基准、支付比例、治疗人次与患者自付额
+ 。\n首次公开/生效时间｜医保局12月22日发布，未核实发
+ 布时分。要求各省于2027年1月15日前出台对接政策。\n原
+ 文｜https://www.nhsa.gov.cn/art/2026/12/22/art_109_23723.html\n国家地
+ 区｜中国\n分类｜医保支付与诊疗定价\n最后核验｜2026-12
+ -23
+URL:https://www.nhsa.gov.cn/art/2026/12/22/art_109_23723.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cart-provincial-deadline-20270115@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[B] 医保落实｜各省CAR-T配套诊疗价格与支付政策出
+ 台期限
+DESCRIPTION:新增变化｜国家医保局要求各省在本期限前出台
+ 对接政策。各地具体执行日和价格以各省文件为准。\n直
+ 接影响板块与方向｜细胞治疗中心和患者将获知当地价
+ 格及自付比例；支付差异可能带来区域分化。\n下一交易
+ 日关注度及依据｜中。可逐省核对实施文件及服务项目
+ 。\n验证信号｜已发布省份、价格基准、支付比例及各省
+ 生效日。\n首次公开/生效时间｜2026年12月22日通知规定202
+ 7年1月15日前出台地方政策，按官方期限作全天提示。\n
+ 原文｜https://www.nhsa.gov.cn/art/2026/12/22/art_109_23723.html\n国家
+ 地区｜中国\n分类｜医保政策实施期限\n最后核验｜2026-12
+ -23
+URL:https://www.nhsa.gov.cn/art/2026/12/22/art_109_23723.html
+RELATED-TO:cn-cart-services-20261222@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-pboc-bills-tender-20261223@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20261223T013000Z
+DTEND:20261223T023000Z
+SUMMARY:[A] 离岸流动性｜人民银行在香港招标600亿元人民币
+ 央票
+DESCRIPTION:新增变化｜公布招标本金，六个月期400亿元、一
+ 年期200亿元。实际中标利率及投标情况待公布。\n直接影
+ 响板块与方向｜认购需求影响离岸人民币利率及融资成
+ 本；到期资金回流可抵消部分影响，发行总额不代表净
+ 回笼。\n下一交易日关注度及依据｜中。招标利率和认购
+ 规模当天可跟踪。\n验证信号｜中标利率、投标倍数、到
+ 期规模及离岸人民币融资利率。\n首次公开/生效时间｜12
+ 月21日公告，12月23日香港时间09:30–10:30投标，12月28日发
+ 行交收。\n原文｜https://www.hkma.gov.hk/media/gb_chi/doc/key-inform
+ ation/press-release/2026/20261221c3a1.pdf\n国家地区｜中国香港\n
+ 分类｜央行公开市场操作\n最后核验｜2026-12-23
+URL:https://www.hkma.gov.hk/media/gb_chi/doc/key-information/press-release/
+ 2026/20261221c3a1.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-pboc-bills-settlement-20261228@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[B] 离岸流动性｜香港两期人民币央票发行交收
+DESCRIPTION:新增变化｜本次招标安排于12月28日发行并交收
+ ，按操作节点跟踪。\n直接影响板块与方向｜银行离岸人
+ 民币头寸随缴款和同期到期分布变化，净影响取决于资
+ 金抵补。\n下一交易日关注度及依据｜中。可核对实际发
+ 行与资金交收。\n验证信号｜实际发行额、当日到期量及
+ 离岸融资利率。\n首次公开/生效时间｜12月21日公告明确1
+ 2月28日为发行和交收日，未列具体时分。\n原文｜https://w
+ ww.hkma.gov.hk/media/gb_chi/doc/key-information/press-release/2026/2026122
+ 1c3a1.pdf\n国家地区｜中国香港\n分类｜央票交收\n最后核
+ 验｜2026-12-23
+URL:https://www.hkma.gov.hk/media/gb_chi/doc/key-information/press-release/
+ 2026/20261221c3a1.pdf
+RELATED-TO:hk-pboc-bills-tender-20261223@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-mab-prices-opening-20261229@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20261229T013000Z
+SUMMARY:[B] 药品集采｜全国单抗联盟首阶段报价公开
+DESCRIPTION:新增变化｜首阶段公开企业报价并按规则一产生
+ 拟中选结果。后续阶段的时间和地点由现场安排。\n直接
+ 影响板块与方向｜报价降幅影响药企毛利和竞争格局；
+ 销量兑现取决于最终中选及采购分配。\n下一交易日关注
+ 度及依据｜高。价格、拟中选企业是可观察的实质进展
+ 。\n验证信号｜公开报价、拟中选公示、最终中选结果和
+ 执行文件。\n首次公开/生效时间｜12月18日正式采购文件
+ 明确，12月29日北京时间08:00收件，09:30截止并开始首阶段
+ 公开报价。\n原文｜https://www.ahyycg.cn/upload/2026/12-19/16-24-22
+ 04911353189685.pdf\nhttps://www.ahyycg.cn/detail/categoryDetail.html?id=44
+ 58\n国家地区｜中国\n分类｜药品集采报价\n最后核验｜202
+ 6-12-23
+URL:https://www.ahyycg.cn/upload/2026/12-19/16-24-2204911353189685.pdf
+RELATED-TO:cn-mab-tender-20261218@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ons-gdp-qna-2026q3@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20261222T070000Z
+SUMMARY:[B][中性] 海外增长｜英国三季度实际GDP环比修订为
+ 增长0.6%
+DESCRIPTION:新增变化｜三季度实际GDP环比由初值0.7%修订为0.
+ 6%，二季度为0.5%。增速仍高于前季，下修幅度有限，对A
+ 股整体短期中性。 研判日期2026-12-23。\n直接影响板块与
+ 方向｜英国进口需求关联中国出口链。增速下修可能压
+ 低外需预期，利率预期回落则可能缓和估值压力。\n下一
+ 交易日关注度及依据｜低。修订幅度0.1个百分点，直接
+ 影响以英国需求敞口为主。\n验证信号｜英国后续月度GDP
+ 、进口和服务业变化。\n首次公开/生效时间｜ONS于12月22
+ 日英国时间07:00发布，北京时间15:00。\n原文｜https://www.on
+ s.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026\n国
+ 家地区｜英国\n分类｜海外宏观数据\n最后核验｜2026-12-23
+URL:https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytosep
+ tember2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ons-gdp-2026m11@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270115T070000Z
+SUMMARY:[B] 海外增长｜英国公布2026年11月月度GDP
+DESCRIPTION:新增变化｜英国统计局已排定本期发布时间，届
+ 时核对实际增速、比较期及修订。\n直接影响板块与方向
+ ｜增长走强可能改善对英出口需求，但可能推高利率预
+ 期；增长偏弱则作用相反。\n下一交易日关注度及依据｜
+ 低。对A股的传导集中在英国需求敞口及海外利率预期。\
+ n验证信号｜ONS公布的实际GDP增速、行业贡献与前期修订
+ 。\n首次公开/生效时间｜ONS官方日程已确认英国时间07:00
+ ，北京时间15:00。\n原文｜https://www.ons.gov.uk/releases/gdpmonth
+ lyestimateuknovember2026\n国家地区｜英国\n分类｜海外宏观数
+ 据\n最后核验｜2026-12-23
+URL:https://www.ons.gov.uk/releases/gdpmonthlyestimateuknovember2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ons-gdp-2026q4@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270212T070000Z
+SUMMARY:[B] 海外增长｜英国公布2026年四季度GDP初值及12月月
+ 度GDP
+DESCRIPTION:新增变化｜英国统计局已排定本期发布时间，届
+ 时核对实际增速、比较期及修订。\n直接影响板块与方向
+ ｜增长走强可能改善对英出口需求，但可能推高利率预
+ 期；增长偏弱则作用相反。\n下一交易日关注度及依据｜
+ 低。对A股的传导集中在英国需求敞口及海外利率预期。\
+ n验证信号｜ONS公布的实际GDP增速、行业贡献与前期修订
+ 。\n首次公开/生效时间｜ONS官方日程已确认英国时间07:00
+ ，北京时间15:00。\n原文｜https://www.ons.gov.uk/releases/gdpfirst
+ quarterlyestimateukoctobertodecember2026\nhttps://www.ons.gov.uk/releases/
+ gdpmonthlyestimateukdecember2026\n国家地区｜英国\n分类｜海外
+ 宏观数据\n最后核验｜2026-12-23
+URL:https://www.ons.gov.uk/releases/gdpfirstquarterlyestimateukoctobertodec
+ ember2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uk-ons-gdp-2027m01@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270311T070000Z
+SUMMARY:[B] 海外增长｜英国公布2027年1月月度GDP
+DESCRIPTION:新增变化｜英国统计局已排定本期发布时间，届
+ 时核对实际增速、比较期及修订。\n直接影响板块与方向
+ ｜增长走强可能改善对英出口需求，但可能推高利率预
+ 期；增长偏弱则作用相反。\n下一交易日关注度及依据｜
+ 低。对A股的传导集中在英国需求敞口及海外利率预期。\
+ n验证信号｜ONS公布的实际GDP增速、行业贡献与前期修订
+ 。\n首次公开/生效时间｜ONS官方日程已确认英国时间07:00
+ ，北京时间15:00。\n原文｜https://www.ons.gov.uk/releases/gdpmonth
+ lyestimateukjanuary2027\n国家地区｜英国\n分类｜海外宏观数
+ 据\n最后核验｜2026-12-23
+URL:https://www.ons.gov.uk/releases/gdpmonthlyestimateukjanuary2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-semight-wuhan-capital-20261218@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[B][中性] 半导体设备｜武汉联讯拟引入长鑫芯越增
+ 资5000万元
+DESCRIPTION:新增变化｜联讯仪器董事会通过募投实施主体变
+ 更议案。长鑫芯越拟出资5000万元、增资后持股16.67%，实
+ 施主体变更尚待股东会。此进展局限于公司层面，对大
+ 盘短期中性。 研判日期2026-12-23。\n直接影响板块与方向
+ ｜引资有望支持存储测试设备研发；原股东持股将被稀
+ 释。投资方案尚未形成设备订单或交付收入。\n下一交易
+ 日关注度及依据｜中。拟投资金额明确，实缴和客户验
+ 证仍待披露。\n验证信号｜股东会决议、工商变更、资金
+ 到位、测试设备验证及订单。\n首次公开/生效时间｜12月
+ 18日董事会通过，当晚已公开。公司公告2026-061落款12月19
+ 日。首次披露时分未核实。\n原文｜https://www.cninfo.com.cn/n
+ ew/commonUrl/pageOfSearch?code=688808&endDate=2026-12-19&name=%E8%81%94%E8
+ %AE%AF%E4%BB%AA%E5%99%A8&orgId=9900063334&startDate=2026-12-19&url=disclos
+ ure%2Flist%2Fsearch\nhttps://file.finance.sina.com.cn/211.154.219.97:9494/
+ MRGG/CNSESH_STOCK/2026/2026-12/2026-12-19/692B3AD95E-EFEFDCC5D3630116A2D25
+ A568E970B6D.PDF\n国家地区｜中国\n分类｜半导体设备与股权
+ 投资\n最后核验｜2026-12-23
+URL:https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?code=688808&endDat
+ e=2026-12-19&name=%E8%81%94%E8%AE%AF%E4%BB%AA%E5%99%A8&orgId=9900063334&st
+ artDate=2026-12-19&url=disclosure%2Flist%2Fsearch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20270316@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270316T090000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 3月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间17:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20270414@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270414T080000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 4月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间16:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20270513@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270513T080000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 5月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间16:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20270615@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270615T080000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 6月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间16:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20270716@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270716T080000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 7月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间16:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20270812@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270812T080000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 8月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间16:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20270915@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20270915T080000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 9月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间16:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20271013@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20271013T080000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 10月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间16:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20271116@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20271116T090000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 11月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间17:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iea-omr-20271215@a-share-macro-calendar
+DTSTAMP:20261222T171405Z
+SEQUENCE:0
+DTSTART:20271215T090000Z
+SUMMARY:[B] 原油供需｜国际｜IEA 12月石油市场报告
+DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
+ 的日期和时刻，将更新供需、库存和炼油判断。\n直接影
+ 响板块与方向｜供应收紧可能支持上游开采，推高航空
+ 、化工原料成本；供给宽松时传导相反。\n下一交易日关
+ 注度及依据｜中。供需平衡预测修订可与上期比较。\n验
+ 证信号｜供需预测变化幅度、库存和炼厂开工率。\n首次
+ 公开/生效时间｜官方全年日程列巴黎当地10:00，北京时
+ 间17:00。报告尚未发布。\n原文｜https://www.iea.org/data-and-st
+ atistics/data-product/oil-market-report-omr\n国家地区｜全球\n分类
+ ｜能源供需\n最后核验｜2026-12-23
+URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
+ omr
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
