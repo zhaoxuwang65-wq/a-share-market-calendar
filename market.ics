@@ -810,26 +810,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-option-2026-12-23@a-share-macro-calendar
-DTSTAMP:20261221T174012Z
-SEQUENCE:2
+DTSTAMP:20261223T171645Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:[B] 衍生品｜沪深9个ETF期权品种的12月合约到期行权
-DESCRIPTION:新增变化｜沪深交易所确认最后交易日、行权日
- 和到期日均为12月23日。上海涵盖50、300、500和两只科创50
- ETF期权；深圳涵盖300、创业板、500及深证100ETF期权。\n直
- 接影响板块与方向｜移仓和对冲可能放大标的ETF尾盘成
- 交；合约已提前移仓时影响较小。\n下一交易日关注度及
- 依据｜中。到期临近，影响取决于剩余持仓。\n验证信号
- ｜近月持仓、行权量、ETF尾盘成交。\n首次公开/生效时
- 间｜沪市12月18日公告，深市公告见 https://www.szse.cn/option/
- notice/notify/t20261217_624453.html?updatetime=short 。12月23日为交
- 易日节点，全天记录。\n原文｜https://star.sse.com.cn/assortmen
- t/options/disclo/update/c/c_20261215_10840884.shtml\n地区｜中国　分
- 类｜衍生品\n最后核验｜2026-12-22
-URL:https://star.sse.com.cn/assortment/options/disclo/update/c/c_20261215_1
- 0840884.shtml
 TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 衍生品｜沪深9个ETF期权品种12月合约到期
+DESCRIPTION:新增变化｜交易所公告确认12月23日为最后交易
+ 日、行权日及到期日。上海5个品种、深圳4个品种按既定
+ 日程到期；仅就规则兑现判断大盘增量中性。 沪市涵盖5
+ 0、300、500及两只科创50ETF期权，深市涵盖300、创业板、50
+ 0及深证100ETF期权。 研判日期2026-12-24。\n直接影响板块与
+ 方向｜ETF移仓和对冲可能增加尾盘成交，影响集中在标
+ 的及相关成分股。\n下一交易日关注度及依据｜低，到期
+ 日已过，实际行权规模待核。\n验证信号｜交易所行权量
+ 、交收结果及次月持仓。\n首次公开/生效时间｜深交所
+ 提前公告，上交所12月23日当日提示；全天节点。\n原文
+ ｜https://www.sse.com.cn/assortment/options/disclo/update/c/c_20261216_10
+ 840951.shtml\nhttps://www.szse.cn/option/notice/notify/t20261217_624453.ht
+ ml?updatetime=short\n国家地区｜中国\n分类｜衍生品\n最后核
+ 验｜2026-12-24
+URL:https://www.sse.com.cn/assortment/options/disclo/update/c/c_20261216_10
+ 840951.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-fx-2026-12-07@a-share-macro-calendar
@@ -1215,36 +1217,44 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2026-12-23@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261223T171645Z
+SEQUENCE:2
 DTSTART:20261223T133000Z
-SUMMARY:[A] 通胀｜美国｜PCE 通胀与个人收支
-DESCRIPTION:查看总体和核心 PCE 价格指数，结合实际消费支
- 出判断需求。\n\n官方发布：https://www.bea.gov/data/personal-con
- sumption-expenditures-price-index\n官方日程或规则：https://www.bea
- .gov/news/schedule\n\n地区｜美国　分类｜通胀\n影响范围｜
- 利率、消费、权益估值\n传导｜通胀及其结构影响实际购
- 买力和政策预期\n双向情景｜温和降温可缓解成本；需求
- 过弱也可能压低收入。\n时间｜按官方发布日程或规则\n
- 最后核验｜2026-12-09
-URL:https://www.bea.gov/data/personal-consumption-expenditures-price-index
 TRANSP:TRANSPARENT
+SUMMARY:[A][中性] 通胀｜美国11月PCE与核心PCE环比分别上涨0.
+ 1%、0.2%
+DESCRIPTION:新增变化｜BEA公布总项和核心PCE同比为3.8%、3.4%
+ ；环比分别为0.1%、0.2%，10月环比均为0.3%。实际消费环比
+ 从−0.1%转为+0.3%。月度通胀放缓但核心同比仍高，兼顾
+ 外需和折现率，对大盘判断中性。 研判日期2026-12-24。\n
+ 直接影响板块与方向｜消费改善支撑出口，通胀黏性制
+ 约海外宽松空间，科技成长估值对利率更敏感。\n下一交
+ 易日关注度及依据｜高，核心通胀是美联储关注指标。\n
+ 验证信号｜后续核心服务价格、实际消费和美债收益率
+ 。\n首次公开/生效时间｜12月23日美东08:30，北京时间21:30
+ 发布。\n原文｜https://www.bea.gov/sites/default/files/2026-12/pi1126
+ .pdf\n国家地区｜美国\n分类｜通胀\n最后核验｜2026-12-24
+URL:https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-2026-12-23@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261223T171645Z
+SEQUENCE:2
 DTSTART:20261223T133000Z
-SUMMARY:[A] 经济增长｜美国｜实际 GDP（第三次估计）
-DESCRIPTION:查看实际增长率及消费、投资、净出口的贡献。
- \n\n官方发布：https://www.bea.gov/data/gdp/gross-domestic-product\n
- 官方日程或规则：https://www.bea.gov/news/schedule\n\n地区｜美
- 国　分类｜经济增长\n影响范围｜顺周期、工业品、消费
- \n传导｜产出和需求影响企业收入与库存决策\n双向情景
- ｜需求回暖可能支持补库；放缓可能拖累开工。\n时间｜
- 按官方发布日程或规则\n最后核验｜2026-12-09
-URL:https://www.bea.gov/data/gdp/gross-domestic-product
 TRANSP:TRANSPARENT
+SUMMARY:[A][中性] 经济增长｜美国三季度实际GDP年化环比终
+ 值4.3%
+DESCRIPTION:新增变化｜BEA第三次估计为4.3%，与第二次估计
+ 相同，二季度为2.2%。投资和出口上修，消费下修；总量
+ 未再上修，对A股的短期增量有限。 研判日期2026-12-24。\n
+ 直接影响板块与方向｜美国需求支撑部分出口商；较高
+ 利率预期可能压制长久期资产估值。\n下一交易日关注度
+ 及依据｜中，终值维持前次估计。\n验证信号｜四季度消
+ 费、投资及美债利率。\n首次公开/生效时间｜12月23日美
+ 东08:30，北京时间21:30发布。\n原文｜https://www.bea.gov/sites/
+ default/files/2026-12/gdp3q26-3rd.pdf\n国家地区｜美国\n分类｜经
+ 济增长\n最后核验｜2026-12-24
+URL:https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:us-pce-2027-01-28@a-share-macro-calendar
@@ -1910,20 +1920,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-oil-2026-12-23@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261223T171645Z
+SEQUENCE:2
 DTSTART:20261223T153000Z
-SUMMARY:[B] 商品供需｜能源｜EIA 美国原油与成品油库存
-DESCRIPTION:关注商业原油、汽油、馏分油库存及炼厂开工率
- 。\n\n官方发布：https://www.eia.gov/petroleum/supply/weekly/\n官方
- 日程或规则：https://www.eia.gov/petroleum/supply/weekly/schedule.php
- \n\n地区｜美国　分类｜商品供需\n影响范围｜能源、材
- 料、下游制造\n传导｜价格及库存变化影响产业链成本与
- 利润分配\n双向情景｜供应趋紧可能改善上游定价；供应
- 宽松可能缓解下游成本。\n时间｜按官方发布日程或规则
- \n最后核验｜2026-12-09
-URL:https://www.eia.gov/petroleum/supply/weekly/
 TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 原油供需｜美国商业原油与汽油库存均增
+ 加
+DESCRIPTION:新增变化｜EIA截至12月18日当周表1显示，商业原
+ 油库存约4.233亿桶，上周4.225亿桶；汽油2.272亿桶，上周2.
+ 263亿桶。路透调查预期商业原油减少76.4万桶，实际增加8
+ 2.8万桶。上游与下游传导相反，大盘短期中性。 研判日
+ 期2026-12-24。\n直接影响板块与方向｜累库对上游油价构
+ 成压力，航空和部分化工有望受益于原料成本回落，仍
+ 需看需求和地缘供应变化。\n下一交易日关注度及依据｜
+ 中，商业原油库存变动方向与调查相反。\n验证信号｜后
+ 续周度库存、炼厂开工及产品需求。\n首次公开/生效时
+ 间｜12月23日美东10:30，北京时间23:30发布。\n原文｜https:/
+ /www.eia.gov/petroleum/supply/weekly/index.php\nhttps://www.eia.gov/dnav/p
+ et/hist/LeafHandler.ashx?f=W&n=PET&s=WCESTUS1\nhttps://www.reuters.com/bus
+ iness/energy/us-crude-stocks-gasoline-distillate-inventories-rise-eia-says
+ -2026-12-23/\n国家地区｜美国\n分类｜原油供需\n最后核验
+ ｜2026-12-24
+URL:https://www.eia.gov/petroleum/supply/weekly/index.php
 END:VEVENT
 BEGIN:VEVENT
 UID:us-oil-2026-12-30@a-share-macro-calendar
@@ -4881,22 +4899,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-ecb-rates-effective-20261223@a-share-macro-calendar
-DTSTAMP:20261217T170647Z
-SEQUENCE:0
+DTSTAMP:20261223T171645Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:[A] 货币政策｜欧洲央行三项新利率生效
-DESCRIPTION:地区｜欧元区　分类｜利率生效\n12月17日公布的
- 存款便利、主要再融资、边际贷款利率分别调整至2.75%、
- 2.90%、3.15%。\n影响范围｜银行、欧元及对欧出口。融资
- 成本上升可能压低需求；若预期已充分反映，执行日新
- 增影响有限。\n时间｜官方列出生效日，全天记录。\n官
- 方来源｜https://www.ecb.europa.eu/press/press_conference/monetary-poli
- cy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf\n最后核验｜202
- 6-12-18
-URL:https://www.ecb.europa.eu/press/press_conference/monetary-policy-statem
- ent/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf
 TRANSP:TRANSPARENT
+SUMMARY:[A][中性] 货币政策｜欧洲央行三项利率按已公布水
+ 平生效
+DESCRIPTION:新增变化｜ECB利率表确认存款便利2.75%、主要再
+ 融资2.90%、边际贷款3.15%，均按12月17日决定上调25个基点
+ 。执行符合原公告，大盘增量中性。 研判日期2026-12-24。
+ \n直接影响板块与方向｜较高融资成本压制欧元区需求，
+ 利差变化也影响欧元及中国出口商结汇。\n下一交易日关
+ 注度及依据｜低，生效参数与决议一致。\n验证信号｜欧
+ 元区信贷投放和企业融资成本。\n首次公开/生效时间｜12
+ 月17日宣布，12月23日起执行，官方仅列生效日期。\n原文
+ ｜https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_inter
+ est_rates/html/index.xx.html\nhttps://www.ecb.europa.eu/press/pr/date/2026
+ /html/ecb.mp261217~97b834c192.en.html\n国家地区｜欧元区\n分类｜
+ 货币政策\n最后核验｜2026-12-24
+URL:https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_inter
+ est_rates/html/index.xx.html
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-hicp-final-202611@a-share-macro-calendar
@@ -5358,18 +5381,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-boj-minutes-20261223@a-share-macro-calendar
-DTSTAMP:20261218T170526Z
-SEQUENCE:0
+DTSTAMP:20261223T171645Z
+SEQUENCE:1
 DTSTART:20261222T235000Z
-SUMMARY:[B] 货币政策｜日本央行公布10月会议纪要
-DESCRIPTION:地区｜日本　分类｜货币政策\n影响范围｜日元
- 融资、亚洲成长股及对日贸易\n双向情景｜若紧缩预期升
- 温，日元融资成本和成长股估值压力可能上升；若收紧
- 步伐放缓，相关压力可能减轻。\n时间｜官方日程为12月2
- 3日日本时间08:50，北京时间同日07:50。\n官方来源｜https:/
- /www.boj.or.jp/en/about/calendar\n最后核验｜2026-12-19
-URL:https://www.boj.or.jp/en/about/calendar
 TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 货币政策｜日本央行公布10月会议纪要及ET
+ F出售讨论
+DESCRIPTION:新增变化｜纪要披露委员会支持将ETF年出售节奏
+ 按账面价值从约3300亿日元提高至约8600亿日元。调整已在
+ 10月决议公布，纪要主要补充市场承接能力的讨论，对A
+ 股短期增量有限。 研判日期2026-12-24。\n直接影响板块与
+ 方向｜加快出售可能压制日本股票风险偏好，委员会认
+ 为相对于成交额仍小，区域市场传导可能有限。\n下一交
+ 易日关注度及依据｜低，纪要追溯10月讨论。\n验证信号
+ ｜日本央行实际出售数据、日股成交及ETF流动性。\n首次
+ 公开/生效时间｜10月29–30日开会，12月23日日本时间08:50
+ 、北京时间07:50公布纪要。\n原文｜https://www.boj.or.jp/en/mop
+ o/mpmsche_minu/minu_2026/g261030.pdf\n国家地区｜日本\n分类｜货
+ 币政策\n最后核验｜2026-12-24
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-nia-hainan-20261217@a-share-macro-calendar
@@ -6348,27 +6378,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-export-modernization-house-20261221@a-share-macro-calendar
-DTSTAMP:20261222T171405Z
-SEQUENCE:0
+DTSTAMP:20261223T171645Z
+SEQUENCE:1
 DTSTART:20261221T213300Z
+TRANSP:TRANSPARENT
 SUMMARY:[S][利空] 出口管制｜美国众议院通过出口管制现代
  化法案
 DESCRIPTION:新增变化｜S.6088以331票赞成、0票反对通过众议
- 院。中国商务部随后回应。限制先进计算和设备跨境流
- 通的立法向前推进，短期增加A股科技供应链政策风险。 
- 研判日期2026-12-23。\n直接影响板块与方向｜进口芯片、
- 制造设备及云算力采购面临许可和成本压力，国产设备
- 及替代方案可能获得验证机会。\n下一交易日关注度及依
- 据｜高。众院表决早于12月22日A股开盘，商务部回应在午
- 后。\n验证信号｜总统签署、官方生效条款及许可范围，
- 国内供应商交付和验证。\n首次公开/生效时间｜美东12月
- 21日16:33表决，北京时间22日05:33。商务部22日13:10回应。
- 此条记录表决，实施日待正式文本。\n原文｜https://clerk.h
- ouse.gov/Votes/2026382?Page=1\nhttps://www.mofcom.gov.cn/syxwfb/art/2026/a
- rt_1a7ced8e0f584776bf1a671403cd6df6.html\n国家地区｜美国、中国\n
- 分类｜经贸与出口管制\n最后核验｜2026-12-23
+ 院。美国政府出版局12月22日列出国会定稿，文本明确涉
+ 及符合列明参数的浸没式深紫外光刻机。沿用12月23日对
+ 科技供应链风险的整体利空判断。 研判日期2026-12-24。\n
+ 直接影响板块与方向｜进口芯片、制造设备及云算力采
+ 购面临许可和成本压力；国产设备可能获得替代验证机
+ 会，后续订单仍取决于性能和验证进度。\n下一交易日关
+ 注度及依据｜高，国内光刻机、光刻胶板块12月23日多股
+ 涨停。国会表决和中方回应此前已公开。\n验证信号｜总
+ 统签署、法规生效条款、许可证及国产设备订单。\n首次
+ 公开/生效时间｜美东12月21日16:33表决，北京时间22日05:33
+ ；中国商务部22日13:10回应。12月22日国会定稿，尚未核到
+ 签署生效日期。\n原文｜https://clerk.house.gov/Votes/2026382?Page
+ =1\nhttps://www.govinfo.gov/app/details/BILLS-119s6088enr\nhttps://www.gov
+ info.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm\nhttps:/
+ /www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.ht
+ ml\n国家地区｜美国、中国\n分类｜出口管制\n最后核验｜
+ 2026-12-24
 URL:https://clerk.house.gov/Votes/2026382?Page=1
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-guoguang-openai-disclosure-20261221@a-share-macro-calendar
@@ -6494,26 +6528,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hk-pboc-bills-tender-20261223@a-share-macro-calendar
-DTSTAMP:20261222T171405Z
-SEQUENCE:0
+DTSTAMP:20261223T171645Z
+SEQUENCE:1
 DTSTART:20261223T013000Z
 DTEND:20261223T023000Z
-SUMMARY:[A] 离岸流动性｜人民银行在香港招标600亿元人民币
- 央票
-DESCRIPTION:新增变化｜公布招标本金，六个月期400亿元、一
- 年期200亿元。实际中标利率及投标情况待公布。\n直接影
- 响板块与方向｜认购需求影响离岸人民币利率及融资成
- 本；到期资金回流可抵消部分影响，发行总额不代表净
- 回笼。\n下一交易日关注度及依据｜中。招标利率和认购
- 规模当天可跟踪。\n验证信号｜中标利率、投标倍数、到
- 期规模及离岸人民币融资利率。\n首次公开/生效时间｜12
- 月21日公告，12月23日香港时间09:30–10:30投标，12月28日发
- 行交收。\n原文｜https://www.hkma.gov.hk/media/gb_chi/doc/key-inform
- ation/press-release/2026/20261221c3a1.pdf\n国家地区｜中国香港\n
- 分类｜央行公开市场操作\n最后核验｜2026-12-23
-URL:https://www.hkma.gov.hk/media/gb_chi/doc/key-information/press-release/
- 2026/20261221c3a1.pdf
 TRANSP:TRANSPARENT
+SUMMARY:[A][中性] 离岸流动性｜香港600亿元央票完成招标
+DESCRIPTION:新增变化｜六个月期发行400亿元、申请837.35亿元
+ ，票面利率1.40%；一年期发行200亿元、申请650.80亿元，票
+ 面利率1.38%。两期均按公告规模足额招标，短期大盘增量
+ 有限。 研判日期2026-12-24。\n直接影响板块与方向｜离岸
+ 银行面临交收资金需求，人民币资产获得定价参照；到
+ 期资金可抵消部分影响。\n下一交易日关注度及依据｜中
+ ，利率与认购量已出，下一节点为交收。\n验证信号｜12
+ 月28日交收、同日到期量及离岸融资利率。\n首次公开/生
+ 效时间｜12月21日预告，23日香港时间09:30–10:30招标，同
+ 日公布结果，未核得结果发布时分。\n原文｜https://www.hkm
+ a.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20261223-3/\nhttps:/
+ /www.hkma.gov.hk/media/gb_chi/doc/key-information/press-release/2026/20261
+ 221c3a1.pdf\n国家地区｜中国香港\n分类｜离岸流动性\n最后
+ 核验｜2026-12-24
+URL:https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20
+ 261223-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:hk-pboc-bills-settlement-20261228@a-share-macro-calendar
@@ -6870,5 +6906,247 @@ DESCRIPTION:新增变化｜国际能源署已公布本期石油市场报告
 URL:https://www.iea.org/data-and-statistics/data-product/oil-market-report-
  omr
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pe-fisheries-emergency-20261222@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:[B] 渔业政策｜秘鲁延长渔业与水产养殖紧急状态150
+ 天
+DESCRIPTION:新增变化｜第016-2026-PRODUCE号法令延长紧急措施15
+ 0个日历日，针对厄尔尼诺冲击下的应对与经济恢复。新
+ 法令没有给出新增禁捕范围、捕捞配额或鱼粉减产量。\n
+ 直接影响板块与方向｜进口鱼粉成本若上升会压缩饲料
+ 和水产养殖利润；应急措施改善供应时影响可能反转。
+ 对A股整体方向待核。\n下一交易日关注度及依据｜中，12
+ 月23日渔业板块异动，但尚未核实因果。\n验证信号｜秘
+ 鲁生产部捕捞配额、实际到港和鱼粉报价。\n首次公开/
+ 生效时间｜秘鲁当地12月21日签署，22日政府公报刊登并
+ 自当日起延长；未核实时分。\n原文｜https://busquedas.elperu
+ ano.pe/dispositivo/NL/2585816-11\n国家地区｜秘鲁\n分类｜渔业
+ 政策\n最后核验｜2026-12-24
+URL:https://busquedas.elperuano.pe/dispositivo/NL/2585816-11
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-sh-quantum-industry-20261223@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART:20261223T060000Z
+DTEND:20261223T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 产业大会｜上海量子产业大会举行
+DESCRIPTION:新增变化｜主办方确认会议举行，逾200位嘉宾讨
+ 论量子通信、计算和精密测量应用。暂未核实成交合同
+ 或可量化业绩，整体方向待核。\n直接影响板块与方向｜
+ 量子设备和系统集成商获得客户接触机会，转化为收入
+ 仍取决于招标及验收。\n下一交易日关注度及依据｜中，
+ 大会已有预告，后续关注项目披露。\n验证信号｜采购公
+ 示、正式合同与客户验收。\n首次公开/生效时间｜主办
+ 方12月15日15:51预告，议程为12月23日北京时间14:00–18:00，
+ 当日会后报道确认举办。\n原文｜https://www.news.cn/liangzi/20
+ 261215/a0af9e41bfdf4c04bdc8eace8d0ee914/c.html\nhttps://sh.xinhuanet.com/2
+ 0261223/64c4c78d9abf4cc7a06857d98004c30d/c.html\n国家地区｜中国上
+ 海\n分类｜产业大会\n最后核验｜2026-12-24
+URL:https://www.news.cn/liangzi/20261215/a0af9e41bfdf4c04bdc8eace8d0ee914/c
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-gba-data-verification-20261223@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 金融科技｜跨境数据验证平台接通大湾区1
+ 1城
+DESCRIPTION:新增变化｜两平台正式接通，银行一次接入即可
+ 验证大湾区11城数据。此前深港平台累计使用超6万次、
+ 促成贷款26亿港元，均为历史累计。影响集中在区域金融
+ 服务。 研判日期2026-12-24。\n直接影响板块与方向｜利于
+ 银行降低跨境开户和授信的资料核验成本，实际收益取
+ 决于客户采用率。\n下一交易日关注度及依据｜中，首批
+ 信用卡及贷款场景将陆续上线。\n验证信号｜跨平台验证
+ 笔数、覆盖银行和新增贷款。\n首次公开/生效时间｜四
+ 地12月23日共同宣布正式接通，未列具体时分。\n原文｜ht
+ tps://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/2026122
+ 3-4/\n国家地区｜中国粤港澳\n分类｜金融科技\n最后核验
+ ｜2026-12-24
+URL:https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20
+ 261223-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-idr-cnh-framework-20261221@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 跨境结算｜香港与印尼实施印尼盾和离岸
+ 人民币直接交易框架
+DESCRIPTION:新增变化｜在6月备忘录基础上正式实施直接兑
+ 换和结算，指定19家香港银行和17家印尼银行做市。受益
+ 集中在相关银行及跨境企业，对大盘短期中性。 研判日
+ 期2026-12-24。\n直接影响板块与方向｜减少中间换汇可能
+ 降低贸易成本，实际成效取决于流动性及买卖价差。\n下
+ 一交易日关注度及依据｜低，实施范围明确，实际交易
+ 量待披露。\n验证信号｜直接兑换成交量、结算规模和价
+ 差。\n首次公开/生效时间｜12月21日两地央行宣布实施，
+ 未列时分。\n原文｜https://www.hkma.gov.hk/gb_chi/news-and-media/pr
+ ess-releases/2026/12/20261221-5/\n国家地区｜中国香港、印度尼
+ 西亚\n分类｜跨境结算\n最后核验｜2026-12-24
+URL:https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/12/20
+ 261221-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-water-saving-catalog-20261222@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 环保设备｜六部门公布节水技术和装备指
+ 导目录
+DESCRIPTION:新增变化｜目录鼓励52项技术装备、列入淘汰类9
+ 项，淘汰期限为2028年12月31日。改造需求集中在用水及设
+ 备环节，未披露采购金额，短期大盘中性。 研判日期2026
+ -12-24。\n直接影响板块与方向｜节水设备和改造服务可能
+ 受益，落后设备生产、使用企业面临替代成本。\n下一交
+ 易日关注度及依据｜中，目录可用于核对产品适用性。\n
+ 验证信号｜改造项目招标、设备更新量、行业主管部门
+ 落实文件。\n首次公开/生效时间｜文件落款12月14日，自
+ 印发日起施行；发改委12月22日公开，按公开日期记录。\
+ n原文｜https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/202612/t20261222_1410767
+ .html\nhttps://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261222_1410769.html\n
+ 国家地区｜中国\n分类｜环保设备\n最后核验｜2026-12-24
+URL:https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/202612/t20261222_1410767.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nea-power-nov2026@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:[B][利好] 电力需求｜11月全社会用电量同比增长4.3%
+DESCRIPTION:新增变化｜11月用电量8720亿千瓦时，同比增4.3%
+ ，同比增速比10月提高2.8个百分点。需求增速回升，对A
+ 股经济活动预期构成温和正向信号。 研判日期2026-12-24。
+ \n直接影响板块与方向｜电力运营及设备利用率可能受益
+ ，电价、燃料成本和用户结构决定利润，单月变化尚需
+ 持续验证。\n下一交易日关注度及依据｜低，12月19日已
+ 公开，本次补历史漏项。\n验证信号｜后续工业用电、分
+ 产业用电及发电燃料成本。\n首次公开/生效时间｜国家
+ 能源局12月19日发布，未核得首发时分。\n原文｜https://www
+ .nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html\n国家地区
+ ｜中国\n分类｜电力需求\n最后核验｜2026-12-24
+URL:https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:us-starship-flight16-recovery-20261222@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 商业航天｜SpaceX星舰第16次试飞完成两级
+ 回收
+DESCRIPTION:新增变化｜SpaceX确认同一次试飞先后回收助推器
+ 和上面级，并部署24颗Starlink V3卫星。对可复用技术是验
+ 证节点，对A股短期中性，尚无可归属的国内新增订单。 
+ 研判日期2026-12-24。\n直接影响板块与方向｜发射服务与
+ 卫星制造关注重复使用能否降低成本；翻修周期及可靠
+ 性仍决定经济性。\n下一交易日关注度及依据｜中，技术
+ 里程碑已证实，后续复飞比单次回收更能验证成本。\n验
+ 证信号｜回收硬件再次飞行、翻修耗时及实际发射频率
+ 。\n首次公开/生效时间｜得州当地12月21日发射，22日下
+ 午上面级返回，对应北京时间23日凌晨；按北京时间全天
+ 记录，未采用估算分钟。\n原文｜https://www.spacex.com/launche
+ s/starship-flight-16/\nhttps://www.spacex.com/launches/starship-flight-16/
+ %20\n国家地区｜美国\n分类｜商业航天\n最后核验｜2026-12-
+ 24
+URL:https://www.spacex.com/launches/starship-flight-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-tokyo-cpi-20261224@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART:20261224T233000Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 通胀｜2026年12月东京都区部CPI初值
+DESCRIPTION:新增变化｜日本统计局公布东京都区部当月中旬
+ 初值日程，可在全国同月数据前观察价格变化。\n直接影
+ 响板块与方向｜核心通胀走强可能抬高日本利率预期并
+ 影响日元融资，降温则缓解压力；地区数据与全国结构
+ 有别。\n下一交易日关注度及依据｜中，为全国通胀提供
+ 早期参照。\n验证信号｜东京总项与剔除生鲜食品指数、
+ 服务价格和随后公布的全国值。\n首次公开/生效时间｜
+ 官方日程，日本时间08:30，北京时间07:30。\n原文｜https://
+ www.stat.go.jp/english/data/cpi/1582.htm\nhttps://www.stat.go.jp/data/cpi/
+ 4-1.htm\n国家地区｜日本东京\n分类｜通胀\n最后核验｜2026
+ -12-24
+URL:https://www.stat.go.jp/english/data/cpi/1582.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-tokyo-cpi-20270128@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART:20270128T233000Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 通胀｜2027年1月东京都区部CPI初值
+DESCRIPTION:新增变化｜日本统计局公布东京都区部当月中旬
+ 初值日程，可在全国同月数据前观察价格变化。\n直接影
+ 响板块与方向｜核心通胀走强可能抬高日本利率预期并
+ 影响日元融资，降温则缓解压力；地区数据与全国结构
+ 有别。\n下一交易日关注度及依据｜中，为全国通胀提供
+ 早期参照。\n验证信号｜东京总项与剔除生鲜食品指数、
+ 服务价格和随后公布的全国值。\n首次公开/生效时间｜
+ 官方日程，日本时间08:30，北京时间07:30。\n原文｜https://
+ www.stat.go.jp/english/data/cpi/1582.htm\nhttps://www.stat.go.jp/data/cpi/
+ 4-1.htm\n国家地区｜日本东京\n分类｜通胀\n最后核验｜2026
+ -12-24
+URL:https://www.stat.go.jp/english/data/cpi/1582.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-tokyo-cpi-20270225@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART:20270225T233000Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 通胀｜2027年2月东京都区部CPI初值
+DESCRIPTION:新增变化｜日本统计局公布东京都区部当月中旬
+ 初值日程，可在全国同月数据前观察价格变化。\n直接影
+ 响板块与方向｜核心通胀走强可能抬高日本利率预期并
+ 影响日元融资，降温则缓解压力；地区数据与全国结构
+ 有别。\n下一交易日关注度及依据｜中，为全国通胀提供
+ 早期参照。\n验证信号｜东京总项与剔除生鲜食品指数、
+ 服务价格和随后公布的全国值。\n首次公开/生效时间｜
+ 官方日程，日本时间08:30，北京时间07:30。\n原文｜https://
+ www.stat.go.jp/english/data/cpi/1582.htm\nhttps://www.stat.go.jp/data/cpi/
+ 4-1.htm\n国家地区｜日本东京\n分类｜通胀\n最后核验｜2026
+ -12-24
+URL:https://www.stat.go.jp/english/data/cpi/1582.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-tokyo-cpi-20270325@a-share-macro-calendar
+DTSTAMP:20261223T171645Z
+SEQUENCE:0
+DTSTART:20270325T233000Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 通胀｜2027年3月东京都区部CPI初值
+DESCRIPTION:新增变化｜日本统计局公布东京都区部当月中旬
+ 初值日程，可在全国同月数据前观察价格变化。\n直接影
+ 响板块与方向｜核心通胀走强可能抬高日本利率预期并
+ 影响日元融资，降温则缓解压力；地区数据与全国结构
+ 有别。\n下一交易日关注度及依据｜中，为全国通胀提供
+ 早期参照。\n验证信号｜东京总项与剔除生鲜食品指数、
+ 服务价格和随后公布的全国值。\n首次公开/生效时间｜
+ 官方日程，日本时间08:30，北京时间07:30。\n原文｜https://
+ www.stat.go.jp/english/data/cpi/1582.htm\nhttps://www.stat.go.jp/data/cpi/
+ 4-1.htm\n国家地区｜日本东京\n分类｜通胀\n最后核验｜2026
+ -12-24
+URL:https://www.stat.go.jp/english/data/cpi/1582.htm
 END:VEVENT
 END:VCALENDAR
