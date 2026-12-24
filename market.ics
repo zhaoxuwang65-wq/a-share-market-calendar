@@ -733,21 +733,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-input-2026-12-24@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261224T180132Z
+SEQUENCE:2
 DTSTART:20261224T013000Z
-SUMMARY:[B] 商品供需｜中国｜流通领域重要生产资料价格旬
- 报
-DESCRIPTION:比较钢材、有色、化工、煤炭等品种较上一旬的
- 价格变化。\n\n官方发布：https://www.stats.gov.cn/sj/zxfb/\n官
- 方日程或规则：https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t2025122
- 4_1962137.html\n\n地区｜中国　分类｜商品供需\n影响范围｜
- 能源、材料、下游制造\n传导｜价格及库存变化影响产业
- 链成本与利润分配\n双向情景｜供应趋紧可能改善上游定
- 价；供应宽松可能缓解下游成本。\n时间｜按官方发布日
- 程或规则\n最后核验｜2026-12-08
-URL:https://www.stats.gov.cn/sj/zxfb/
 TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 商品供需｜12月中旬生产资料价格普跌，
+ 铜跌4.6%、铝跌9.7%
+DESCRIPTION:新增变化｜统计局同口径50种产品中，15涨、32跌
+ 、3平，上旬为19涨、24跌、7平。电解铜每吨99512.5元降至9
+ 4941.7元，铝锭22088.8元降至19943.3元。上游收入与下游成本
+ 方向相反，对大盘短期中性。\n直接影响板块与方向｜有
+ 色冶炼企业若库存成本偏高，利润承压。电缆、家电等
+ 企业若售价稳定且采购价随行就市，毛利有望改善。\n下
+ 一交易日关注度及依据｜中，铜铝价格回落明显，实际
+ 影响受锁价和库存周期制约。\n验证信号｜下旬价格、加
+ 工费及厂商采购与售价差。\n首次公开/生效时间｜国家
+ 统计局北京时间2026年12月24日09:30发布。\n原文｜https://www
+ .stats.gov.cn/sj/zxfbhjd/202612/t20261223_1966146.html\nhttps://www.stats.
+ gov.cn/sj/zxfbhjd/202612/t20261214_1966062.html\n国家地区｜中国\n
+ 分类｜商品供需\n时间确认｜时刻已核实，按UTC存储。\n
+ 最后核验及研判｜2026-12-25
+URL:https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261223_1966146.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-lpr-2026-12-21@a-share-macro-calendar
@@ -1988,26 +1994,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-repo-notice-20261203@a-share-macro-calendar
-DTSTAMP:20261209T054335Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[A][利好] 央行流动性｜中国｜8000亿元买断式逆回购
- 操作公告
-DESCRIPTION:A股整体｜利好（公布后定性研判）\n公告安排800
- 0亿元3个月期买断式逆回购，较同期限当月到期量多3000
- 亿元。对跨年银行间流动性有支撑，向权益估值的传导
- 较间接。\n研判日期｜2026-12-09\n\n地区｜中国　分类｜央
- 行流动性\n影响范围｜银行间市场、利率债\n传导｜净投
- 放取决于新作与当期到期量之差\n双向情景｜加量续作可
- 缓解资金压力；到期时若续作不足，资金面可能收紧。\n
- 时间｜已核实日期，按全天记录\n最后核验｜2026-12-09\n原
- 公告金额8000亿元，期限91天；到期日遇节假日顺延。\n官
- 方来源：https://www1.xinhuanet.com/20261203/736941e82782451e8d410d3880
- 98e5cd/c.html
-URL:https://www1.xinhuanet.com/20261203/736941e82782451e8d410d388098e5cd/c.
- html
+DTSTAMP:20261224T180132Z
+SEQUENCE:2
+DTSTART:20261203T090000Z
 TRANSP:TRANSPARENT
+SUMMARY:[A][利好] 央行流动性｜央行公告8000亿元3个月期买
+ 断式逆回购
+DESCRIPTION:新增变化｜同期限12月到期5000亿元，计划新增300
+ 0亿元。保留12月9日对跨年资金供给的利好研判。\n直接
+ 影响板块与方向｜若银行中期负债成本下行，券商融资
+ 和利率敏感板块或受益。若短端拆借仍紧，估值支撑有
+ 限。\n下一交易日关注度及依据｜中，公告次日执行，可
+ 核对资金利率。\n验证信号｜操作结果、同业存单发行利
+ 率及其他期限对冲。\n首次公开/生效时间｜北京时间12月
+ 3日17:00公告，4日操作，期限91天。\n原文｜https://www.pbc.go
+ v.cn/zhengcehuobisi/125207/125213/125431/5492845/2026120316385662120/index
+ .html\nhttps://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/
+ 2026090415165634108/index.html\n国家地区｜中国\n分类｜央行流
+ 动性\n时间确认｜时刻已核实，按UTC存储。\n最后核验及
+ 研判｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 120316385662120/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-repo-op-20261204@a-share-macro-calendar
@@ -2036,21 +2043,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-repo-due-20270305@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261224T180132Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
-SUMMARY:[A] 央行流动性｜中国｜12月4日买断式逆回购到期
-DESCRIPTION:地区｜中国　分类｜央行流动性\n影响范围｜银
- 行间市场、利率债\n传导｜净投放取决于新作与当期到期
- 量之差\n双向情景｜加量续作可缓解资金压力；到期时若
- 续作不足，资金面可能收紧。\n时间｜已核实日期，按全
- 天记录\n最后核验｜2026-12-09\n原公告金额8000亿元，期限91
- 天；到期日遇节假日顺延。\n官方来源：https://www1.xinhuane
- t.com/20261203/736941e82782451e8d410d388098e5cd/c.html
-URL:https://www1.xinhuanet.com/20261203/736941e82782451e8d410d388098e5cd/c.
- html
 TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜8000亿元3个月期买断式逆回购到期
+DESCRIPTION:新增变化｜对应2026年12月4日计划操作的91天期资
+ 金。公告列明到期额8000亿元，实际净回笼还取决于续作
+ 和其他工具。\n直接影响板块与方向｜银行和非银机构面
+ 临资金接续。超额续作有助缓解融资压力，缩量且无对
+ 冲可能推高短端利率。\n下一交易日关注度及依据｜中，
+ 到期规模已公开，重点是续作差额。\n验证信号｜同期限
+ 招标量、到期净额、DR007与同业存单利率。\n首次公开/生
+ 效时间｜2026年12月3日公告，2027年3月5日为公告所列到期
+ 日，遇节假日顺延。\n原文｜https://www.pbc.gov.cn/zhengcehuobis
+ i/125207/125213/125431/5492845/2026120316385662120/index.html\n国家地
+ 区｜中国\n分类｜央行流动性\n时间确认｜日期已核实，
+ 按全天记录。\n最后核验｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 120316385662120/index.html
+RELATED-TO:cn-repo-op-20261204@a-share-macro-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-nhsa-20261114@a-share-macro-calendar
@@ -4082,40 +4095,36 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-china-trade-truce-deadline-20270110@a-share-macro-calendar
-DTSTAMP:20261217T170647Z
-SEQUENCE:2
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:[S] 中美经贸｜原1月10日期限跟踪：商务部明确推进
- 延期
-DESCRIPTION:12月17日商务部明确双方经贸团队将落实吉隆坡
- 经贸磋商联合安排进一步延期。通稿未列新到期日、税
- 率或下一轮谈判日期。此条保留原安排的日期作为核查
- 节点。来源｜https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n1
- 2y17r/index.html\n截至北京时间12月17日，迈阿密晚宴通稿确
- 认芯片合作意向，尚无可核实的新关税安排到期日。原
- 期限继续按已公布文本跟踪。来源｜https://www.mfa.gov.cn/wjb
- _673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml
- \n地区｜中国、美国\n分类｜经贸政策到期\n影响范围｜A
- 股风险偏好、出口链、消费电子、跨境电商、家电、稀
- 土及半导体。\n背景｜商务部确认吉隆坡经贸磋商联合安
- 排延期至2027年1月10日，涉及部分关税及非关税措施，并
- 非全部关税或科技管制。\n最新进展｜2026年12月10日特朗
- 普表示将延长贸易休战；截至12月11日中方尚未确认新延
- 期条款。\n传导及双向情景｜正式延期可降低贸易不确定
- 性；额外减税或放宽限制可能带来新增利好；若未延期
- 或措施升级，出口企业成本及市场风险溢价可能上升。
- 仅如期延期不重复计为新增利好。\n时间｜现行安排到期
- 日，按全天记录；2027年1月10日为周日，关注此前公告及1
- 月11日交易反应。若正式延期，更新本事件状态及新到期
- 日期并保留历史。\n官方来源｜https://us.mofcom.gov.cn/zcfg/art
- /2026/art_5df45b62eabd45cb88c118ad4adf2d20.html\n最新报道｜https://ww
- w.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china
- -2026-12-10/\n中方回应｜https://apnews.com/article/94e8982d64faf43f20
- c6ef1e95e9efc1\n最后核验｜2026-12-18
-URL:https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.htm
- l
+DTSTAMP:20261224T180132Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
 TRANSP:TRANSPARENT
+SUMMARY:[S] 中美经贸｜吉隆坡联合安排相关措施延长期限届
+ 满
+DESCRIPTION:新增变化｜双方同意将相关安排由2027年1月10日
+ 延至7月10日。此条沿用原期限记录。届满后的关税和非
+ 关税措施以正式文件为准。\n直接影响板块与方向｜出口
+ 制造、跨境电商及电子供应链面临成本和备货调整。继
+ 续延期有助稳定报价，措施收紧则可能压缩利润。\n下一
+ 交易日关注度及依据｜高，周六届期，需关注前后交易
+ 日及双方公告。\n验证信号｜国内实施文件、延期或替代
+ 安排、适用商品清单。\n首次公开/生效时间｜12月17日明
+ 确方向，2026年12月24日确认新期限。7月10日为协议期限，
+ 未公布具体时刻。\n原文｜https://www.mofcom.gov.cn/syxwfb/art/20
+ 26/art_53ed777ad568450b8ea17c31a795f9f1.html\nhttps://www.mofcom.gov.cn/xw
+ fbzt/2026/swbzklxxwfbh2026n12y17r/index.html\nhttps://us.mofcom.gov.cn/zcf
+ g/art/2026/art_5df45b62eabd45cb88c118ad4adf2d20.html\n历史记录｜12月
+ 10日美方表态，12月17日商务部答问明确进一步延期方向
+ ，原定1月10日的跟踪节点随12月24日公告调整。旧报道与
+ 通稿供查阅。https://www.reuters.com/world/china/trump-says-us-will-e
+ xtend-trade-truce-with-china-2026-12-10/\nhttps://www.mfa.gov.cn/wjb_67308
+ 5/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml\n国
+ 家地区｜中国、美国\n分类｜中美经贸\n时间确认｜日期
+ 已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a
+ 795f9f1.html
+RELATED-TO:cn-us-kuala-lumpur-term-20261224@a-share-macro-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:g20-miami-2026@a-share-macro-calendar
@@ -4471,24 +4480,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-repo6m-notice-20261214@a-share-macro-calendar
-DTSTAMP:20261214T170503Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:[A] 央行流动性｜中国｜公告6个月期买断式逆回购
- 缩量续作
-DESCRIPTION:公告结果｜拟续作5000亿元，当月同期限到期6000
- 亿元，差额为负1000亿元。银行中期资金供给减少，其他
- 期限工具可能抵消；单项操作不足以判断A股整体方向，
- 待核验。研判日期｜2026-12-15。新华社引述央行公告｜http
- s://www.news.cn/20261214/6369ee3186934ab097b887d1c115677d/c.html\n地区
- ｜中国　分类｜货币政策公告\n影响范围与传导｜银行负
- 债成本、券商融资及利率敏感行业。若短端资金平稳，
- 缩量影响有限；若资金利率上行，风险资产估值承压。\n
- 时间｜12月14日公告，首发时刻待核，全天记录。\n最后
- 核验｜2026-12-15
-URL:https://www.news.cn/20261214/6369ee3186934ab097b887d1c115677d/c.html
+DTSTAMP:20261224T180132Z
+SEQUENCE:1
+DTSTART:20261214T090000Z
 TRANSP:TRANSPARENT
+SUMMARY:[A][中性] 央行流动性｜6个月期买断式逆回购公告缩
+ 量1000亿元
+DESCRIPTION:新增变化｜12月15日安排5000亿元，同日到期6000亿
+ 元。结合3个月期净投放3000亿元，两期限合计净投放2000
+ 亿元。6个月期缩量部分抵消此前增量，对大盘短期中性
+ 。12月15日初评方向待核，现结合完整的同月跨期限数据
+ 更新。\n直接影响板块与方向｜若银行中期负债成本下行
+ ，券商融资和利率敏感板块或受益。若短端拆借仍紧，
+ 估值支撑有限。\n下一交易日关注度及依据｜中，公告次
+ 日执行，可核对资金利率。\n验证信号｜操作结果、同业
+ 存单发行利率及其他期限对冲。\n首次公开/生效时间｜
+ 北京时间12月14日17:00公告，15日操作，期限182天。\n原文
+ ｜https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 121416245447712/index.html\nhttps://www.pbc.gov.cn/zhengcehuobisi/125207/1
+ 25213/125431/5492845/2026061216495396401/index.html\nhttps://www.pbc.gov.c
+ n/zhengcehuobisi/125207/125213/125431/5492845/2026120316385662120/index.ht
+ ml\nhttps://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/202
+ 6090415165634108/index.html\n国家地区｜中国\n分类｜央行流动
+ 性\n时间确认｜时刻已核实，按UTC存储。\n最后核验及研
+ 判｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 121416245447712/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-repo6m-operation-20261215@a-share-macro-calendar
@@ -7148,5 +7165,1011 @@ DESCRIPTION:新增变化｜日本统计局公布东京都区部当月中旬
  4-1.htm\n国家地区｜日本东京\n分类｜通胀\n最后核验｜2026
  -12-24
 URL:https://www.stat.go.jp/english/data/cpi/1582.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-mlf-notice-20261224@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART:20261224T092212Z
+TRANSP:TRANSPARENT
+SUMMARY:[A][中性] 央行流动性｜央行公告续作2000亿元一年期
+ MLF
+DESCRIPTION:新增变化｜央行公告拟操作2000亿元，去年同期
+ 一年期投放安排为4000亿元。若按计划执行，MLF净回笼2000
+ 亿元，与本月两期买断式逆回购合计净投放2000亿元相抵
+ 。仅就这三项工具看，对大盘短期增量中性，不代表所
+ 有工具净投放为零。\n直接影响板块与方向｜银行中期负
+ 债结构变化。跨年资金利率平稳有利于券商融资和成长
+ 股估值，若融资溢价扩大则承压。\n下一交易日关注度及
+ 依据｜高，次日操作且临近跨年。\n验证信号｜实际操作
+ 额、DR007、同业存单收益率。\n首次公开/生效时间｜北京
+ 时间12月24日17:22:12公告，12月25日操作。\n原文｜https://www
+ .pbc.gov.cn/zhengcehuobisi/125207/125213/125437/125446/125873/202612241723
+ 4735843/index.html\nhttps://www.pbc.gov.cn/zhengcehuobisi/125207/125213/12
+ 5437/125446/125873/2025122417193861417/index.html\nhttps://www.thepaper.cn
+ /newsDetail_forward_34778202\nhttps://www.pbc.gov.cn/zhengcehuobisi/125207
+ /125213/125431/5492845/2026120316385662120/index.html\nhttps://www.pbc.gov
+ .cn/zhengcehuobisi/125207/125213/125431/5492845/2026121416245447712/index.
+ html\n国家地区｜中国\n分类｜央行流动性\n时间确认｜时
+ 刻已核实，按UTC存储。\n最后核验及研判｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125437/125446/12587
+ 3/2026122417234735843/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-mlf-op-20261225@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜中国拟开展2000亿元一年期MLF操作
+DESCRIPTION:新增变化｜按央行招标公告采用固定数量、利率
+ 招标、多重价位中标。金额为计划值，实际结果待核。\n
+ 直接影响板块与方向｜中期资金补充有助银行安排跨年
+ 负债，若其他工具未能缓解短期缺口，非银融资仍可能
+ 承压。\n下一交易日关注度及依据｜高，观察到期对冲和
+ 实际资金价格。\n验证信号｜央行操作披露、短端回购与
+ 同业存单利率。\n首次公开/生效时间｜北京时间12月24日1
+ 7:22:12公告，12月25日操作，具体时刻未列。\n原文｜https:/
+ /www.pbc.gov.cn/zhengcehuobisi/125207/125213/125437/125446/125873/20261224
+ 17234735843/index.html\n国家地区｜中国\n分类｜央行流动性\n
+ 时间确认｜日期已核实，按全天记录。\n最后核验｜2026-1
+ 2-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125437/125446/12587
+ 3/2026122417234735843/index.html
+RELATED-TO:cn-mlf-notice-20261224@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-us-kuala-lumpur-term-20261224@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART:20261224T042400Z
+TRANSP:TRANSPARENT
+SUMMARY:[S][中性] 中美经贸｜吉隆坡联合安排相关期限延至2
+ 027年7月10日
+DESCRIPTION:新增变化｜12月17日已明确延期方向，本次确认
+ 从2027年1月10日延至7月10日。双方落实公告待发，未公布
+ 额外降税。期限明确有利于排产，对大盘不重复计入前
+ 次利好。\n直接影响板块与方向｜跨境电商、家电及消费
+ 电子出口商可延长订单规划期。若具体覆盖范围偏窄，
+ 关税成本压力仍在。\n下一交易日关注度及依据｜高，延
+ 长半年涉及跨境报价和备货。\n验证信号｜两国执行公告
+ 、适用品类和税率、出口订单变化。\n首次公开/生效时
+ 间｜商务部12月24日北京时间12:24发布，执行程序另行公
+ 告。\n原文｜https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad56
+ 8450b8ea17c31a795f9f1.html\nhttps://www.mofcom.gov.cn/syxwfb/art/2026/art_
+ 8d531b1eee53428a96bc0f47f3cb428d.html\nhttps://www.mofcom.gov.cn/xwfbzt/20
+ 26/swbzklxxwfbh2026n12y17r/index.html\n国家地区｜中国、美国\n分
+ 类｜中美经贸\n时间确认｜时刻已核实，按UTC存储。\n最
+ 后核验及研判｜2026-12-25
+URL:https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a
+ 795f9f1.html
+RELATED-TO:cn-us-kuala-lumpur-extension-briefing-20261217@a-share-macro-cal
+ endar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-sh-opc-20261223@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 人工智能｜上海公布OPC词元补贴，每家累
+ 计最高5万元
+DESCRIPTION:新增变化｜上海对依托社区的AI驱动初创微型企
+ 业提供词元补贴，每月基础额度最高5000元，每家累计最
+ 高5万元。补贴直接降低模型调用成本，覆盖范围有限，
+ 大盘短期中性。\n直接影响板块与方向｜接入平台的模型
+ 、云服务及智能体厂商可能获得增量调用。若用户仅替
+ 代原有付费，收入增量有限。\n下一交易日关注度及依据
+ ｜中，额度明确，实际需求可通过平台数据检验。\n验证
+ 信号｜社区接入数量、补贴核销、模型调用量和付费留
+ 存。\n首次公开/生效时间｜文件12月18日落款，市政府12
+ 月23日公开并同步解读，未据此推定统一开始发放日。\n
+ 原文｜https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39c
+ b06ede790937.html\nhttps://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394
+ d2fa93bb7235572850a.html\n国家地区｜中国上海\n分类｜人工智
+ 能\n时间确认｜日期已核实，按全天记录。\n最后核验及
+ 研判｜2026-12-25
+URL:https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede
+ 790937.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nhsa-vbp-info-20261223@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 药品集采｜医保局征集特殊规格及参比制
+ 剂资料
+DESCRIPTION:新增变化｜附件1共1395条规格记录，按药品注册
+ 名称去重为681个。征集用于衔接医保支付标准与集采价
+ 格，未公布降价或中选结果，对大盘短期中性。\n直接影
+ 响板块与方向｜同名且规格达到清单最大值至少4倍或最
+ 小值至多1/4、适应症完全不同的产品可提交证明。参比
+ 制剂另行举证。差异化认定可能缓解比价压力，未获认
+ 定者仍面临价格竞争。\n下一交易日关注度及依据｜中，
+ 企业提交时间较短，后续支付规则尚待公布。\n验证信号
+ ｜后续品种认定、支付标准及挂网价。\n首次公开/生效
+ 时间｜12月23日公开，通知要求12月31日前邮寄，以寄出邮
+ 戳为准，并同步发电子版。\n原文｜https://www.nhsa.gov.cn/art
+ /2026/12/23/art_109_23737.html\nhttps://www.nhsa.gov.cn/module/download/do
+ wnfile.jsp?classid=0&filename=2ba1fdbb950e4f3daf217924a3b3d7fb.xlsx\n国
+ 家地区｜中国\n分类｜药品集采\n时间确认｜日期已核实
+ ，按全天记录。\n最后核验及研判｜2026-12-25
+URL:https://www.nhsa.gov.cn/art/2026/12/23/art_109_23737.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nda-services-20261223@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 数字经济｜发改委与国家数据局部署服务
+ 业数据应用
+DESCRIPTION:新增变化｜发改数据〔2026〕1801号把公共数据授
+ 权定价、物流数据共享、智能仓储和供应链信用建模列
+ 入行动任务。没有可直接认定的新增订单金额，短期大
+ 盘中性。\n直接影响板块与方向｜物流自动化、数据服务
+ 、金融软件可能受益于系统建设。数据合规、采购预算
+ 与接口成本可能拖慢交付。\n下一交易日关注度及依据｜
+ 中，跨部门任务明确，尚需跟踪地方项目。\n验证信号｜
+ 公共数据授权价格、智慧物流招标、银行采购公告。\n首
+ 次公开/生效时间｜发改委于2026年12月23日公开，未单设
+ 统一项目开工日。\n原文｜https://www.ndrc.gov.cn/xwdt/tzgg/20261
+ 2/t20261223_1410784.html\nhttps://www.nda.gov.cn/sjj/swdt/xwfb/1223/202612
+ 23214055249701715_mobile.html\n国家地区｜中国\n分类｜数字经
+ 济\n时间确认｜日期已核实，按全天记录。\n最后核验及
+ 研判｜2026-12-25
+URL:https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410784.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-sse-reits-20261224@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:[A][中性] 资本市场制度｜上交所调整REITs定价、配
+ 售及增持安排
+DESCRIPTION:新增变化｜上证函〔2026〕4271号要求定价参考同
+ 行业二级市场价格，允许差异化锁定，鼓励原始权益人
+ 预留增持资金。REITs ETF和纳入沪深港通仍在研究或推进
+ ，尚无确定流入，对大盘短期中性。\n直接影响板块与方
+ 向｜定价约束和分批解禁有助于存量REITs稳定，高估值项
+ 目融资空间可能收窄。基金管理人和财务顾问承担更高
+ 核查要求。\n下一交易日关注度及依据｜中，规则已生效
+ ，增持为鼓励性安排。\n验证信号｜新项目发售价格、增
+ 持公告、解禁安排与成交价差。\n首次公开/生效时间｜
+ 上交所2026年12月24日公布并生效，未列具体时刻。\n原文
+ ｜https://www.sse.com.cn/lawandrules/guide2025/reits/c/c_20261224_1084215
+ 7.shtml\n国家地区｜中国上海\n分类｜资本市场制度\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验及研判｜202
+ 6-12-25
+URL:https://www.sse.com.cn/lawandrules/guide2025/reits/c/c_20261224_1084215
+ 7.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-ueda-ai-20261224@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 央行讲话｜植田和男谈AI投资、存储与铜
+ 价对日本通胀的影响
+DESCRIPTION:新增变化｜日银行长指出数据中心建设支撑投资
+ ，存储、铜价上涨叠加日元走弱已推高部分耐用品价格
+ 。讲话未公布新的利率决定，短期对A股整体中性。\n直
+ 接影响板块与方向｜算力设备及材料订单可能受益，终
+ 端厂商成本上升。若物价压力持续，日元融资成本预期
+ 上升可能压制成长股估值。\n下一交易日关注度及依据｜
+ 中，次日有东京通胀数据可检验物价压力。\n验证信号｜
+ 耐用品价格、企业设备投资、日银后续政策表述。\n首次
+ 公开/生效时间｜日本央行确认12月24日在经团联演讲，正
+ 文未列开讲时刻。\n原文｜https://www.boj.or.jp/about/press/koen_
+ 2026/ko261224a.htm\nhttps://www.boj.or.jp/about/press/koen_2026/data/ko261
+ 224a1.pdf\n国家地区｜日本\n分类｜央行讲话\n时间确认｜
+ 日期已核实，按全天记录。\n最后核验及研判｜2026-12-25
+URL:https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:us-adp-20270106@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART:20270106T131500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 就业｜美国12月ADP私营部门就业报告
+DESCRIPTION:新增变化｜ADP公布12月私营部门就业变化。11月
+ 初报增加7.6万人，后续可能修订。ADP与官方非农统计口
+ 径不同。\n直接影响板块与方向｜就业偏强可能支撑外需
+ 、抬高美债收益率，偏弱或缓解估值压力但加剧需求担
+ 忧。科技成长和出口制造反应可能分化。\n下一交易日关
+ 注度及依据｜中，早于同期官方非农。\n验证信号｜新增
+ 岗位、工资增速、历史修订和随后官方就业报告。\n首次
+ 公开/生效时间｜12月2日预告，2027年1月6日美东标准时间0
+ 8:15，北京时间21:15。\n原文｜https://mediacenter.adp.com/2026-12-
+ 02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-7
+ 6%2C000-Jobs-in-November\n国家地区｜美国\n分类｜就业\n时间
+ 确认｜时刻已核实，按UTC存储。\n最后核验｜2026-12-25
+URL:https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-P
+ rivate-Sector-Employment-Increased-by-76%2C000-Jobs-in-November
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ces-qualcomm-20270106@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART:20270106T184000Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] AI硬件｜高通CEO出席CES Foundry首场主题对谈
+DESCRIPTION:新增变化｜主办方确认高通CEO将谈AI从数据中心
+ 向个人设备和智能机器的延伸。未预告具体机型或供应
+ 商。\n直接影响板块与方向｜端侧芯片、消费电子和机器
+ 人零部件可能受益于新平台导入。若无量产时间或客户
+ 承诺，订单影响有限。\n下一交易日关注度及依据｜中，
+ 主题覆盖终端和机器，需区分演示与商用。\n验证信号｜
+ 平台规格、客户名单及可量产时间。\n首次公开/生效时
+ 间｜主办方12月14日预告，拉斯维加斯2027年1月6日10:40，
+ 北京时间1月7日02:40。\n原文｜https://www.ces.tech/press-releases
+ /qualcomm-president-and-ceo-cristiano-amon-to-headline-first-ces-foundry-k
+ eynote-as-program-expands-to-three-days\n国家地区｜美国拉斯维加
+ 斯\n分类｜AI硬件\n时间确认｜时刻已核实，按UTC存储。\n
+ 最后核验｜2026-12-25
+URL:https://www.ces.tech/press-releases/qualcomm-president-and-ceo-cristian
+ o-amon-to-headline-first-ces-foundry-keynote-as-program-expands-to-three-d
+ ays
+RELATED-TO:ces-20270106@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo-due-20270105@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜12000亿元3个月期买断式逆回购到期
+DESCRIPTION:新增变化｜对应2026年10月8日计划操作的89天期资
+ 金。公告列明到期额12000亿元，实际净回笼还取决于续作
+ 和其他工具。\n直接影响板块与方向｜银行和非银机构面
+ 临资金接续。超额续作有助缓解融资压力，缩量且无对
+ 冲可能推高短端利率。\n下一交易日关注度及依据｜高，
+ 单笔本金达万亿元以上。\n验证信号｜同期限招标量、到
+ 期净额、DR007与同业存单利率。\n首次公开/生效时间｜202
+ 6年9月30日公告，2027年1月5日为公告所列到期日，遇节假
+ 日顺延。\n原文｜https://www.pbc.gov.cn/zhengcehuobisi/125207/125213
+ /125431/5492845/2026093016485666174/index.html\n国家地区｜中国\n分
+ 类｜央行流动性\n时间确认｜日期已核实，按全天记录。
+ \n最后核验｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 093016485666174/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo-due-20270115@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜14000亿元6个月期买断式逆回购到期
+DESCRIPTION:新增变化｜对应2026年7月15日计划操作的184天期
+ 资金。公告列明到期额14000亿元，实际净回笼还取决于续
+ 作和其他工具。\n直接影响板块与方向｜银行和非银机构
+ 面临资金接续。超额续作有助缓解融资压力，缩量且无
+ 对冲可能推高短端利率。\n下一交易日关注度及依据｜高
+ ，单笔本金达万亿元以上。\n验证信号｜同期限招标量、
+ 到期净额、DR007与同业存单利率。\n首次公开/生效时间｜
+ 2026年7月14日公告，2027年1月15日为公告所列到期日，遇节
+ 假日顺延。\n原文｜https://www.pbc.gov.cn/zhengcehuobisi/125207/125
+ 213/125431/5492845/2026071416335097398/index.html\n国家地区｜中国\n
+ 分类｜央行流动性\n时间确认｜日期已核实，按全天记录
+ 。\n最后核验｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 071416335097398/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo-due-20270204@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜3000亿元3个月期买断式逆回购到期
+DESCRIPTION:新增变化｜对应2026年11月5日计划操作的91天期资
+ 金。公告列明到期额3000亿元，实际净回笼还取决于续作
+ 和其他工具。\n直接影响板块与方向｜银行和非银机构面
+ 临资金接续。超额续作有助缓解融资压力，缩量且无对
+ 冲可能推高短端利率。\n下一交易日关注度及依据｜中，
+ 到期规模已公开，重点是续作差额。\n验证信号｜同期限
+ 招标量、到期净额、DR007与同业存单利率。\n首次公开/生
+ 效时间｜2026年11月4日公告，2027年2月4日为公告所列到期
+ 日，遇节假日顺延。\n原文｜https://www.pbc.gov.cn/zhengcehuobis
+ i/125207/125213/125431/5492845/2026110416345613688/index.html\n国家地
+ 区｜中国\n分类｜央行流动性\n时间确认｜日期已核实，
+ 按全天记录。\n最后核验｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 110416345613688/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo-due-20270215@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜10000亿元6个月期买断式逆回购到期
+DESCRIPTION:新增变化｜对应2026年8月14日计划操作的185天期
+ 资金。公告列明到期额10000亿元，实际净回笼还取决于续
+ 作和其他工具。\n直接影响板块与方向｜银行和非银机构
+ 面临资金接续。超额续作有助缓解融资压力，缩量且无
+ 对冲可能推高短端利率。\n下一交易日关注度及依据｜高
+ ，单笔本金达万亿元以上。\n验证信号｜同期限招标量、
+ 到期净额、DR007与同业存单利率。\n首次公开/生效时间｜
+ 2026年8月13日公告，2027年2月15日为公告所列到期日，遇节
+ 假日顺延。\n原文｜https://www.pbc.gov.cn/zhengcehuobisi/125207/125
+ 213/125431/5492845/2026081316435645255/index.html\n国家地区｜中国\n
+ 分类｜央行流动性\n时间确认｜日期已核实，按全天记录
+ 。\n最后核验｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 081316435645255/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo-due-20270315@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜5000亿元6个月期买断式逆回购到期
+DESCRIPTION:新增变化｜对应2026年9月15日计划操作的181天期
+ 资金。公告列明到期额5000亿元，实际净回笼还取决于续
+ 作和其他工具。\n直接影响板块与方向｜银行和非银机构
+ 面临资金接续。超额续作有助缓解融资压力，缩量且无
+ 对冲可能推高短端利率。\n下一交易日关注度及依据｜中
+ ，到期规模已公开，重点是续作差额。\n验证信号｜同期
+ 限招标量、到期净额、DR007与同业存单利率。\n首次公开/
+ 生效时间｜2026年9月14日公告，2027年3月15日为公告所列到
+ 期日，遇节假日顺延。\n原文｜https://www.pbc.gov.cn/zhengcehuo
+ bisi/125207/125213/125431/5492845/2026091416410185399/index.html\n国家
+ 地区｜中国\n分类｜央行流动性\n时间确认｜日期已核实
+ ，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 091416410185399/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo-due-20270415@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜7000亿元6个月期买断式逆回购到期
+DESCRIPTION:新增变化｜对应2026年10月15日计划操作的182天期
+ 资金。公告列明到期额7000亿元，实际净回笼还取决于续
+ 作和其他工具。\n直接影响板块与方向｜银行和非银机构
+ 面临资金接续。超额续作有助缓解融资压力，缩量且无
+ 对冲可能推高短端利率。\n下一交易日关注度及依据｜中
+ ，到期规模已公开，重点是续作差额。\n验证信号｜同期
+ 限招标量、到期净额、DR007与同业存单利率。\n首次公开/
+ 生效时间｜2026年10月14日公告，2027年4月15日为公告所列
+ 到期日，遇节假日顺延。\n原文｜https://www.pbc.gov.cn/zhengce
+ huobisi/125207/125213/125431/5492845/2026101416522429536/index.html\n国
+ 家地区｜中国\n分类｜央行流动性\n时间确认｜日期已核
+ 实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 101416522429536/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo-due-20270515@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜2000亿元6个月期买断式逆回购名义
+ 到期（周六，遇假顺延）
+DESCRIPTION:新增变化｜对应2026年11月16日计划操作的180天期
+ 资金。公告列明到期额2000亿元，实际净回笼还取决于续
+ 作和其他工具。\n直接影响板块与方向｜银行和非银机构
+ 面临资金接续。超额续作有助缓解融资压力，缩量且无
+ 对冲可能推高短端利率。\n下一交易日关注度及依据｜中
+ ，到期规模已公开，重点是续作差额。\n验证信号｜同期
+ 限招标量、到期净额、DR007与同业存单利率。\n首次公开/
+ 生效时间｜2026年11月13日公告，2027年5月15日为公告所列
+ 到期日，遇节假日顺延。本日为周六，仅作名义到期提
+ 示，实际清算日待确认。\n原文｜https://www.pbc.gov.cn/zhengce
+ huobisi/125207/125213/125431/5492845/2026111316452296143/index.html\n国
+ 家地区｜中国\n分类｜央行流动性\n时间确认｜日期已核
+ 实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 111316452296143/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-repo-due-20270615@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+TRANSP:TRANSPARENT
+SUMMARY:[A] 央行流动性｜5000亿元6个月期买断式逆回购到期
+DESCRIPTION:新增变化｜对应2026年12月15日计划操作的182天期
+ 资金。公告列明到期额5000亿元，实际净回笼还取决于续
+ 作和其他工具。\n直接影响板块与方向｜银行和非银机构
+ 面临资金接续。超额续作有助缓解融资压力，缩量且无
+ 对冲可能推高短端利率。\n下一交易日关注度及依据｜中
+ ，到期规模已公开，重点是续作差额。\n验证信号｜同期
+ 限招标量、到期净额、DR007与同业存单利率。\n首次公开/
+ 生效时间｜2026年12月14日公告，2027年6月15日为公告所列
+ 到期日，遇节假日顺延。\n原文｜https://www.pbc.gov.cn/zhengce
+ huobisi/125207/125213/125431/5492845/2026121416245447712/index.html\n国
+ 家地区｜中国\n分类｜央行流动性\n时间确认｜日期已核
+ 实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026
+ 121416245447712/index.html
+RELATED-TO:cn-repo6m-operation-20261215@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-gdp-2026q4-20270129@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:[B] 海外增长｜欧元区与欧盟2026年四季度GDP初步快
+ 报
+DESCRIPTION:新增变化｜首次估计四季度实际经济增速，样本
+ 可能在后续修订。\n直接影响板块与方向｜欧洲需求走强
+ 有利于汽车零部件、机械和消费品出口，但可能削弱降
+ 息预期。走弱则外需承压，利率预期可能下调。\n下一交
+ 易日关注度及依据｜中，影响欧洲订单与欧央行政策预
+ 期。\n验证信号｜环比、同比和成员国差异。\n首次公开/
+ 生效时间｜欧盟统计局季度国民账户日程已列发布日期
+ ，具体时刻待确认。\n原文｜https://ec.europa.eu/eurostat/docume
+ nts/24987/6642470/QNA_release_calendar.pdf\n国家地区｜欧元区、欧
+ 盟\n分类｜海外增长\n时间确认｜日期已核实，按全天记
+ 录。\n最后核验｜2026-12-25
+URL:https://ec.europa.eu/eurostat/documents/24987/6642470/QNA_release_calen
+ dar.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-gdp-2026q4-20270215@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:[B] 海外增长｜欧元区与欧盟2026年四季度GDP与就业
+ 快报
+DESCRIPTION:新增变化｜更新GDP并提供就业估计，可对比1月
+ 初步快报。\n直接影响板块与方向｜欧洲需求走强有利于
+ 汽车零部件、机械和消费品出口，但可能削弱降息预期
+ 。走弱则外需承压，利率预期可能下调。\n下一交易日关
+ 注度及依据｜中，影响欧洲订单与欧央行政策预期。\n验
+ 证信号｜GDP修订幅度、就业环比与增长的匹配程度。\n首
+ 次公开/生效时间｜欧盟统计局季度国民账户日程已列发
+ 布日期，具体时刻待确认。\n原文｜https://ec.europa.eu/eurost
+ at/documents/24987/6642470/QNA_release_calendar.pdf\n国家地区｜欧元
+ 区、欧盟\n分类｜海外增长\n时间确认｜日期已核实，按
+ 全天记录。\n最后核验｜2026-12-25
+URL:https://ec.europa.eu/eurostat/documents/24987/6642470/QNA_release_calen
+ dar.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-gdp-2026q4-20270305@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+TRANSP:TRANSPARENT
+SUMMARY:[B] 海外增长｜欧元区与欧盟2026年四季度GDP、就业
+ 及支出分项
+DESCRIPTION:新增变化｜公布更完整的国民账户分项，检验内
+ 需和净出口对增长的贡献。\n直接影响板块与方向｜欧洲
+ 需求走强有利于汽车零部件、机械和消费品出口，但可
+ 能削弱降息预期。走弱则外需承压，利率预期可能下调
+ 。\n下一交易日关注度及依据｜中，影响欧洲订单与欧央
+ 行政策预期。\n验证信号｜居民消费、固定资本形成、进
+ 出口及就业修订。\n首次公开/生效时间｜欧盟统计局季
+ 度国民账户日程已列发布日期，具体时刻待确认。\n原文
+ ｜https://ec.europa.eu/eurostat/documents/24987/6642470/QNA_release_calen
+ dar.pdf\n国家地区｜欧元区、欧盟\n分类｜海外增长\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://ec.europa.eu/eurostat/documents/24987/6642470/QNA_release_calen
+ dar.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-market-closed-20270101@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜沪深市场元旦休市，1月4日恢复交易
+DESCRIPTION:新增变化｜两所公布2027年元旦休市安排。1月4日
+ 照常开市。\n直接影响板块与方向｜沪深股票和场内基金
+ 休市期间无法交易。外围上涨可能带来补涨，外围下跌
+ 可能带来低开，跨市场ETF还需关注溢折价。\n下一交易日
+ 关注度及依据｜中，需核对交易和资金安排。\n验证信号
+ ｜复市前海外指数、人民币汇率和交易所临时通知。\n首
+ 次公开/生效时间｜2026年12月23日两所公布，按假期休市
+ 日期记录，清算交收另依中国结算安排。\n原文｜https://w
+ ww.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml\
+ nhttps://www.szse.cn/disclosure/notice/general/t20261223_624535.html\n国
+ 家地区｜中国沪深市场\n分类｜交易安排\n时间确认｜日
+ 期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_108
+ 41920.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-market-closed-20270205@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜沪深市场春节休市，2月15日恢复交易
+DESCRIPTION:新增变化｜两所公布2027年春节休市安排。2月15
+ 日照常开市。2月5日至13日为假期休市，14日为周日休市
+ 。\n直接影响板块与方向｜沪深股票和场内基金休市期间
+ 无法交易。外围上涨可能带来补涨，外围下跌可能带来
+ 低开，跨市场ETF还需关注溢折价。\n下一交易日关注度及
+ 依据｜高，连续多日停市，期间消息集中在复市时反映
+ 。\n验证信号｜复市前海外指数、人民币汇率和交易所临
+ 时通知。\n首次公开/生效时间｜2026年12月23日两所公布，
+ 按假期休市日期记录，清算交收另依中国结算安排。\n原
+ 文｜https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜交易安排\n时
+ 间确认｜日期已核实，按全天记录。\n最后核验｜2026-12-2
+ 5
+URL:https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_108
+ 41920.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-market-closed-20270403@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270406
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜沪深市场清明节休市，4月6日恢复交
+ 易
+DESCRIPTION:新增变化｜两所公布2027年清明节休市安排。4月6
+ 日照常开市。\n直接影响板块与方向｜沪深股票和场内基
+ 金休市期间无法交易。外围上涨可能带来补涨，外围下
+ 跌可能带来低开，跨市场ETF还需关注溢折价。\n下一交易
+ 日关注度及依据｜中，需核对交易和资金安排。\n验证信
+ 号｜复市前海外指数、人民币汇率和交易所临时通知。\n
+ 首次公开/生效时间｜2026年12月23日两所公布，按假期休
+ 市日期记录，清算交收另依中国结算安排。\n原文｜https:
+ //www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.sht
+ ml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_624535.html\n
+ 国家地区｜中国沪深市场\n分类｜交易安排\n时间确认｜
+ 日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_108
+ 41920.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-market-closed-20270501@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜沪深市场劳动节休市，5月6日恢复交
+ 易
+DESCRIPTION:新增变化｜两所公布2027年劳动节休市安排。5月6
+ 日照常开市。\n直接影响板块与方向｜沪深股票和场内基
+ 金休市期间无法交易。外围上涨可能带来补涨，外围下
+ 跌可能带来低开，跨市场ETF还需关注溢折价。\n下一交易
+ 日关注度及依据｜高，连续多日停市，期间消息集中在
+ 复市时反映。\n验证信号｜复市前海外指数、人民币汇率
+ 和交易所临时通知。\n首次公开/生效时间｜2026年12月23日
+ 两所公布，按假期休市日期记录，清算交收另依中国结
+ 算安排。\n原文｜https://www.sse.com.cn/disclosure/announcement/gene
+ ral/c/c_20261223_10841920.shtml\nhttps://www.szse.cn/disclosure/notice/gen
+ eral/t20261223_624535.html\n国家地区｜中国沪深市场\n分类｜
+ 交易安排\n时间确认｜日期已核实，按全天记录。\n最后
+ 核验｜2026-12-25
+URL:https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_108
+ 41920.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-market-closed-20270609@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜沪深市场端午节休市，6月10日恢复交
+ 易
+DESCRIPTION:新增变化｜两所公布2027年端午节休市安排。6月1
+ 0日照常开市。\n直接影响板块与方向｜沪深股票和场内
+ 基金休市期间无法交易。外围上涨可能带来补涨，外围
+ 下跌可能带来低开，跨市场ETF还需关注溢折价。\n下一交
+ 易日关注度及依据｜中，需核对交易和资金安排。\n验证
+ 信号｜复市前海外指数、人民币汇率和交易所临时通知
+ 。\n首次公开/生效时间｜2026年12月23日两所公布，按假期
+ 休市日期记录，清算交收另依中国结算安排。\n原文｜htt
+ ps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.
+ shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_624535.html
+ \n国家地区｜中国沪深市场\n分类｜交易安排\n时间确认
+ ｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_108
+ 41920.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-market-closed-20270915@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜沪深市场中秋节休市，9月16日恢复交
+ 易
+DESCRIPTION:新增变化｜两所公布2027年中秋节休市安排。9月1
+ 6日照常开市。\n直接影响板块与方向｜沪深股票和场内
+ 基金休市期间无法交易。外围上涨可能带来补涨，外围
+ 下跌可能带来低开，跨市场ETF还需关注溢折价。\n下一交
+ 易日关注度及依据｜中，需核对交易和资金安排。\n验证
+ 信号｜复市前海外指数、人民币汇率和交易所临时通知
+ 。\n首次公开/生效时间｜2026年12月23日两所公布，按假期
+ 休市日期记录，清算交收另依中国结算安排。\n原文｜htt
+ ps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.
+ shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_624535.html
+ \n国家地区｜中国沪深市场\n分类｜交易安排\n时间确认
+ ｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_108
+ 41920.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-market-closed-20271001@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271008
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜沪深市场国庆节休市，10月8日恢复交
+ 易
+DESCRIPTION:新增变化｜两所公布2027年国庆节休市安排。10月
+ 8日照常开市。\n直接影响板块与方向｜沪深股票和场内
+ 基金休市期间无法交易。外围上涨可能带来补涨，外围
+ 下跌可能带来低开，跨市场ETF还需关注溢折价。\n下一交
+ 易日关注度及依据｜高，连续多日停市，期间消息集中
+ 在复市时反映。\n验证信号｜复市前海外指数、人民币汇
+ 率和交易所临时通知。\n首次公开/生效时间｜2026年12月23
+ 日两所公布，按假期休市日期记录，清算交收另依中国
+ 结算安排。\n原文｜https://www.sse.com.cn/disclosure/announcement/g
+ eneral/c/c_20261223_10841920.shtml\nhttps://www.szse.cn/disclosure/notice/
+ general/t20261223_624535.html\n国家地区｜中国沪深市场\n分类
+ ｜交易安排\n时间确认｜日期已核实，按全天记录。\n最
+ 后核验｜2026-12-25
+URL:https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_108
+ 41920.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20270127@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权1月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20270224@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权2月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20270324@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权3月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20270428@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权4月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20270526@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权5月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20270623@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权6月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20270728@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权7月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20270825@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权8月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20270922@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权9月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20271027@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权10月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20271124@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权11月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-option-20271222@a-share-macro-calendar
+DTSTAMP:20261224T180132Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+TRANSP:TRANSPARENT
+SUMMARY:[B] 衍生品｜沪深主要ETF期权12月合约到期及行权
+DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
+ 期权规则，到期月第四个星期三为到期日，已对照两所20
+ 27年休市安排。本月当日未列入休市。\n直接影响板块与
+ 方向｜相关ETF及成份股可能受移仓和做市对冲影响。持
+ 仓若集中在平值附近，波动可能放大；提前移仓则影响
+ 减弱。\n下一交易日关注度及依据｜中，例行到期，取决
+ 于临近到期的未平仓规模。\n验证信号｜持仓集中度、隐
+ 含波动率、ETF成交与交易所行权提示。\n首次公开/生效
+ 时间｜按公开规则计算，未假定具体合约均已挂牌。遇
+ 临时休市或调整以两所最新公告为准，行权交收另计。\n
+ 原文｜https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5
+ 722081.shtml\nhttps://www.szse.cn/www/investor/knowledge/t20200212_574121.
+ html\nhttps://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_
+ 10841920.shtml\nhttps://www.szse.cn/disclosure/notice/general/t20261223_62
+ 4535.html\n国家地区｜中国沪深市场\n分类｜衍生品\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
+URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
+ .shtml
 END:VEVENT
 END:VCALENDAR
