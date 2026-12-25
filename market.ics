@@ -2088,17 +2088,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-nhsa-20270101@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261225T172647Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:[A] 医保政策｜中国｜2026版医保药品目录开始执行
-DESCRIPTION:地区｜中国　分类｜医保政策\n影响范围｜创新
- 药、医药商业、医院\n传导｜支付范围与支付标准改变患
- 者可及性及企业收入结构\n双向情景｜新增覆盖可能带动
- 放量；价格让步可能抵消部分增量。\n时间｜已核实日期
- ，按全天记录\n最后核验｜2026-12-09\n官方来源：https://www.
- nhsa.gov.cn/art/2026/11/14/art_104_23384.html
+DESCRIPTION:新增变化｜医保局明确目录内瑞基奥仑赛注射液
+ 的跨年结算口径。即使患者在2026年底前已完成单采，只
+ 要回输在目录实施后、按谈判支付标准结算，医保基金
+ 可支付相应药费。\n直接影响板块与方向｜符合条件的细
+ 胞治疗患者可及性提升，药企与定点医院取决于配备和
+ 回输量；谈判价格可能制约单例收入。药品费用与配套
+ 服务费用分别核算。\n下一交易日关注度及依据｜中，实
+ 施在即，跨年病例存在明确核验点。\n验证信号｜定点医
+ 院配备、首批符合条件的跨年结算和实际回输量。\n首次
+ 公开/生效时间｜2026-12-24吹风会解释，医保局网站12-25刊
+ 载；目录2027-01-01执行。\n原文｜https://www.nhsa.gov.cn/art/2026
+ /12/25/art_14_23757.html\n国家地区｜中国　分类｜医保政策\n
+ 最后核验｜2026-12-26\n历史记录｜地区｜中国　分类｜医
+ 保政策\n影响范围｜创新药、医药商业、医院\n传导｜支
+ 付范围与支付标准改变患者可及性及企业收入结构\n双向
+ 情景｜新增覆盖可能带动放量；价格让步可能抵消部分
+ 增量。\n时间｜已核实日期，按全天记录\n最后核验｜2026
+ -12-09\n官方来源：https://www.nhsa.gov.cn/art/2026/11/14/art_104_2338
+ 4.html
 URL:https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4572,22 +4585,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-csrc-market-stability-20261214@a-share-macro-calendar
-DTSTAMP:20261215T171142Z
-SEQUENCE:0
+DTSTAMP:20261225T172647Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[A][中性] 资本市场政策｜证监会部署落实中央汇金
  稳市等工作
-DESCRIPTION:证监会公布贯彻落实举措，支持中央汇金发挥类
- 平准基金功能。11月27日国务院常务会议已提出同一方向
- ，本次未核实新增购买金额或入市时间；执行信号有助
- 于券商与宽基资产预期，新增影响有限。研判｜2026-12-16
- 。证监会｜https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml
- 　前次部署｜https://www.csrc.gov.cn/csrc/c100028/c7673432/content.sh
- tml\n地区｜中国　分类｜资本市场监管。稳市操作落实可
- 缓解流动性压力；若缺少新增安排，预期改善可能有限
- 。\n时间｜已核实日期，按全天记录。\n来源｜https://www.c
- src.gov.cn/csrc/c100028/c7677230/content.shtml\n最后核验｜2026-12-16
+DESCRIPTION:新增变化｜12月24日央行与证监会讨论用好两项
+ 支持工具；25日证监会披露与三部门交流，涉及险资及年
+ 金长周期考核、央企分红回购。相较14日部署，新增跨部
+ 门协调信息，尚无新增购买金额、考核比例或执行日。 
+ 研判日期：2026-12-26。\n直接影响板块与方向｜券商与保
+ 险资管可能受益于长期配置；银行、央企的分红回购取
+ 决于企业决定。整体短期政策增量有限。\n下一交易日关
+ 注度及依据｜中，12月24日会谈已先于25日交易公开；政
+ 策进展与当日股价因果分开核验。\n验证信号｜正式考核
+ 细则、结构性工具使用规模、实际增持及回购公告。\n首
+ 次公开/生效时间｜12-14初始部署；12-24双方会谈，12-25证
+ 监会发布后续通稿，其他会谈逐场日期未披露。\n原文｜
+ https://www.csrc.gov.cn/csrc/c100028/c7679746/content.shtml\nhttps://www.c
+ src.gov.cn/csrc/c100028/c7680206/content.shtml\n国家地区｜中国　
+ 分类｜资本市场政策\n最后核验｜2026-12-26\n历史记录｜证
+ 监会公布贯彻落实举措，支持中央汇金发挥类平准基金
+ 功能。11月27日国务院常务会议已提出同一方向，本次未
+ 核实新增购买金额或入市时间；执行信号有助于券商与
+ 宽基资产预期，新增影响有限。研判｜2026-12-16。证监会
+ ｜https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml　前次部
+ 署｜https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml\n地区
+ ｜中国　分类｜资本市场监管。稳市操作落实可缓解流
+ 动性压力；若缺少新增安排，预期改善可能有限。\n时间
+ ｜已核实日期，按全天记录。\n来源｜https://www.csrc.gov.cn/
+ csrc/c100028/c7677230/content.shtml\n最后核验｜2026-12-16
 URL:https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -7088,22 +7116,35 @@ URL:https://www.spacex.com/launches/starship-flight-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-tokyo-cpi-20261224@a-share-macro-calendar
-DTSTAMP:20261223T171645Z
-SEQUENCE:0
+DTSTAMP:20261225T172647Z
+SEQUENCE:1
 DTSTART:20261224T233000Z
 TRANSP:TRANSPARENT
-SUMMARY:[B] 通胀｜2026年12月东京都区部CPI初值
-DESCRIPTION:新增变化｜日本统计局公布东京都区部当月中旬
- 初值日程，可在全国同月数据前观察价格变化。\n直接影
- 响板块与方向｜核心通胀走强可能抬高日本利率预期并
- 影响日元融资，降温则缓解压力；地区数据与全国结构
- 有别。\n下一交易日关注度及依据｜中，为全国通胀提供
- 早期参照。\n验证信号｜东京总项与剔除生鲜食品指数、
- 服务价格和随后公布的全国值。\n首次公开/生效时间｜
- 官方日程，日本时间08:30，北京时间07:30。\n原文｜https://
- www.stat.go.jp/english/data/cpi/1582.htm\nhttps://www.stat.go.jp/data/cpi/
- 4-1.htm\n国家地区｜日本东京\n分类｜通胀\n最后核验｜2026
- -12-24
+SUMMARY:[B][中性] 通胀｜东京12月总项及核心CPI均同比涨3.1%
+DESCRIPTION:新增变化｜总项与剔除生鲜食品的核心CPI均同比
+ 涨3.1%，同表11月均为2.8%；再剔除能源为2.6%，前值2.5%。
+ 核心略低于彭博调查的3.2%（Monex转引）。通胀加快与低
+ 于预期的信号并存，对A股大盘的直接增量有限。 研判日
+ 期：2026-12-26。\n直接影响板块与方向｜日元融资成本敏
+ 感板块关注日债收益率；若日元走强，进口日本设备成
+ 本可能上升，部分出口竞争行业可能受益。\n下一交易日
+ 关注度及依据｜中，属日本全国数据发布前的先行指标
+ 。\n验证信号｜日本全国CPI、日债收益率、日元汇率。\n
+ 首次公开/生效时间｜2026-12-25 08:30日本时间，07:30北京时
+ 间。\n原文｜https://www.e-stat.go.jp/stat-search/file-download?fileKi
+ nd=2&statInfId=000040541437\nhttps://media.monex.co.jp/articles/-/30784\n
+ 国家地区｜日本东京　分类｜通胀\n最后核验｜2026-12-26\n
+ 历史记录｜新增变化｜日本统计局公布东京都区部当月
+ 中旬初值日程，可在全国同月数据前观察价格变化。\n直
+ 接影响板块与方向｜核心通胀走强可能抬高日本利率预
+ 期并影响日元融资，降温则缓解压力；地区数据与全国
+ 结构有别。\n下一交易日关注度及依据｜中，为全国通胀
+ 提供早期参照。\n验证信号｜东京总项与剔除生鲜食品指
+ 数、服务价格和随后公布的全国值。\n首次公开/生效时
+ 间｜官方日程，日本时间08:30，北京时间07:30。\n原文｜ht
+ tps://www.stat.go.jp/english/data/cpi/1582.htm\nhttps://www.stat.go.jp/dat
+ a/cpi/4-1.htm\n国家地区｜日本东京\n分类｜通胀\n最后核验
+ ｜2026-12-24
 URL:https://www.stat.go.jp/english/data/cpi/1582.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -8171,5 +8212,772 @@ DESCRIPTION:新增变化｜按沪市科创50ETF期权合约条款及深市
  确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
 URL:https://www.sse.com.cn/assortment/options/contract/c/c_20230602_5722081
  .shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20270114@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国2026年12月及全年进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应2026年12月及全年。\n直接影响板块与方向｜出口增速
+ 与结构影响电子、机械、家电订单预期；进口量价影响
+ 港航、资源品。量增价跌时，货量和利润可能分化。\n下
+ 一交易日关注度及依据｜中，临近公布时观察出口与进
+ 口是否同步变动。\n验证信号｜人民币与美元口径、出口
+ 与进口同比、主要商品数量与单价；年初合并口径避免
+ 春节错位。\n首次公开/生效时间｜海关总署2026-12-11公布
+ 日期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/artic
+ le/2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2
+ 02612/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜
+ 中国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20270309@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国2027年前两个月进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应2027年前两个月。\n直接影响板块与方向｜出口增速
+ 与结构影响电子、机械、家电订单预期；进口量价影响
+ 港航、资源品。量增价跌时，货量和利润可能分化。\n下
+ 一交易日关注度及依据｜中，临近公布时观察出口与进
+ 口是否同步变动。\n验证信号｜人民币与美元口径、出口
+ 与进口同比、主要商品数量与单价；年初合并口径避免
+ 春节错位。\n首次公开/生效时间｜海关总署2026-12-11公布
+ 日期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/artic
+ le/2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2
+ 02612/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜
+ 中国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20270414@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国3月及一季度进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应3月及一季度。\n直接影响板块与方向｜出口增速与
+ 结构影响电子、机械、家电订单预期；进口量价影响港
+ 航、资源品。量增价跌时，货量和利润可能分化。\n下一
+ 交易日关注度及依据｜中，临近公布时观察出口与进口
+ 是否同步变动。\n验证信号｜人民币与美元口径、出口与
+ 进口同比、主要商品数量与单价；年初合并口径避免春
+ 节错位。\n首次公开/生效时间｜海关总署2026-12-11公布日
+ 期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/article/
+ 2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2026
+ 12/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜中
+ 国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20270510@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国4月及前四个月进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应4月及前四个月。\n直接影响板块与方向｜出口增速
+ 与结构影响电子、机械、家电订单预期；进口量价影响
+ 港航、资源品。量增价跌时，货量和利润可能分化。\n下
+ 一交易日关注度及依据｜中，临近公布时观察出口与进
+ 口是否同步变动。\n验证信号｜人民币与美元口径、出口
+ 与进口同比、主要商品数量与单价；年初合并口径避免
+ 春节错位。\n首次公开/生效时间｜海关总署2026-12-11公布
+ 日期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/artic
+ le/2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2
+ 02612/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜
+ 中国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20270608@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国5月及前五个月进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应5月及前五个月。\n直接影响板块与方向｜出口增速
+ 与结构影响电子、机械、家电订单预期；进口量价影响
+ 港航、资源品。量增价跌时，货量和利润可能分化。\n下
+ 一交易日关注度及依据｜中，临近公布时观察出口与进
+ 口是否同步变动。\n验证信号｜人民币与美元口径、出口
+ 与进口同比、主要商品数量与单价；年初合并口径避免
+ 春节错位。\n首次公开/生效时间｜海关总署2026-12-11公布
+ 日期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/artic
+ le/2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2
+ 02612/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜
+ 中国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20270714@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国6月及上半年进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应6月及上半年。\n直接影响板块与方向｜出口增速与
+ 结构影响电子、机械、家电订单预期；进口量价影响港
+ 航、资源品。量增价跌时，货量和利润可能分化。\n下一
+ 交易日关注度及依据｜中，临近公布时观察出口与进口
+ 是否同步变动。\n验证信号｜人民币与美元口径、出口与
+ 进口同比、主要商品数量与单价；年初合并口径避免春
+ 节错位。\n首次公开/生效时间｜海关总署2026-12-11公布日
+ 期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/article/
+ 2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2026
+ 12/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜中
+ 国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20270810@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国7月及前七个月进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应7月及前七个月。\n直接影响板块与方向｜出口增速
+ 与结构影响电子、机械、家电订单预期；进口量价影响
+ 港航、资源品。量增价跌时，货量和利润可能分化。\n下
+ 一交易日关注度及依据｜中，临近公布时观察出口与进
+ 口是否同步变动。\n验证信号｜人民币与美元口径、出口
+ 与进口同比、主要商品数量与单价；年初合并口径避免
+ 春节错位。\n首次公开/生效时间｜海关总署2026-12-11公布
+ 日期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/artic
+ le/2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2
+ 02612/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜
+ 中国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20270907@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国8月及前八个月进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应8月及前八个月。\n直接影响板块与方向｜出口增速
+ 与结构影响电子、机械、家电订单预期；进口量价影响
+ 港航、资源品。量增价跌时，货量和利润可能分化。\n下
+ 一交易日关注度及依据｜中，临近公布时观察出口与进
+ 口是否同步变动。\n验证信号｜人民币与美元口径、出口
+ 与进口同比、主要商品数量与单价；年初合并口径避免
+ 春节错位。\n首次公开/生效时间｜海关总署2026-12-11公布
+ 日期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/artic
+ le/2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2
+ 02612/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜
+ 中国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20271014@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国9月及前三季度进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应9月及前三季度。\n直接影响板块与方向｜出口增速
+ 与结构影响电子、机械、家电订单预期；进口量价影响
+ 港航、资源品。量增价跌时，货量和利润可能分化。\n下
+ 一交易日关注度及依据｜中，临近公布时观察出口与进
+ 口是否同步变动。\n验证信号｜人民币与美元口径、出口
+ 与进口同比、主要商品数量与单价；年初合并口径避免
+ 春节错位。\n首次公开/生效时间｜海关总署2026-12-11公布
+ 日期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/artic
+ le/2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2
+ 02612/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜
+ 中国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20271109@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国10月及前十个月进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应10月及前十个月。\n直接影响板块与方向｜出口增速
+ 与结构影响电子、机械、家电订单预期；进口量价影响
+ 港航、资源品。量增价跌时，货量和利润可能分化。\n下
+ 一交易日关注度及依据｜中，临近公布时观察出口与进
+ 口是否同步变动。\n验证信号｜人民币与美元口径、出口
+ 与进口同比、主要商品数量与单价；年初合并口径避免
+ 春节错位。\n首次公开/生效时间｜海关总署2026-12-11公布
+ 日期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/artic
+ le/2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcsd/2
+ 02612/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区｜
+ 中国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-20271207@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外贸｜中国11月及前十一个月进出口快讯
+DESCRIPTION:新增变化｜海关总署年度快讯时间表已定，此次
+ 对应11月及前十一个月。\n直接影响板块与方向｜出口增
+ 速与结构影响电子、机械、家电订单预期；进口量价影
+ 响港航、资源品。量增价跌时，货量和利润可能分化。\n
+ 下一交易日关注度及依据｜中，临近公布时观察出口与
+ 进口是否同步变动。\n验证信号｜人民币与美元口径、出
+ 口与进口同比、主要商品数量与单价；年初合并口径避
+ 免春节错位。\n首次公开/生效时间｜海关总署2026-12-11公
+ 布日期，未列时刻。\n原文｜https://zj.singlewindow.cn/detail/ar
+ ticle/2026_4/12_11/1797325784737_1.shtml\nhttps://www.hunan.gov.cn/zqt/zcs
+ d/202612/34126645/files/3cffe7e6de8342718706f0ec825ba559.doc\n国家地区
+ ｜中国　分类｜外贸\n最后核验｜2026-12-26
+URL:https://zj.singlewindow.cn/detail/article/2026_4/12_11/1797325784737_1.
+ shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-safe-current-announce-20261223@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:[A][中性] 外汇政策｜经常项目结算便利化推广至全
+ 国
+DESCRIPTION:新增变化｜全国推广贸易外汇收支便利化，支付
+ 机构可从电商拓展到市场采购贸易、外贸综合服务等场
+ 景。第二条贸易信贷报告实施日期另行公告。 研判日期
+ ：2026-12-26。\n直接影响板块与方向｜银行、支付机构及
+ 外贸企业可缩短结算流程；实际节省取决于银行覆盖与
+ 业务合规成本。大盘短期直接影响有限。\n下一交易日关
+ 注度及依据｜中，跨境结算服务范围发生变化。\n验证信
+ 号｜经办银行上线范围、企业结算耗时、支付机构覆盖
+ 场景。\n首次公开/生效时间｜2026-12-19落款，12-23官网发
+ 布；2027-02-01起施行，第二条例外。\n原文｜https://www.safe.
+ gov.cn/safe/2026/1223/28292.html\n国家地区｜中国　分类｜外汇
+ 政策\n最后核验｜2026-12-26
+URL:https://www.safe.gov.cn/safe/2026/1223/28292.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-safe-current-effective-20270201@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:[A] 外汇政策｜经常项目结算便利化新规开始施行
+DESCRIPTION:新增变化｜全国推广贸易外汇收支便利化，支付
+ 机构可从电商拓展到市场采购贸易、外贸综合服务等场
+ 景。第二条贸易信贷报告实施日期另行公告。\n直接影响
+ 板块与方向｜银行、支付机构及外贸企业可缩短结算流
+ 程；实际节省取决于银行覆盖与业务合规成本。大盘短
+ 期直接影响有限。\n下一交易日关注度及依据｜中，跨境
+ 结算服务范围发生变化。\n验证信号｜经办银行上线范围
+ 、企业结算耗时、支付机构覆盖场景。\n首次公开/生效
+ 时间｜2026-12-19落款，12-23官网发布；2027-02-01起施行，第
+ 二条例外。\n原文｜https://www.safe.gov.cn/safe/2026/1223/28292.htm
+ l\n国家地区｜中国　分类｜外汇政策\n最后核验｜2026-12-2
+ 6
+URL:https://www.safe.gov.cn/safe/2026/1223/28292.html
+RELATED-TO:cn-safe-current-announce-20261223@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-legged-robots-notice-20261130@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20261130T120000Z
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 出口管制｜部分腿式机器人相关物项纳入
+ 许可管理
+DESCRIPTION:新增变化｜第63号公告将列明的部分腿式机器人
+ 、部件及相关软件和技术纳入出口许可管理。 研判日期
+ ：2026-12-26。\n直接影响板块与方向｜涉及清单的整机与
+ 部件出口商承担许可和交期成本；境内业务、清单外产
+ 品敞口不同。大盘短期直接影响集中于少数产业链。\n下
+ 一交易日关注度及依据｜中，临近实施，海外交付节奏
+ 可供核验。\n验证信号｜企业披露的许可、出口交付和订
+ 单变化。\n首次公开/生效时间｜北京时间2026-11-30 20:00公
+ 开，12-29起实施，未列实施时刻。\n原文｜https://www.mofcom.
+ gov.cn/zcfb/blgg/gg/2026/art/2026/art_c1ff61da60e54900b03d5f80359d4e50.htm
+ l\n国家地区｜中国　分类｜出口管制\n最后核验｜2026-12-2
+ 6
+URL:https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_c1ff61da60e549
+ 00b03d5f80359d4e50.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-legged-robots-effective-20261229@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:[B] 出口管制｜部分腿式机器人相关物项出口许可生
+ 效
+DESCRIPTION:新增变化｜第63号公告将列明的部分腿式机器人
+ 、部件及相关软件和技术纳入出口许可管理。\n直接影响
+ 板块与方向｜涉及清单的整机与部件出口商承担许可和
+ 交期成本；境内业务、清单外产品敞口不同。大盘短期
+ 直接影响集中于少数产业链。\n下一交易日关注度及依据
+ ｜中，临近实施，海外交付节奏可供核验。\n验证信号｜
+ 企业披露的许可、出口交付和订单变化。\n首次公开/生
+ 效时间｜北京时间2026-11-30 20:00公开，12-29起实施，未列
+ 实施时刻。\n原文｜https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/
+ 2026/art_c1ff61da60e54900b03d5f80359d4e50.html\n国家地区｜中国　
+ 分类｜出口管制\n最后核验｜2026-12-26
+URL:https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_c1ff61da60e549
+ 00b03d5f80359d4e50.html
+RELATED-TO:cn-legged-robots-notice-20261130@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-bj-vbp-filing-20261229@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20261229T090000Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 药品集采｜北京市药品带量采购产品信息申报截
+ 止
+DESCRIPTION:新增变化｜北京明确本轮药品信息申报门槛，成
+ 功申报后才能进入后续环节。此节点尚无中选价格或份
+ 额。\n直接影响板块与方向｜仿制药企业面临价格竞争，
+ 中选后的采购量可能抵消降价；未申报产品失去本轮后
+ 续资格。\n下一交易日关注度及依据｜中，近期可核实哪
+ 些产品进入后续采购。\n验证信号｜后续入围清单、报价
+ 、中选结果和约定采购量。\n首次公开/生效时间｜2026-12-
+ 21开放申报，12-29 17:00北京时间截止。\n原文｜https://ybj.be
+ ijing.gov.cn/zczxs/2020_ycgga/202612/t20261221_5007049.html\n国家地区
+ ｜中国北京　分类｜药品集采\n最后核验｜2026-12-26
+URL:https://ybj.beijing.gov.cn/zczxs/2020_ycgga/202612/t20261221_5007049.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hkconnect-christmas-20261224@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜港股通12月24日下午至25日暂停
+DESCRIPTION:新增变化｜12月24日上午仍提供服务，24日下午至
+ 25日暂停；日历按公告覆盖日期标记。\n直接影响板块与
+ 方向｜经沪深港股通买卖港股的投资者、券商及AH两地上
+ 市公司受到交易窗口变化影响；南向流量可双向，制度
+ 安排本身不决定涨跌。\n下一交易日关注度及依据｜中，
+ 跨市场交易和对冲的可用时段改变。\n验证信号｜南向成
+ 交恢复情况、AH价差和相关ETF折溢价。\n首次公开/生效时
+ 间｜沪深交易所12-17分别公布年末安排；公告按交易日及
+ 上下午表述。\n原文｜https://www.szse.cn/disclosure/notice/general
+ /t20261217_624460.html\nhttps://big5.sse.com.cn/site/cht/www.sse.com.cn/se
+ rvices/hkexsc/disclo/announ/c/c_20261217_10841110.shtml\n国家地区｜
+ 中国内地及香港　分类｜交易安排\n最后核验｜2026-12-26
+URL:https://www.szse.cn/disclosure/notice/general/t20261217_624460.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hkconnect-resume-20261228@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜沪深港股通南向交易恢复
+DESCRIPTION:新增变化｜两条南向通道在圣诞假期后恢复，跨
+ 市场订单重新可以经港股通成交。\n直接影响板块与方向
+ ｜经沪深港股通买卖港股的投资者、券商及AH两地上市公
+ 司受到交易窗口变化影响；南向流量可双向，制度安排
+ 本身不决定涨跌。\n下一交易日关注度及依据｜中，跨市
+ 场交易和对冲的可用时段改变。\n验证信号｜南向成交恢
+ 复情况、AH价差和相关ETF折溢价。\n首次公开/生效时间｜
+ 沪深交易所12-17分别公布年末安排；公告按交易日及上下
+ 午表述。\n原文｜https://www.szse.cn/disclosure/notice/general/t2026
+ 1217_624460.html\nhttps://big5.sse.com.cn/site/cht/www.sse.com.cn/services
+ /hkexsc/disclo/announ/c/c_20261217_10841110.shtml\n国家地区｜中国
+ 内地及香港　分类｜交易安排\n最后核验｜2026-12-26
+URL:https://www.szse.cn/disclosure/notice/general/t20261217_624460.html
+RELATED-TO:cn-hkconnect-christmas-20261224@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-hkconnect-half-20261231@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:[B] 交易安排｜港股通年末最后交易日下午暂停
+DESCRIPTION:新增变化｜12月31日仅下午停办南向服务，上午
+ 按安排交易。日历以当天提醒。\n直接影响板块与方向｜
+ 经沪深港股通买卖港股的投资者、券商及AH两地上市公司
+ 受到交易窗口变化影响；南向流量可双向，制度安排本
+ 身不决定涨跌。\n下一交易日关注度及依据｜中，跨市场
+ 交易和对冲的可用时段改变。\n验证信号｜南向成交恢复
+ 情况、AH价差和相关ETF折溢价。\n首次公开/生效时间｜沪
+ 深交易所12-17分别公布年末安排；公告按交易日及上下午
+ 表述。\n原文｜https://www.szse.cn/disclosure/notice/general/t2026121
+ 7_624460.html\nhttps://big5.sse.com.cn/site/cht/www.sse.com.cn/services/hk
+ exsc/disclo/announ/c/c_20261217_10841110.shtml\n国家地区｜中国内
+ 地及香港　分类｜交易安排\n最后核验｜2026-12-26
+URL:https://www.szse.cn/disclosure/notice/general/t20261217_624460.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-fiscal-work-results-20261225@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:[S][利好] 财政政策｜全国财政工作会议明确2027年扩
+ 大支出规模
+DESCRIPTION:新增变化｜财政部部署扩大支出规模、加大对地
+ 方转移支付并优化新增地方债限额分配。对总需求及地
+ 方项目资金的边际支撑偏正面，会议未公布具体额度。 
+ 研判日期：2026-12-26。\n直接影响板块与方向｜基建订单
+ 、民生消费和地方财政支付受益程度取决于项目与拨款
+ 进度；资金下达偏慢时，企业回款改善可能滞后。\n下一
+ 交易日关注度及依据｜高，部署同时覆盖中央支出与地
+ 方财力。\n验证信号｜年度预算、转移支付下达、专项债
+ 用途与项目回款。\n首次公开/生效时间｜会议12-24至25日
+ 在北京召开，财政部12-25公开结果；仅按公布日记录。\n
+ 原文｜https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t202612
+ 25_4007323.htm\n国家地区｜中国　分类｜财政政策\n最后核
+ 验｜2026-12-26
+URL:https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_400
+ 7323.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-pbc-mpc-q4-20261225@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20261225T101000Z
+TRANSP:TRANSPARENT
+SUMMARY:[S][中性] 货币政策｜央行公布四季度例会结果，延
+ 续适度宽松取向
+DESCRIPTION:新增变化｜第115次例会延续适度宽松取向，并列
+ 出利率、存准率、公开市场操作等工具。通稿未宣布当
+ 日调降政策利率或存准率，判断大盘短期新增冲击有限
+ 。 研判日期：2026-12-26。\n直接影响板块与方向｜融资成
+ 本低位有利科技、基建和服务消费；贷款定价下降可能
+ 挤压银行息差，取决于负债成本。\n下一交易日关注度及
+ 依据｜高，收盘后发布，可与后续操作对照。\n验证信号
+ ｜政策利率、实际工具投放、信贷定价。\n首次公开/生
+ 效时间｜会议12-19召开，通稿北京时间12-25 18:10发布。\n
+ 原文｜https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032
+ 163180/index.html\n国家地区｜中国　分类｜货币政策\n最后
+ 核验｜2026-12-26
+URL:https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180
+ /index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-gallium-enforcement-20261223@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20261223T050000Z
+TRANSP:TRANSPARENT
+SUMMARY:[B][中性] 出口执法｜商务部披露两起未经许可出口
+ 金属镓处罚
+DESCRIPTION:新增变化｜商务部答问披露，两家企业分别被罚
+ 约4.45亿元和7355.18万元，并被没收违法所得。此次披露针
+ 对金属镓个案，短期直接影响集中。 研判日期：2026-12-26
+ 。\n直接影响板块与方向｜涉案企业承担罚没及整改成本
+ ，合规镓贸易商与下游采购方关注供货；没有改变整个
+ 稀土行业的准入规则。\n下一交易日关注度及依据｜中，
+ 罚额较大，影响范围可界定。\n验证信号｜企业整改及后
+ 续供货披露、镓供需变化。\n首次公开/生效时间｜北京
+ 时间12-23 13:00为答问公开时间；具体行政决定日期不按答
+ 问日期推定。\n原文｜https://www.mofcom.gov.cn/syxwfb/art/2026/art
+ _ab3ef3ab357b4dfeb4eafbeacdf9ee71.html\n国家地区｜中国　分类｜
+ 出口执法\n最后核验｜2026-12-26
+URL:https://www.mofcom.gov.cn/syxwfb/art/2026/art_ab3ef3ab357b4dfeb4eafbeac
+ df9ee71.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-mfa-visa49-extension-20261201@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:[B] 入境旅游政策｜对49国单方面免签延长至2028年底
+DESCRIPTION:新增变化｜外交部确认将原定2026年底到期的安
+ 排延长两年，涵盖规定事由、持普通护照且停留不超过30
+ 天的旅客。\n直接影响板块与方向｜航空、酒店、旅行社
+ 的客源政策可预期性改善；实际客流仍取决于航班和需
+ 求。延期本身不扩大本次49国名单。\n下一交易日关注度
+ 及依据｜低，原有便利延续，12月初已公开。\n验证信号
+ ｜适用客源地入境人数、航班供给与酒店预订。\n首次公
+ 开/生效时间｜外交部2026-12-01公开，延长至2028-12-31 24:00
+ （北京时间）。\n原文｜https://www.fmprc.gov.cn/wjbzwfwpt/kzx/tzg
+ g/202612/t20261201_12070696.html\n国家地区｜中国　分类｜入境
+ 旅游政策\n最后核验｜2026-12-26
+URL:https://www.fmprc.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.h
+ tml
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20270115@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20270115T141500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2026年12月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间22:15（标准时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20270217@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20270217T141500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年1月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间22:15（标准时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20270315@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20270315T131500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年2月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间21:15（夏令时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20270415@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20270415T131500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年3月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间21:15（夏令时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20270517@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20270517T131500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年4月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间21:15（夏令时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20270616@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20270616T131500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年5月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间21:15（夏令时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20270716@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20270716T131500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年6月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间21:15（夏令时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20270817@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20270817T131500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年7月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间21:15（夏令时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20270916@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20270916T131500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年8月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间21:15（夏令时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20271018@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20271018T131500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年9月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间21:15（夏令时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20271117@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20271117T141500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年10月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间22:15（标准时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fed-g17-20271216@a-share-macro-calendar
+DTSTAMP:20261225T172647Z
+SEQUENCE:0
+DTSTART:20271216T141500Z
+TRANSP:TRANSPARENT
+SUMMARY:[B] 工业景气｜美国2027年11月工业产出与产能利用率
+DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
+ 产能利用率的发布日期及时间。\n直接影响板块与方向｜
+ 制造业产出走强可能提振机械、工业金属需求预期；若
+ 同时加剧通胀压力，美债利率上行可能压制成长股估值
+ 。走弱时两条路径反向。\n下一交易日关注度及依据｜中
+ ，可与制造业调查、出口订单交叉验证。\n验证信号｜工
+ 业产出环比、制造业分项、产能利用率及对前值的修订
+ 。\n首次公开/生效时间｜已列入美联储2027年发布表。纽
+ 约时间09:15，北京时间22:15（标准时）。\n原文｜https://www
+ .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
+ 景气\n最后核验｜2026-12-26
+URL:https://www.federalreserve.gov/releases/g17/
 END:VEVENT
 END:VCALENDAR
