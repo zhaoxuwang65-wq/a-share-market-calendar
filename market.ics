@@ -6423,30 +6423,40 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-export-modernization-house-20261221@a-share-macro-calendar
-DTSTAMP:20261223T171645Z
-SEQUENCE:1
+DTSTAMP:20261226T165655Z
+SEQUENCE:2
 DTSTART:20261221T213300Z
 TRANSP:TRANSPARENT
 SUMMARY:[S][利空] 出口管制｜美国众议院通过出口管制现代
  化法案
-DESCRIPTION:新增变化｜S.6088以331票赞成、0票反对通过众议
- 院。美国政府出版局12月22日列出国会定稿，文本明确涉
- 及符合列明参数的浸没式深紫外光刻机。沿用12月23日对
- 科技供应链风险的整体利空判断。 研判日期2026-12-24。\n
- 直接影响板块与方向｜进口芯片、制造设备及云算力采
- 购面临许可和成本压力；国产设备可能获得替代验证机
- 会，后续订单仍取决于性能和验证进度。\n下一交易日关
- 注度及依据｜高，国内光刻机、光刻胶板块12月23日多股
- 涨停。国会表决和中方回应此前已公开。\n验证信号｜总
- 统签署、法规生效条款、许可证及国产设备订单。\n首次
- 公开/生效时间｜美东12月21日16:33表决，北京时间22日05:33
- ；中国商务部22日13:10回应。12月22日国会定稿，尚未核到
- 签署生效日期。\n原文｜https://clerk.house.gov/Votes/2026382?Page
- =1\nhttps://www.govinfo.gov/app/details/BILLS-119s6088enr\nhttps://www.gov
- info.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm\nhttps:/
- /www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.ht
- ml\n国家地区｜美国、中国\n分类｜出口管制\n最后核验｜
- 2026-12-24
+DESCRIPTION:新增变化｜商务部12月25日19:51就美国总统拟签署
+ S.6088作出回应。国会已有定稿；答问未确认法律已经签
+ 署，也未公布具体反制措施。沿用既有大盘风险判断。 
+ 研判日期：2026-12-27。\n直接影响板块与方向｜进口设备
+ 与算力采购面临不确定性，国产替代兑现取决于产品验
+ 证。\n下一交易日关注度及依据｜高，涉及设备获取与供
+ 应链准入。\n验证信号｜签署文本、公法编号、实施规则
+ 。\n首次公开/生效时间｜美国国会12月21日通过，12月25日
+ 为中方后续回应。\n原文｜https://www.mofcom.gov.cn/xwfb/xwfyrth/
+ art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html\n国家地区｜中美
+ 　分类｜出口管制\n最后核验｜2026-12-27\n此前记录｜新增
+ 变化｜S.6088以331票赞成、0票反对通过众议院。美国政府
+ 出版局12月22日列出国会定稿，文本明确涉及符合列明参
+ 数的浸没式深紫外光刻机。沿用12月23日对科技供应链风
+ 险的整体利空判断。 研判日期2026-12-24。\n直接影响板块
+ 与方向｜进口芯片、制造设备及云算力采购面临许可和
+ 成本压力；国产设备可能获得替代验证机会，后续订单
+ 仍取决于性能和验证进度。\n下一交易日关注度及依据｜
+ 高，国内光刻机、光刻胶板块12月23日多股涨停。国会表
+ 决和中方回应此前已公开。\n验证信号｜总统签署、法规
+ 生效条款、许可证及国产设备订单。\n首次公开/生效时
+ 间｜美东12月21日16:33表决，北京时间22日05:33；中国商务
+ 部22日13:10回应。12月22日国会定稿，尚未核到签署生效日
+ 期。\n原文｜https://clerk.house.gov/Votes/2026382?Page=1\nhttps://www
+ .govinfo.gov/app/details/BILLS-119s6088enr\nhttps://www.govinfo.gov/conten
+ t/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm\nhttps://www.mofcom.gov
+ .cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html\n国家地
+ 区｜美国、中国\n分类｜出口管制\n最后核验｜2026-12-24
 URL:https://clerk.house.gov/Votes/2026382?Page=1
 END:VEVENT
 BEGIN:VEVENT
@@ -6977,24 +6987,35 @@ URL:https://busquedas.elperuano.pe/dispositivo/NL/2585816-11
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-sh-quantum-industry-20261223@a-share-macro-calendar
-DTSTAMP:20261223T171645Z
-SEQUENCE:0
+DTSTAMP:20261226T165655Z
+SEQUENCE:1
 DTSTART:20261223T060000Z
 DTEND:20261223T100000Z
 TRANSP:TRANSPARENT
 SUMMARY:[B] 产业大会｜上海量子产业大会举行
-DESCRIPTION:新增变化｜主办方确认会议举行，逾200位嘉宾讨
- 论量子通信、计算和精密测量应用。暂未核实成交合同
- 或可量化业绩，整体方向待核。\n直接影响板块与方向｜
- 量子设备和系统集成商获得客户接触机会，转化为收入
- 仍取决于招标及验收。\n下一交易日关注度及依据｜中，
- 大会已有预告，后续关注项目披露。\n验证信号｜采购公
- 示、正式合同与客户验收。\n首次公开/生效时间｜主办
- 方12月15日15:51预告，议程为12月23日北京时间14:00–18:00，
- 当日会后报道确认举办。\n原文｜https://www.news.cn/liangzi/20
- 261215/a0af9e41bfdf4c04bdc8eace8d0ee914/c.html\nhttps://sh.xinhuanet.com/2
- 0261223/64c4c78d9abf4cc7a06857d98004c30d/c.html\n国家地区｜中国上
- 海\n分类｜产业大会\n最后核验｜2026-12-24
+DESCRIPTION:新增变化｜主办方会后公布《2026年量子产业年
+ 度观察》，并举行蓝宝石民营科技企业研究院量子科技
+ 创新生态启动仪式。没有披露可归属企业的合同金额，
+ 整体方向待核。\n直接影响板块与方向｜量子设备和集成
+ 企业新增产学研交流渠道；合作能否产生采购取决于招
+ 标、合同和验收。\n下一交易日关注度及依据｜中，有具
+ 名启动方，商业化验证仍在后续。\n验证信号｜正式合作
+ 项目、资金投入与订单。\n首次公开/生效时间｜12月23日
+ 会议，主办方当晚22:28发布现场报道。\n原文｜https://app.x
+ inhuanet.com/news/article.html?articleId=2026122364c4c78d9abf4cc7a06857d98
+ 004c30d\n国家地区｜中国上海　分类｜产业大会\n最后核验
+ ｜2026-12-27\n此前记录｜新增变化｜主办方确认会议举行
+ ，逾200位嘉宾讨论量子通信、计算和精密测量应用。暂
+ 未核实成交合同或可量化业绩，整体方向待核。\n直接影
+ 响板块与方向｜量子设备和系统集成商获得客户接触机
+ 会，转化为收入仍取决于招标及验收。\n下一交易日关注
+ 度及依据｜中，大会已有预告，后续关注项目披露。\n验
+ 证信号｜采购公示、正式合同与客户验收。\n首次公开/
+ 生效时间｜主办方12月15日15:51预告，议程为12月23日北京
+ 时间14:00–18:00，当日会后报道确认举办。\n原文｜https://
+ www.news.cn/liangzi/20261215/a0af9e41bfdf4c04bdc8eace8d0ee914/c.html\nhttp
+ s://sh.xinhuanet.com/20261223/64c4c78d9abf4cc7a06857d98004c30d/c.html\n国
+ 家地区｜中国上海\n分类｜产业大会\n最后核验｜2026-12-24
 URL:https://www.news.cn/liangzi/20261215/a0af9e41bfdf4c04bdc8eace8d0ee914/c
  .html
 END:VEVENT
@@ -7238,24 +7259,36 @@ URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125437/125446/12587
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-mlf-op-20261225@a-share-macro-calendar
-DTSTAMP:20261224T180132Z
-SEQUENCE:0
+DTSTAMP:20261226T165655Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
-SUMMARY:[A] 央行流动性｜中国拟开展2000亿元一年期MLF操作
-DESCRIPTION:新增变化｜按央行招标公告采用固定数量、利率
- 招标、多重价位中标。金额为计划值，实际结果待核。\n
- 直接影响板块与方向｜中期资金补充有助银行安排跨年
- 负债，若其他工具未能缓解短期缺口，非银融资仍可能
- 承压。\n下一交易日关注度及依据｜高，观察到期对冲和
- 实际资金价格。\n验证信号｜央行操作披露、短端回购与
- 同业存单利率。\n首次公开/生效时间｜北京时间12月24日1
- 7:22:12公告，12月25日操作，具体时刻未列。\n原文｜https:/
- /www.pbc.gov.cn/zhengcehuobisi/125207/125213/125437/125446/125873/20261224
- 17234735843/index.html\n国家地区｜中国\n分类｜央行流动性\n
- 时间确认｜日期已核实，按全天记录。\n最后核验｜2026-1
- 2-25
+SUMMARY:[A] 央行流动性｜12月一年期MLF操作跟踪
+DESCRIPTION:新增变化｜央行招标公告计划投放2000亿元；新
+ 华财经12月25日收盘后报道已操作2000亿元、同期到期4000
+ 亿元，按该报道测算净回笼2000亿元。央行结果表待核，
+ 暂留方向待核。\n直接影响板块与方向｜银行中期负债与
+ 跨年资金价格受多种工具共同影响，单项缩量不能代表
+ 银行体系总流动性收紧。\n下一交易日关注度及依据｜中
+ ，续作金额已有事后报道，待央行月末统计复核。\n验证
+ 信号｜央行工具操作情况及月末余额变化。\n首次公开/
+ 生效时间｜12月24日公告，25日为计划操作日；已区分操
+ 作前公告和事后报道。\n原文｜https://www.pbc.gov.cn/zhengcehuo
+ bisi/125207/125213/125437/125446/125873/2026122417234735843/index.html\nht
+ tps://www.cnfin.com/yw-lb/detail/20261225/4514147_1.html\n国家地区｜
+ 中国　分类｜央行流动性\n最后核验｜2026-12-27\n此前记录
+ ｜新增变化｜按央行招标公告采用固定数量、利率招标
+ 、多重价位中标。金额为计划值，实际结果待核。\n直接
+ 影响板块与方向｜中期资金补充有助银行安排跨年负债
+ ，若其他工具未能缓解短期缺口，非银融资仍可能承压
+ 。\n下一交易日关注度及依据｜高，观察到期对冲和实际
+ 资金价格。\n验证信号｜央行操作披露、短端回购与同业
+ 存单利率。\n首次公开/生效时间｜北京时间12月24日17:22:1
+ 2公告，12月25日操作，具体时刻未列。\n原文｜https://www.p
+ bc.gov.cn/zhengcehuobisi/125207/125213/125437/125446/125873/20261224172347
+ 35843/index.html\n国家地区｜中国\n分类｜央行流动性\n时间
+ 确认｜日期已核实，按全天记录。\n最后核验｜2026-12-25
 URL:https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125437/125446/12587
  3/2026122417234735843/index.html
 RELATED-TO:cn-mlf-notice-20261224@a-share-macro-calendar
@@ -8979,5 +9012,282 @@ DESCRIPTION:新增变化｜美联储G.17日程列出本期工业生产与
  .federalreserve.gov/releases/g17/\n国家地区｜美国　分类｜工业
  景气\n最后核验｜2026-12-26
 URL:https://www.federalreserve.gov/releases/g17/
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-fdi-202611@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART:20261225T090000Z
+SUMMARY:[A][中性] 外商投资｜前11月实际使用外资下降4.6%，
+ 高技术产业增长26.5%
+DESCRIPTION:新增变化｜实际使用外资6616.3亿元，同比下降4.6
+ %；其中高技术产业2799.3亿元，同比增长26.5%，占比同比
+ 提高10.4个百分点。总量和行业结构信号分化，大盘短期
+ 增量中性。 研判日期：2026-12-27。\n直接影响板块与方向
+ ｜电子设备、航空航天制造获得较强资本投入；外资是
+ 投资流量，不能直接换算为上市公司订单。\n下一交易日
+ 关注度及依据｜中，累计数据可与后续行业投资对照。\n
+ 验证信号｜新增项目落地、全年同口径投资与企业资本
+ 开支。\n首次公开/生效时间｜商务部北京时间12月25日17:0
+ 0发布。\n原文｜https://www.mofcom.gov.cn/syxwfb/art/2026/art_64130bd
+ 2bf5f42b3bab25ef7629462b6.html\n国家地区｜中国　分类｜外商投
+ 资\n最后核验｜2026-12-27
+URL:https://www.mofcom.gov.cn/syxwfb/art/2026/art_64130bd2bf5f42b3bab25ef76
+ 29462b6.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cotton-output-2026@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART:20261225T070000Z
+SUMMARY:[B][中性] 农产品供需｜统计局公布全年棉花产量658.
+ 4万吨
+DESCRIPTION:新增变化｜总产比上年少5.7万吨、降0.9%。种植
+ 面积增1.3%，单产降2.2%。供给小幅收缩，影响集中于棉花
+ 产业链。 研判日期：2026-12-27。\n直接影响板块与方向｜
+ 供给减少可能支撑棉价、增加纺企原料成本；进口棉及
+ 库存可缓冲影响。\n下一交易日关注度及依据｜中，年度
+ 供给数据影响采购判断。\n验证信号｜棉花库存、进口量
+ 、棉纱价差。\n首次公开/生效时间｜12月25日，按统计局
+ 网页标注的北京时间15:00记录；早间已有报道，最初公开
+ 时分未核实。\n原文｜https://www.stats.gov.cn/sj/zxfb/202612/t2026
+ 1225_1966157.html\n国家地区｜中国　分类｜农产品供需\n最
+ 后核验｜2026-12-27
+URL:https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-bj-hebei-metro22-open@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART:20261225T213000Z
+SUMMARY:[B][中性] 区域交通｜京冀跨省地铁22号线开通试运
+ 营
+DESCRIPTION:新增变化｜红庙至平谷线路开通，约78公里、20
+ 座车站，连接燕郊与北京中心城区。大盘短期增量集中
+ 于局部客流。 研判日期：2026-12-27。\n直接影响板块与方
+ 向｜跨省通勤和站点商圈可获得新增客流；与其重叠的
+ 公路客运面临分流。\n下一交易日关注度及依据｜中，首
+ 个工作周可检验通勤变化。\n验证信号｜进出站人数、早
+ 高峰客流与地面接驳班次。\n首次公开/生效时间｜12月25
+ 日政府网站发布安排，26日北京时间05:30两端首班车同时
+ 发出。\n原文｜https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t2
+ 0261225_5016693.html\nhttps://www.beijing.gov.cn/gate/big5/www.beijing.gov
+ .cn/fuwu/bmfw/sy/jrts/202612/t20261226_5019322.html\n国家地区｜中国
+ 北京、河北　分类｜区域交通\n最后核验｜2026-12-27
+URL:https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261225_5016693.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-jibin-rail-open@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART:20261226T022800Z
+SUMMARY:[B][中性] 区域交通｜济滨高铁开通运营
+DESCRIPTION:新增变化｜济南与滨州间145.3公里线路正式运营
+ ，设6站。影响集中于鲁北跨城客流，短期大盘中性。 研
+ 判日期：2026-12-27。\n直接影响板块与方向｜铁路与沿线
+ 商旅获得新增可达性，部分长途公路客运面临分流；客
+ 座率决定实际收益。\n下一交易日关注度及依据｜中，首
+ 周运营可观测。\n验证信号｜票务、班次和站点客流。\n
+ 首次公开/生效时间｜12月26日上午开通，经现场报道核对
+ ，滨州首发为北京时间10:28。\n原文｜https://www.news.cn/20261
+ 226/018ea43f018140febf21344f85c57cf7/c.html\nhttps://m.sohu.com/a/11202281
+ 90_121218495\n国家地区｜中国山东　分类｜区域交通\n最后
+ 核验｜2026-12-27
+URL:https://www.news.cn/20261226/018ea43f018140febf21344f85c57cf7/c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cxmt-buyback-first-20261225@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[B][中性] 半导体公司｜长鑫科技首次回购约5亿元
+DESCRIPTION:新增变化｜首次成交13520360股，花费499999972.65元
+ ，占总股本0.02%；本次方案规模为25亿至50亿元。由授权
+ 转为实际成交，影响集中于个股。 研判日期：2026-12-27。
+ \n直接影响板块与方向｜短期增加公司股票需求，同时占
+ 用现金；无法据此推断存储器价格、订单或同行盈利。\n
+ 下一交易日关注度及依据｜中，首笔已执行，较方案总
+ 额仍有距离。\n验证信号｜后续回购进度、实际用途和注
+ 销公告。\n首次公开/生效时间｜12月25日交易、当日盘后
+ 公开；公司公告落款12月26日。首笔成交时刻未披露。\n
+ 原文｜https://static.cninfo.com.cn/finalpage/2026-12-26/1225747233.PDF\
+ n国家地区｜中国　分类｜半导体公司\n最后核验｜2026-12-
+ 27
+URL:https://static.cninfo.com.cn/finalpage/2026-12-26/1225747233.PDF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-jingyi-invest-20261225@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[B][中性] 半导体设备｜京仪装备董事会批准约11.55
+ 亿元产业化项目
+DESCRIPTION:新增变化｜董事会批准拟投资约11.55亿元建设高
+ 端半导体设备项目，含土地出让金。尚待取得土地并完
+ 成相关审批，披露金额属于预算。 研判日期：2026-12-27。
+ \n直接影响板块与方向｜设备及配套采购可能受益；建设
+ 支出先于收入，产能利用率不足会压低回报。对大盘短
+ 期影响有限。\n下一交易日关注度及依据｜中，金额明确
+ ，落地尚需审批。\n验证信号｜土地取得、备案环评、设
+ 备采购和实际投资。\n首次公开/生效时间｜12月25日董事
+ 会审议并于盘后披露，公告落款26日。\n原文｜https://stati
+ c.cninfo.com.cn/finalpage/2026-12-26/1225747535.PDF\n国家地区｜中国
+ 　分类｜半导体设备\n最后核验｜2026-12-27
+URL:https://static.cninfo.com.cn/finalpage/2026-12-26/1225747535.PDF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-jingyi-anhui-delay-20261225@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[B] 半导体设备｜京仪装备安徽基地预定可使用时间
+ 延至2027年12月
+DESCRIPTION:新增变化｜公司将既有募投基地的预定可使用月
+ 份由2026年12月延至2027年12月。已完成竣工备案，工程结
+ 算及部分配套设备验收仍在推进。\n直接影响板块与方向
+ ｜验收推迟影响产能兑现时点；投资规模与用途保持原
+ 计划，实际交付影响取决于后续投产。\n下一交易日关注
+ 度及依据｜中，同日另有独立的新建项目决议。\n验证信
+ 号｜结算与设备验收进度、转固及试生产披露。\n首次公
+ 开/生效时间｜12月25日董事会决定，公告落款26日。目标
+ 仅明确到月。\n原文｜https://static.cninfo.com.cn/finalpage/2026-1
+ 2-26/1225747528.PDF\n国家地区｜中国安徽　分类｜半导体设
+ 备\n最后核验｜2026-12-27
+URL:https://static.cninfo.com.cn/finalpage/2026-12-26/1225747528.PDF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-customs-import-drug-pilot-20261210@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:[B][中性] 医药通关｜进口药品一单多核试点扩至广
+ 东六个海关
+DESCRIPTION:新增变化｜试点扩至广州、深圳、汕头、黄埔、
+ 江门和湛江海关，一份报关单最多录入20份进口药品通关
+ 单。历史实施节点。 研判日期：2026-12-27。\n直接影响板
+ 块与方向｜多批次进口的药企和分销商可减少重复录入
+ ；实际成本节省取决于报关结构，对大盘影响有限。\n下
+ 一交易日关注度及依据｜低，12月上旬已实施。\n验证信
+ 号｜试点口岸申报耗时、批次及交付周期。\n首次公开/
+ 生效时间｜海关总署第170号公告12月7日落款，政府网站12
+ 月8日刊载，12月10日实施，仅核实日期。\n原文｜https://ww
+ w.hunan.gov.cn/zqt/zcsd/202612/t20261208_34120692.html\n国家地区｜中
+ 国广东　分类｜医药通关\n最后核验｜2026-12-27
+URL:https://www.hunan.gov.cn/zqt/zcsd/202612/t20261208_34120692.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-tsmc-q4call-20270114@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART:20270114T060000Z
+DTEND:20270114T073000Z
+SUMMARY:[A] 半导体财报｜台积电四季度业绩说明会
+DESCRIPTION:新增变化｜公司投资者关系页确认2026年第四季
+ 度业绩说明会时段。\n直接影响板块与方向｜先进制程利
+ 用率与资本开支指引影响设备、材料及封装订单预期；
+ 客户需求和产能扩张若错配，利润率可能承压。\n下一交
+ 易日关注度及依据｜高，业绩会在A股交易时段举行。\n
+ 验证信号｜毛利率、资本开支指引、先进制程需求。\n首
+ 次公开/生效时间｜2027年1月14日台北及北京时间14:00–15:3
+ 0；此为说明会时段。\n原文｜https://investor.tsmc.com/english/q
+ uarterly-results/2026/q4\nhttps://investor.tsmc.com/english/financial-cale
+ ndar\n国家地区｜中国台湾　分类｜半导体财报\n最后核验
+ ｜2026-12-27
+URL:https://investor.tsmc.com/english/quarterly-results/2026/q4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-asco-gi-2027@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:[B] 医药大会｜ASCO消化道肿瘤研讨会
+DESCRIPTION:新增变化｜主办方已公布三天会期；重大突破摘
+ 要按各自报告日公开。\n直接影响板块与方向｜相关创新
+ 药企及授权合作方关注疗效与安全性；阳性结果可能支
+ 持研发估值，疗效有限或副作用增加可能削弱竞争力。\n
+ 下一交易日关注度及依据｜中，有临床研究展示窗口。\n
+ 验证信号｜入选研究、临床终点、对照组、安全性及随
+ 访成熟度。\n首次公开/生效时间｜官方会期按旧金山当
+ 地日期记录，单项报告时间以议程为准。\n原文｜https://w
+ ww.asco.org/gi/dates-know\n国家地区｜美国旧金山　分类｜医
+ 药大会\n最后核验｜2026-12-27
+URL:https://www.asco.org/gi/dates-know
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-asco-gi-2027-abstracts@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART:20270119T220000Z
+SUMMARY:[B] 创新药数据｜ASCO消化道肿瘤常规摘要公开
+DESCRIPTION:新增变化｜主办方明确常规研究摘要解禁时间，
+ 不含延迟披露的重大突破摘要。\n直接影响板块与方向｜
+ 相关创新药企及授权合作方关注疗效与安全性；阳性结
+ 果可能支持研发估值，疗效有限或副作用增加可能削弱
+ 竞争力。\n下一交易日关注度及依据｜中，可在会前核查
+ 实际数据。\n验证信号｜入选研究、临床终点、对照组、
+ 安全性及随访成熟度。\n首次公开/生效时间｜美东标准
+ 时间17:00，北京时间次日06:00。\n原文｜https://www.asco.org/gi
+ /dates-know\n国家地区｜美国　分类｜创新药数据\n最后核
+ 验｜2026-12-27
+URL:https://www.asco.org/gi/dates-know
+TRANSP:TRANSPARENT
+RELATED-TO:us-asco-gi-2027@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:us-asco-gu-2027@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270214
+SUMMARY:[B] 医药大会｜ASCO泌尿生殖系统肿瘤研讨会
+DESCRIPTION:新增变化｜主办方已公布三天会期；重大突破摘
+ 要按各自报告日公开。\n直接影响板块与方向｜相关创新
+ 药企及授权合作方关注疗效与安全性；阳性结果可能支
+ 持研发估值，疗效有限或副作用增加可能削弱竞争力。\n
+ 下一交易日关注度及依据｜中，有临床研究展示窗口。\n
+ 验证信号｜入选研究、临床终点、对照组、安全性及随
+ 访成熟度。\n首次公开/生效时间｜官方会期按旧金山当
+ 地日期记录，单项报告时间以议程为准。\n原文｜https://w
+ ww.asco.org/gu/dates-know\n国家地区｜美国旧金山　分类｜医
+ 药大会\n最后核验｜2026-12-27
+URL:https://www.asco.org/gu/dates-know
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-asco-gu-2027-abstracts@a-share-macro-calendar
+DTSTAMP:20261226T165655Z
+SEQUENCE:0
+DTSTART:20270208T220000Z
+SUMMARY:[B] 创新药数据｜ASCO泌尿生殖系统肿瘤常规摘要公
+ 开
+DESCRIPTION:新增变化｜主办方明确常规研究摘要解禁时间，
+ 不含延迟披露的重大突破摘要。\n直接影响板块与方向｜
+ 相关创新药企及授权合作方关注疗效与安全性；阳性结
+ 果可能支持研发估值，疗效有限或副作用增加可能削弱
+ 竞争力。\n下一交易日关注度及依据｜中，可在会前核查
+ 实际数据。\n验证信号｜入选研究、临床终点、对照组、
+ 安全性及随访成熟度。\n首次公开/生效时间｜美东标准
+ 时间17:00，北京时间次日06:00。\n原文｜https://www.asco.org/gu
+ /dates-know\n国家地区｜美国　分类｜创新药数据\n最后核
+ 验｜2026-12-27
+URL:https://www.asco.org/gu/dates-know
+TRANSP:TRANSPARENT
+RELATED-TO:us-asco-gu-2027@a-share-macro-calendar
 END:VEVENT
 END:VCALENDAR
