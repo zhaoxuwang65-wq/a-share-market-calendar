@@ -694,19 +694,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-profit-2026-12-27@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261227T175457Z
+SEQUENCE:2
 DTSTART:20261227T013000Z
-SUMMARY:[A] 企业盈利｜中国｜规模以上工业企业利润
-DESCRIPTION:关注累计利润增速，以及采矿、制造、公用事业
- 之间的变化。\n\n官方发布：https://www.stats.gov.cn/sj/zxfb/\n
- 官方日程或规则：https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t2025
- 1224_1962137.html\n\n地区｜中国　分类｜企业盈利\n影响范围
- ｜工业制造及周期行业\n传导｜利润影响资本开支和再投
- 资\n双向情景｜盈利修复可能支持扩产；利润收缩可能推
- 迟投资。\n时间｜按官方发布日程或规则\n最后核验｜2026
- -12-08
-URL:https://www.stats.gov.cn/sj/zxfb/
+SUMMARY:[A][利空] 企业盈利｜中国11月规上工业利润同比增
+ 长4.9%，增速回落
+DESCRIPTION:新增变化｜11月利润同比增长4.9%，10月增长20.1%
+ 。1—11月利润74548.5亿元，同比增长14.8%，低于1—10月的16
+ .0%。单月和累计增速均放慢，短期对工业盈利预期偏负
+ 面。 研判日期为2026-12-28。\n直接影响板块与方向｜1—11
+ 月电子设备制造业利润同比增长约一倍，汽车制造业下
+ 降28.5%，电力热力生产供应业下降21.7%。电子行业支撑总
+ 量，传统行业盈利承压。\n下一交易日关注度及依据｜高
+ ，周末公布，周一首次交易。\n验证信号｜下月利润增速
+ 及行业改善面、上市公司年报。\n首次公开/生效时间｜12
+ 月27日北京时间09:30发布。\n原文｜https://www.stats.gov.cn/sj/z
+ xfbhjd/202612/t20261227_1966160.html\nhttps://www.stats.gov.cn/sj/zxfb/202
+ 611/t20261127_1965949.html\n国家地区｜中国　分类｜企业盈利\
+ n最后核验｜2026-12-28\n\n此前记录｜关注累计利润增速，
+ 以及采矿、制造、公用事业之间的变化。\n\n官方发布：h
+ ttps://www.stats.gov.cn/sj/zxfb/\n官方日程或规则：https://www.stat
+ s.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n地区｜中国　
+ 分类｜企业盈利\n影响范围｜工业制造及周期行业\n传导
+ ｜利润影响资本开支和再投资\n双向情景｜盈利修复可能
+ 支持扩产；利润收缩可能推迟投资。\n时间｜按官方发布
+ 日程或规则\n最后核验｜2026-12-08
+URL:https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6244,27 +6257,42 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-mab-tender-20261218@a-share-macro-calendar
-DTSTAMP:20261222T171405Z
-SEQUENCE:1
+DTSTAMP:20261227T175457Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:[B][中性] 药品集采｜全国单抗联盟发布正式采购文
- 件
-DESCRIPTION:新增变化｜采购文件DK-ACP2026-1发布后，联盟第3
- 号公告补充全国填报需求量、各厂牌2025年医保结算数量
- 。两表口径不同，尚无中选价，影响集中于参与品种，
- 对大盘短期中性。 研判日期2026-12-23。\n直接影响板块与
- 方向｜中选企业有望获得采购量但可能以价换量；未中
- 选品种面临医院份额下降。\n下一交易日关注度及依据｜
- 高。机构报量可核，12月29日将公开报价。\n验证信号｜
- 企业报价、拟中选结果、约定量和最终执行价。\n首次公
- 开/生效时间｜11月21日第1号公告涉及申报，12月18日发布
- 第2号公告，12月22日平台公布第3号公告。公告无核实首
- 发时分。\n原文｜https://www.nhsa.gov.cn/art/2026/12/18/art_185_2369
- 5.html\nhttps://www.ahyycg.cn/detail/categoryDetail.html?id=4458\nhttps://
- www.ahyycg.cn/upload/2026/12-19/16-24-2204911353189685.pdf\n国家地区
- ｜中国\n分类｜药品集采\n最后核验｜2026-12-23
-URL:https://www.nhsa.gov.cn/art/2026/12/18/art_185_23695.html
+SUMMARY:[B][中性] 药品集采｜全国单抗联盟采购文件及申报
+ 资格复核
+DESCRIPTION:新增变化｜12月27日复核后，华兰安康生物股份
+ 有限公司申报的贝伐珠单抗注射剂因未满足两年以上单
+ 抗类注射剂生产经验要求，不具备本次申报资格。影响
+ 限于特定品种的此次采购，对大盘短期中性。 研判日期
+ 为2026-12-28。\n直接影响板块与方向｜该企业在此次集采
+ 的销售机会受限，其他合资格企业竞争格局可能变化。
+ 上市许可和其他渠道销售须分别判断。\n下一交易日关注
+ 度及依据｜高，12月29日公开报价，资格变化先于报价。\
+ n验证信号｜最终报价、中选企业、约定采购量与执行价
+ 。\n首次公开/生效时间｜12月18日采购文件发布，23日第4
+ 号公告，25日17:00截止联合申报，27日平台公布复核结果
+ ，首发时分待核。\n原文｜https://www.ahyycg.cn/detail/categoryDe
+ tail.html?id=4463\nhttps://www.ahyycg.cn/detail/categoryDetail.html?id=446
+ 1\nhttps://www.ahyycg.cn/upload/2026/12-23/22-33-4207011396984393.pdf\n国
+ 家地区｜中国　分类｜药品集采\n最后核验｜2026-12-28\n\n
+ 此前记录｜新增变化｜采购文件DK-ACP2026-1发布后，联盟
+ 第3号公告补充全国填报需求量、各厂牌2025年医保结算数
+ 量。两表口径不同，尚无中选价，影响集中于参与品种
+ ，对大盘短期中性。 研判日期2026-12-23。\n直接影响板块
+ 与方向｜中选企业有望获得采购量但可能以价换量；未
+ 中选品种面临医院份额下降。\n下一交易日关注度及依据
+ ｜高。机构报量可核，12月29日将公开报价。\n验证信号
+ ｜企业报价、拟中选结果、约定量和最终执行价。\n首次
+ 公开/生效时间｜11月21日第1号公告涉及申报，12月18日发
+ 布第2号公告，12月22日平台公布第3号公告。公告无核实
+ 首发时分。\n原文｜https://www.nhsa.gov.cn/art/2026/12/18/art_185_2
+ 3695.html\nhttps://www.ahyycg.cn/detail/categoryDetail.html?id=4458\nhttps
+ ://www.ahyycg.cn/upload/2026/12-19/16-24-2204911353189685.pdf\n国家地
+ 区｜中国\n分类｜药品集采\n最后核验｜2026-12-23
+URL:https://www.ahyycg.cn/detail/categoryDetail.html?id=4463
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6630,11 +6658,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-mab-prices-opening-20261229@a-share-macro-calendar
-DTSTAMP:20261222T171405Z
-SEQUENCE:0
+DTSTAMP:20261227T175457Z
+SEQUENCE:1
 DTSTART:20261229T013000Z
 SUMMARY:[B] 药品集采｜全国单抗联盟首阶段报价公开
-DESCRIPTION:新增变化｜首阶段公开企业报价并按规则一产生
+DESCRIPTION:新增变化｜联盟补充现场签到要求，并于12月27
+ 日完成一次资格复核。首阶段报价尚待公开。\n直接影响
+ 板块与方向｜仿制生物药参与企业面临降价压力，中选
+ 者可能借采购量扩大份额；对利润的净影响取决于降幅
+ 和约定量。\n下一交易日关注度及依据｜高，开标将首次
+ 提供企业报价。\n验证信号｜核对公开报价、拟中选名单
+ 及后续执行文件。\n首次公开/生效时间｜北京时间12月29
+ 日07:55签到，08:00开始接收申报材料，09:30截止并开始公
+ 开报价。\n原文｜https://www.ahyycg.cn/detail/categoryDetail.html?id
+ =4462\nhttps://www.ahyycg.cn/detail/categoryDetail.html?id=4463\n国家地
+ 区｜中国　分类｜药品集采\n最后核验｜2026-12-28\n\n此前
+ 记录｜新增变化｜首阶段公开企业报价并按规则一产生
  拟中选结果。后续阶段的时间和地点由现场安排。\n直接
  影响板块与方向｜报价降幅影响药企毛利和竞争格局；
  销量兑现取决于最终中选及采购分配。\n下一交易日关注
@@ -6646,7 +6685,7 @@ DESCRIPTION:新增变化｜首阶段公开企业报价并按规则一产生
  04911353189685.pdf\nhttps://www.ahyycg.cn/detail/categoryDetail.html?id=44
  58\n国家地区｜中国\n分类｜药品集采报价\n最后核验｜202
  6-12-23
-URL:https://www.ahyycg.cn/upload/2026/12-19/16-24-2204911353189685.pdf
+URL:https://www.ahyycg.cn/detail/categoryDetail.html?id=4462
 RELATED-TO:cn-mab-tender-20261218@a-share-macro-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -9289,5 +9328,555 @@ DESCRIPTION:新增变化｜主办方明确常规研究摘要解禁时间，
 URL:https://www.asco.org/gu/dates-know
 TRANSP:TRANSPARENT
 RELATED-TO:us-asco-gu-2027@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-suzhou-siphotonics-line-20261226@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[B][中性] 硅光制造｜苏州星钥光子8英寸硅光产线通
+ 线
+DESCRIPTION:新增变化｜8英寸、90纳米硅光制造产线通线，一
+ 期达产规划为年产6万片晶圆。实际投片量、良率及客户
+ 订单尚待披露，短期影响集中在光通信产业链。 研判日
+ 期为2026-12-28。\n直接影响板块与方向｜本土硅光设计与
+ 光模块厂商获得新增制造选择；客户认证和良率爬坡缓
+ 慢会延后放量。\n下一交易日关注度及依据｜高，产线已
+ 通，客户认证是下一步可验证的里程碑。\n验证信号｜客
+ 户流片、良率、产能利用率与量产交付。\n首次公开/生
+ 效时间｜12月26日通线，政府网站27日刊载现场信息。通
+ 线时分未披露。\n原文｜https://www.suzhou.gov.cn/szsrmzf/tpxw/202
+ 612/13eea660519247118a39cca7e22ccd6f.shtml\nhttps://www.suzhou.gov.cn/szsr
+ mzf/szyw/202612/673f0451512e49b986342d6c4478ebed.shtml\n国家地区｜中
+ 国江苏　分类｜硅光制造\n最后核验｜2026-12-28
+URL:https://www.suzhou.gov.cn/szsrmzf/tpxw/202612/13eea660519247118a39cca7e
+ 22ccd6f.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-xuwei-unit2-20261227@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:[B][中性] 核电工程｜江苏徐圩一期2号机组核岛开工
+DESCRIPTION:新增变化｜2号机组核岛进入施工阶段。整个项
+ 目建成后规划年供蒸汽3250万吨，本次开工尚未形成运营
+ 收入，对大盘短期中性。 研判日期为2026-12-28。\n直接影
+ 响板块与方向｜核岛土建、设备安装及验收环节有望推
+ 进；项目延期会推迟设备厂收入确认和石化园区供汽。\n
+ 下一交易日关注度及依据｜中，已形成工程进度，可跟
+ 踪设备交付。\n验证信号｜关键设备进场、安装验收、业
+ 主后续工程披露。\n首次公开/生效时间｜12月27日开工，
+ 当晚央视报道。开工时分待核。\n原文｜https://tv.cctv.com/2
+ 026/12/27/VIDEpNmkHaqPrsPxMPkdsqQr261227.shtml\nhttps://wap.sasac.gov.cn/n
+ 2588025/n2588124/c35326135/content.html\n国家地区｜中国江苏　分
+ 类｜核电工程\n最后核验｜2026-12-28
+URL:https://tv.cctv.com/2026/12/27/VIDEpNmkHaqPrsPxMPkdsqQr261227.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-miit-work-20261226@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART:20261226T030700Z
+SUMMARY:[A][中性] 产业政策｜工信部部署设备更新及光伏、
+ 锂电产能调控
+DESCRIPTION:新增变化｜工信部公布2027年工作部署，涵盖工
+ 业设备更新、光伏和锂电池行业产能调控。政策方向明
+ 确，配额和企业订单尚待具体文件，短期大盘判断中性
+ 。 研判日期为2026-12-28。\n直接影响板块与方向｜设备更
+ 新有望拉动装备需求；抑制重复建设可能改善存量厂商
+ 议价，也可能压低扩产设备订单。\n下一交易日关注度及
+ 依据｜高，供给调控涉及两条制造产业链。\n验证信号｜
+ 具体实施文件、项目清单、排产与产品价格。\n首次公开
+ /生效时间｜会议12月25—26日举行，工信部官网26日北京
+ 时间11:07发布。\n原文｜https://www.miit.gov.cn/xwfb/bldhd/art/2026
+ /art_1743ee71b5ad410f94f4322bb7f7f4eb.html\n国家地区｜中国　分类
+ ｜产业政策\n最后核验｜2026-12-28
+URL:https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322
+ bb7f7f4eb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nda-tokens-20261226@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[B][中性] AI产业数据｜11月底全国日均词元调用量超
+ 过1200万亿
+DESCRIPTION:新增变化｜国家数据局披露11月底日均词元调用
+ 量超过1200万亿，6月为500万亿。用量扩张支持推理需求判
+ 断，计费水平和付费比例尚待披露，对大盘短期中性。 
+ 研判日期为2026-12-28。\n直接影响板块与方向｜模型服务
+ 和推理基础设施有望受益；单位调用价格下行或算力效
+ 率提升，可能削弱收入及设备需求弹性。\n下一交易日关
+ 注度及依据｜中，已有全国用量对照，具体公司订单仍
+ 待验证。\n验证信号｜付费调用占比、单价、服务商收入
+ 和设备采购。\n首次公开/生效时间｜12月26日新华社向国
+ 家数据局核实并报道，采样截止11月底。未核清首发时分
+ 。\n原文｜https://www.nda.gov.cn/sjj/swdt/mtsy/1226/202612262054328295
+ 62291_pc.html\n国家地区｜中国　分类｜AI产业数据\n最后核
+ 验｜2026-12-28
+URL:https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.ht
+ ml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-ccid-humanoid-20261226@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[B][中性] 机器人数据｜赛迪研究院披露中国人形机
+ 器人出货占全球九成以上
+DESCRIPTION:新增变化｜赛迪研究院在年末披露中国人形机器
+ 人出货量占全球九成以上。全年产量超过10万台仍为预测
+ ，预测产量与出货量分属两个指标。影响集中于机器人
+ 板块。 研判日期为2026-12-28。\n直接影响板块与方向｜整
+ 机规模可能带动执行器、传感器需求，若终端复购不足
+ 或整机降价，零部件利润兑现可能落后于出货。\n下一交
+ 易日关注度及依据｜中，产业份额有数据，尚缺公司订
+ 单分解。\n验证信号｜年度定稿、付费客户复购、分场景
+ 销量及毛利。\n首次公开/生效时间｜12月26日央视披露，1
+ 7:19为《新闻直播间》网页时间，首发时分待核。\n原文
+ ｜https://tv.cctv.com/2026/12/26/VIDEBKldeQpN9Ku3PWGP01qI261226.shtml\nht
+ tps://www.cnfin.com/gs-lb/detail/20261226/4514222_1.html\n国家地区｜
+ 中国、全球　分类｜机器人数据\n最后核验｜2026-12-28
+URL:https://tv.cctv.com/2026/12/26/VIDEBKldeQpN9Ku3PWGP01qI261226.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-jingan-consumption-20261226@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART:20261226T023000Z
+SUMMARY:[B][中性] 地方消费｜上海静安三大商圈跨年消费券
+ 开放核销
+DESCRIPTION:新增变化｜静安三大商圈开启六档门槛立减，实
+ 付满1888元减188元、满12888元减1288元。预算按日使用，作
+ 用限于指定商户，对大盘短期中性。 研判日期为2026-12-28
+ 。\n直接影响板块与方向｜美妆、黄金、家居及符合条件
+ 的数码商户有望吸引客流；消费转移或预算提前用尽会
+ 缩小净增量。\n下一交易日关注度及依据｜中，首周末核
+ 销可观察，高客单价门槛限制覆盖。\n验证信号｜参与门
+ 店成交额、核销速度、客单价和节后回落幅度。\n首次公
+ 开/生效时间｜12月25日公布，12月26日至1月4日每日北京时
+ 间10:30—23:59核销，当日预算用完即止。日历标记首次开
+ 放。\n原文｜https://www.shanghai.gov.cn/nw17239/20261225/c5e0fcbe5866
+ 4ac39501c6faa0832f97.html\n国家地区｜中国上海　分类｜地方
+ 消费\n最后核验｜2026-12-28
+URL:https://www.shanghai.gov.cn/nw17239/20261225/c5e0fcbe58664ac39501c6faa0
+ 832f97.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-csrc-rating-filings-20261225@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[B][中性] 资本市场制度｜证监会就证券评级机构备
+ 案管理征求意见
+DESCRIPTION:新增变化｜证监会发布备案管理征求意见稿，细
+ 化备案和退出安排，反馈截至2027年1月25日。正式规则尚
+ 待发布，对大盘短期中性。 研判日期为2026-12-28。\n直接
+ 影响板块与方向｜评级机构面临合规和业务持续性要求
+ ；投资人可能受益于评级质量改善，机构合规成本可能
+ 上升。\n下一交易日关注度及依据｜中，草案可核对，但
+ 实施仍取决于定稿。\n验证信号｜反馈处理、正式稿差异
+ 、施行日期及机构备案变化。\n首次公开/生效时间｜12月
+ 25日公开征求意见，发布时分未核实。1月25日为反馈期限
+ 。\n原文｜https://www.csrc.gov.cn/csrc/c101981/c7680152/content.shtml\
+ nhttps://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml\n国家地区
+ ｜中国　分类｜资本市场制度\n最后核验｜2026-12-28
+URL:https://www.csrc.gov.cn/csrc/c101981/c7680152/content.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-travel-med-standard-20270601@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[B] 医疗服务标准｜《国际旅行医学服务指南》实施
+DESCRIPTION:新增变化｜推荐性国家标准GB/T 48692—2026进入实
+ 施期，为国际旅行医学服务提供统一指引。\n直接影响板
+ 块与方向｜口岸和旅行医学服务机构可据此规范服务，
+ 采用的范围影响服务量；没有配套采购时，短期设备订
+ 单增量有限。\n下一交易日关注度及依据｜低，实施日已
+ 定，实际采用情况届时核实。\n验证信号｜机构采用情况
+ 、服务项目变化及实际采购。\n首次公开/生效时间｜2026
+ 年11月30日发布，2027年6月1日实施。12月解读沿用原日期
+ 。\n原文｜https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F22F
+ 3800E06397BE0A0A8F4E\nhttps://www.samr.gov.cn/xw/sj/art/2026/art_085e88e41
+ edf4b5f92b585774b0e4995.html\n国家地区｜中国　分类｜医疗服
+ 务标准\n最后核验｜2026-12-28
+URL:https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F22F3800E06397B
+ E0A0A8F4E
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ces-waymo-20270105@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART:20270106T023000Z
+DTEND:20270106T034500Z
+SUMMARY:[B] 自动驾驶｜Waymo在CES介绍无人驾驶出租车业务
+DESCRIPTION:新增变化｜CES确认Waymo联席CEO将介绍自动驾驶出
+ 行安全、国际扩张和车队演进。\n直接影响板块与方向｜
+ 车载感知、计算和整车平台关注规模及硬件方案；披露
+ 验证性数据可能支持产业需求判断，概念展示的订单含
+ 义有限。\n下一交易日关注度及依据｜中，演讲将提供车
+ 队部署信息的验证机会。\n验证信号｜实际运营里程、城
+ 市、车型与已签供应关系。\n首次公开/生效时间｜拉斯
+ 维加斯1月5日18:30—19:45 PST，北京1月6日10:30—11:45。\n原
+ 文｜https://www.ces.tech/keynotes\n国家地区｜美国　分类｜自
+ 动驾驶\n最后核验｜2026-12-28
+URL:https://www.ces.tech/keynotes
+TRANSP:TRANSPARENT
+RELATED-TO:ces-20270106@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:us-ces-lenovo-20270106@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART:20270107T010000Z
+DTEND:20270107T023000Z
+SUMMARY:[B] AI硬件｜联想CES Tech World主题演讲
+DESCRIPTION:新增变化｜主办方确认联想在Sphere举行混合式AI
+ 主题演讲，关注终端和实际应用展示。\n直接影响板块与
+ 方向｜AI电脑、边缘计算及终端零部件可能受益于可交付
+ 产品；仅作展示或量产延后时需求增量有限。\n下一交易
+ 日关注度及依据｜中，演讲有明确时间和主办方议程。\n
+ 验证信号｜发布型号、交付日期、售价与可核实订单。\n
+ 首次公开/生效时间｜拉斯维加斯1月6日17:00—18:30 PST，北
+ 京1月7日09:00—10:30。\n原文｜https://www.ces.tech/keynotes\nhttps
+ ://www.ces.tech/press-releases/lenovo-takes-ces-2027-keynote-to-new-height
+ s-with-immersive-experience-at-sphere\n国家地区｜美国　分类｜AI
+ 硬件\n最后核验｜2026-12-28
+URL:https://www.ces.tech/keynotes
+TRANSP:TRANSPARENT
+RELATED-TO:ces-20270106@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:us-isscc-20270214@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270219
+SUMMARY:[B] 半导体会议｜国际固态电路会议（ISSCC）
+DESCRIPTION:新增变化｜主办方确认旧金山会议为2月14—18日
+ ，可跟踪芯片设计及实测结果披露。\n直接影响板块与方
+ 向｜芯片设计、存储及接口厂商关注能效和工艺成果；
+ 商业订单仍取决于量产、成本和客户验证。\n下一交易日
+ 关注度及依据｜中，公开论文及演示可供核验。\n验证信
+ 号｜实测芯片指标、工艺、与已有方案比较及后续量产
+ 。\n首次公开/生效时间｜按旧金山当地会期2月14—18日记
+ 录全天窗口。\n原文｜https://www.isscc.org/\n国家地区｜美国
+ 　分类｜半导体会议\n最后核验｜2026-12-28
+URL:https://www.isscc.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-usda-outlook-20270218@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART:20270218T134500Z
+SUMMARY:[B] 农产品供需｜美国农业部首席经济学家发布农业
+ 及对外贸易展望
+DESCRIPTION:新增变化｜美国农业部年度展望论坛定于2月18—
+ 19日。首席经济学家将在首日上午介绍农业经济和对外贸
+ 易展望。\n直接影响板块与方向｜影响粮油、饲料和养殖
+ 成本预期；供应宽松有利于加工下游，供给趋紧可能支
+ 持上游价格。\n下一交易日关注度及依据｜中，官方展望
+ 是核对新季供需假设的节点。\n验证信号｜官方预测表、
+ 出口与农场收入假设及后续供需报告修订。\n首次公开/
+ 生效时间｜弗吉尼亚州当地2月18日08:45 EST，北京当日21:45
+ 。\n原文｜https://esmis.nal.usda.gov/sites/default/release-files/79618
+ 2/wasde1226.pdf#page=39\nhttps://content.govdelivery.com/accounts/USDAOC/b
+ ulletins/432f5f9\n国家地区｜美国、全球　分类｜农产品供
+ 需\n最后核验｜2026-12-28
+URL:https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226
+ .pdf#page=39
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20270108@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[B] 农产品价格｜粮农组织公布2026年12月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认1月8日发布
+ ，未列具体时分，按全天记录。\n原文｜https://www.fao.org/w
+ orldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地区
+ ｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20270204@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年1月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认2月4日发布
+ ，未列具体时分，按全天记录。\n原文｜https://www.fao.org/w
+ orldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地区
+ ｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20270305@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年2月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认3月5日发布
+ ，未列具体时分，按全天记录。\n原文｜https://www.fao.org/w
+ orldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地区
+ ｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20270402@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年3月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认4月2日发布
+ ，未列具体时分，按全天记录。\n原文｜https://www.fao.org/w
+ orldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地区
+ ｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20270507@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年4月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认5月7日发布
+ ，未列具体时分，按全天记录。\n原文｜https://www.fao.org/w
+ orldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地区
+ ｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20270604@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年5月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认6月4日发布
+ ，未列具体时分，按全天记录。\n原文｜https://www.fao.org/w
+ orldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地区
+ ｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20270702@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年6月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认7月2日发布
+ ，未列具体时分，按全天记录。\n原文｜https://www.fao.org/w
+ orldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地区
+ ｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20270806@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年7月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认8月6日发布
+ ，未列具体时分，按全天记录。\n原文｜https://www.fao.org/w
+ orldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地区
+ ｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20270903@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年8月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认9月3日发布
+ ，未列具体时分，按全天记录。\n原文｜https://www.fao.org/w
+ orldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地区
+ ｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20271008@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年9月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认10月8日发
+ 布，未列具体时分，按全天记录。\n原文｜https://www.fao.or
+ g/worldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地
+ 区｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20271105@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年10月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认11月5日发
+ 布，未列具体时分，按全天记录。\n原文｜https://www.fao.or
+ g/worldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地
+ 区｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fao-food-index-20271203@a-share-macro-calendar
+DTSTAMP:20261227T175457Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:[B] 农产品价格｜粮农组织公布2027年11月食品价格指
+ 数
+DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
+ ，观察谷物、植物油、乳制品、肉类和糖的国际价格。\n
+ 直接影响板块与方向｜食品进口、饲料及加工企业受成
+ 本传导影响；原料降价可能缓解下游成本，上涨可能改
+ 善上游议价。国内传导还取决于汇率与库存。\n下一交易
+ 日关注度及依据｜中，月度分项可核对原料成本走向。\n
+ 验证信号｜本期指数、经修订上期值、五类分项及国内
+ 外价差。\n首次公开/生效时间｜官方年历确认12月3日发
+ 布，未列具体时分，按全天记录。\n原文｜https://www.fao.or
+ g/worldfoodsituation/foodpricesindex/en/?outputType=chromeless\n国家地
+ 区｜全球　分类｜农产品价格\n最后核验｜2026-12-28
+URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
+ hromeless
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
