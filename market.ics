@@ -5280,17 +5280,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jp-boj-opinions-20261228@a-share-macro-calendar
-DTSTAMP:20261218T170526Z
-SEQUENCE:0
+DTSTAMP:20261228T174613Z
+SEQUENCE:1
 DTSTART:20261227T235000Z
-SUMMARY:[B] 货币政策｜日本央行公布12月会议意见摘要
-DESCRIPTION:地区｜日本　分类｜货币政策\n影响范围｜日元
- 融资、亚洲成长股及对日贸易\n双向情景｜若紧缩预期升
- 温，日元融资成本和成长股估值压力可能上升；若收紧
- 步伐放缓，相关压力可能减轻。\n时间｜官方日程为12月2
- 8日日本时间08:50，北京时间同日07:50。\n官方来源｜https:/
- /www.boj.or.jp/en/about/calendar\n最后核验｜2026-12-19
-URL:https://www.boj.or.jp/en/about/calendar
+SUMMARY:[B][中性] 日本货币政策｜12月会议意见摘要披露进
+ 一步加息考量
+DESCRIPTION:新增变化｜委员意见包括随经济、物价和金融状
+ 况继续加息，也提出逐次判断时间与节奏。此次披露补
+ 充决策依据，没有新的利率决定，大盘短期中性。 研判
+ 日期为2026-12-29。\n直接影响板块与方向｜日元融资成本
+ 上升可能压制高估值资产；若紧缩放缓，融资压力可能
+ 减轻。对日出口企业还受汇率影响。\n下一交易日关注度
+ 及依据｜中，政策措辞可核对，新增利率操作仍待决议
+ 。\n验证信号｜后续日本通胀、工资、央行决议及融资成
+ 本。\n首次公开/生效时间｜日本时间12月28日08:50，北京
+ 时间07:50。\n原文｜https://www.boj.or.jp/en/mopo/mpmsche_minu/opinio
+ n_2026/opi261218.pdf\n国家地区｜日本　分类｜日本货币政策\
+ n最后核验｜2026-12-29\n\n此前记录｜地区｜日本　分类｜
+ 货币政策\n影响范围｜日元融资、亚洲成长股及对日贸易
+ \n双向情景｜若紧缩预期升温，日元融资成本和成长股估
+ 值压力可能上升；若收紧步伐放缓，相关压力可能减轻
+ 。\n时间｜官方日程为12月28日日本时间08:50，北京时间同
+ 日07:50。\n官方来源｜https://www.boj.or.jp/en/about/calendar\n最
+ 后核验｜2026-12-19
+URL:https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6297,24 +6310,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-npcsc26-20261228@a-share-macro-calendar
-DTSTAMP:20261221T174012Z
-SEQUENCE:0
+DTSTAMP:20261228T174613Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270101
-SUMMARY:[A] 立法会议｜全国人大常委会第二十六次会议
-DESCRIPTION:新增变化｜委员长会议确定12月28日至31日会期，
- 建议审议金融法、银行业监督管理法等草案，并审议提
- 请审议人工智能法草案的议案。\n直接影响板块与方向｜
- 银行、金融科技、AI服务和国资相关企业面临制度变化的
- 可能；实际成本和机会取决于通过条款及生效时间。\n下
- 一交易日关注度及依据｜中。会期已定，草案审议结果
- 尚待公布。\n验证信号｜正式议程、表决结果、公布法律
- 文本和施行日。\n首次公开/生效时间｜12月21日公布，12
- 月28日至31日在北京举行，场次时刻未核。\n原文｜https://
- www.news.cn/politics/20261221/faae36f31b9f4bc19f499dafa0bf7d4f/c.html\n地
- 区｜中国　分类｜立法会议\n最后核验｜2026-12-22
-URL:https://www.news.cn/politics/20261221/faae36f31b9f4bc19f499dafa0bf7d4f/
- c.html
+SUMMARY:[A][中性] 立法会议｜全国人大常委会初审人工智能
+ 法及价格法修正草案
+DESCRIPTION:新增变化｜12月28日两项草案进入初次审议。人
+ 工智能法草案共6章81条，涉及分级分类治理；价格法修
+ 正草案涉及平台补贴和算法定价等行为。处于审议阶段
+ ，大盘短期中性。 研判日期为2026-12-29。\n直接影响板块
+ 与方向｜AI服务商或增加合规投入；规则清晰有利于应用
+ 落地。平台和商户的定价空间取决于正式条款。\n下一交
+ 易日关注度及依据｜高，平台和AI行业可逐条核对草案。
+ \n验证信号｜征求意见文本、后续审议、表决及施行日期
+ 。\n首次公开/生效时间｜12月28日初审，会期截至31日；
+ 未核到上述草案施行日。\n原文｜https://www1.xinhuanet.com/pol
+ itics/20261228/cecb266678354c819fd48d442d3c0a62/c.html\nhttps://society.pe
+ ople.com.cn/n1/2026/1228/c1008-40859126.html\n国家地区｜中国　分
+ 类｜立法会议\n最后核验｜2026-12-29\n\n此前记录｜新增变
+ 化｜委员长会议确定12月28日至31日会期，建议审议金融
+ 法、银行业监督管理法等草案，并审议提请审议人工智
+ 能法草案的议案。\n直接影响板块与方向｜银行、金融科
+ 技、AI服务和国资相关企业面临制度变化的可能；实际成
+ 本和机会取决于通过条款及生效时间。\n下一交易日关注
+ 度及依据｜中。会期已定，草案审议结果尚待公布。\n验
+ 证信号｜正式议程、表决结果、公布法律文本和施行日
+ 。\n首次公开/生效时间｜12月21日公布，12月28日至31日在
+ 北京举行，场次时刻未核。\n原文｜https://www.news.cn/politic
+ s/20261221/faae36f31b9f4bc19f499dafa0bf7d4f/c.html\n地区｜中国　分
+ 类｜立法会议\n最后核验｜2026-12-22
+URL:https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d
+ 3c0a62/c.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6451,41 +6478,56 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-export-modernization-house-20261221@a-share-macro-calendar
-DTSTAMP:20261226T165655Z
-SEQUENCE:2
+DTSTAMP:20261228T174613Z
+SEQUENCE:3
 DTSTART:20261221T213300Z
 TRANSP:TRANSPARENT
-SUMMARY:[S][利空] 出口管制｜美国众议院通过出口管制现代
- 化法案
-DESCRIPTION:新增变化｜商务部12月25日19:51就美国总统拟签署
- S.6088作出回应。国会已有定稿；答问未确认法律已经签
- 署，也未公布具体反制措施。沿用既有大盘风险判断。 
- 研判日期：2026-12-27。\n直接影响板块与方向｜进口设备
- 与算力采购面临不确定性，国产替代兑现取决于产品验
- 证。\n下一交易日关注度及依据｜高，涉及设备获取与供
- 应链准入。\n验证信号｜签署文本、公法编号、实施规则
- 。\n首次公开/生效时间｜美国国会12月21日通过，12月25日
- 为中方后续回应。\n原文｜https://www.mofcom.gov.cn/xwfb/xwfyrth/
- art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html\n国家地区｜中美
- 　分类｜出口管制\n最后核验｜2026-12-27\n此前记录｜新增
- 变化｜S.6088以331票赞成、0票反对通过众议院。美国政府
- 出版局12月22日列出国会定稿，文本明确涉及符合列明参
- 数的浸没式深紫外光刻机。沿用12月23日对科技供应链风
- 险的整体利空判断。 研判日期2026-12-24。\n直接影响板块
- 与方向｜进口芯片、制造设备及云算力采购面临许可和
- 成本压力；国产设备可能获得替代验证机会，后续订单
- 仍取决于性能和验证进度。\n下一交易日关注度及依据｜
- 高，国内光刻机、光刻胶板块12月23日多股涨停。国会表
- 决和中方回应此前已公开。\n验证信号｜总统签署、法规
- 生效条款、许可证及国产设备订单。\n首次公开/生效时
- 间｜美东12月21日16:33表决，北京时间22日05:33；中国商务
- 部22日13:10回应。12月22日国会定稿，尚未核到签署生效日
- 期。\n原文｜https://clerk.house.gov/Votes/2026382?Page=1\nhttps://www
- .govinfo.gov/app/details/BILLS-119s6088enr\nhttps://www.govinfo.gov/conten
- t/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm\nhttps://www.mofcom.gov
- .cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html\n国家地
- 区｜美国、中国\n分类｜出口管制\n最后核验｜2026-12-24
-URL:https://clerk.house.gov/Votes/2026382?Page=1
+SUMMARY:[S][利空] 出口管制｜美国芯片法案通过国会后，总
+ 统表态不签署并允许推进
+DESCRIPTION:新增变化｜美国总统表示不会签署S.6088，但将允
+ 许其继续推进。12月28日中国外交部回应。延续原有供应
+ 链准入风险判断，未核到新增实施细则或具体反制措施
+ 。 研判日期为2026-12-29。\n直接影响板块与方向｜先进芯
+ 片和设备进口企业面临合规不确定性，国产替代企业可
+ 能获得验证机会，转化为订单仍取决于性能及交付。\n下
+ 一交易日关注度及依据｜高，美国总统表态早于周一A股
+ 开盘。\n验证信号｜公法编号、正式生效条款、商务部门
+ 许可证规则及公司披露。\n首次公开/生效时间｜原事件
+ 为12月21日众议院表决。美东27日16:26总统表态，北京28日0
+ 5:26；中方28日回应。\n原文｜https://truthsocial.com/@realDonaldT
+ rump/117860386332225859\nhttps://www.mfa.gov.cn/wjdt_674879/fyrbt_674889/2
+ 02612/t20261228_12087380.shtml\nhttps://www.govinfo.gov/app/details/BILLS-
+ 119s6088enr\n国家地区｜美国、中国　分类｜出口管制\n最
+ 后核验｜2026-12-29\n\n此前记录｜新增变化｜商务部12月25
+ 日19:51就美国总统拟签署S.6088作出回应。国会已有定稿；
+ 答问未确认法律已经签署，也未公布具体反制措施。沿
+ 用既有大盘风险判断。 研判日期：2026-12-27。\n直接影响
+ 板块与方向｜进口设备与算力采购面临不确定性，国产
+ 替代兑现取决于产品验证。\n下一交易日关注度及依据｜
+ 高，涉及设备获取与供应链准入。\n验证信号｜签署文本
+ 、公法编号、实施规则。\n首次公开/生效时间｜美国国
+ 会12月21日通过，12月25日为中方后续回应。\n原文｜https:/
+ /www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e9
+ 7a6.html\n国家地区｜中美　分类｜出口管制\n最后核验｜20
+ 26-12-27\n此前记录｜新增变化｜S.6088以331票赞成、0票反对
+ 通过众议院。美国政府出版局12月22日列出国会定稿，文
+ 本明确涉及符合列明参数的浸没式深紫外光刻机。沿用12
+ 月23日对科技供应链风险的整体利空判断。 研判日期2026-
+ 12-24。\n直接影响板块与方向｜进口芯片、制造设备及云
+ 算力采购面临许可和成本压力；国产设备可能获得替代
+ 验证机会，后续订单仍取决于性能和验证进度。\n下一交
+ 易日关注度及依据｜高，国内光刻机、光刻胶板块12月23
+ 日多股涨停。国会表决和中方回应此前已公开。\n验证信
+ 号｜总统签署、法规生效条款、许可证及国产设备订单
+ 。\n首次公开/生效时间｜美东12月21日16:33表决，北京时
+ 间22日05:33；中国商务部22日13:10回应。12月22日国会定稿
+ ，尚未核到签署生效日期。\n原文｜https://clerk.house.gov/Vot
+ es/2026382?Page=1\nhttps://www.govinfo.gov/app/details/BILLS-119s6088enr\n
+ https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088e
+ nr.htm\nhttps://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a
+ 671403cd6df6.html\n国家地区｜美国、中国\n分类｜出口管制\n
+ 最后核验｜2026-12-24
+URL:https://truthsocial.com/@realDonaldTrump/117860386332225859
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-guoguang-openai-disclosure-20261221@a-share-macro-calendar
@@ -9877,6 +9919,1430 @@ DESCRIPTION:新增变化｜联合国粮农组织已公布本期月报日期
  区｜全球　分类｜农产品价格\n最后核验｜2026-12-28
 URL:https://www.fao.org/worldfoodsituation/foodpricesindex/en/?outputType=c
  hromeless
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20270118@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270118T020000Z
+SUMMARY:[S] 经济运行｜中国2026年全年GDP及工业、消费和投
+ 资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次GDP及工
+ 业、消费和投资数据的发布时间。同期公布季度主要行
+ 业增加值、居民收支与产能利用率。\n直接影响板块与方
+ 向｜产销和投资同步改善有利于制造、可选消费与周期
+ 品；需求偏弱会压制订单与盈利。\n下一交易日关注度及
+ 依据｜高，主要需求和生产指标同步公布。\n验证信号｜
+ 工业、社零、固投和房地产投资的同比与行业分化。\n首
+ 次公开/生效时间｜年历于2026年12月28日公布。表定北京
+ 时间10:00，属官方初步安排，可能调整。\n原文｜https://ww
+ w.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家地区｜
+ 中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20270316@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270316T020000Z
+SUMMARY:[A] 经济运行｜中国2027年1—2月工业、消费和投资数
+ 据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次工业、
+ 消费和投资数据的发布时间。关注工业增加值、社零、
+ 固定资产及房地产投资，并核对就业指标。\n直接影响板
+ 块与方向｜产销和投资同步改善有利于制造、可选消费
+ 与周期品；需求偏弱会压制订单与盈利。\n下一交易日关
+ 注度及依据｜高，主要需求和生产指标同步公布。\n验证
+ 信号｜工业、社零、固投和房地产投资的同比与行业分
+ 化。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间10:00，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20270416@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270416T020000Z
+SUMMARY:[S] 经济运行｜中国2027年一季度GDP及工业、消费和
+ 投资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次GDP及工
+ 业、消费和投资数据的发布时间。同期公布季度主要行
+ 业增加值、居民收支与产能利用率。\n直接影响板块与方
+ 向｜产销和投资同步改善有利于制造、可选消费与周期
+ 品；需求偏弱会压制订单与盈利。\n下一交易日关注度及
+ 依据｜高，主要需求和生产指标同步公布。\n验证信号｜
+ 工业、社零、固投和房地产投资的同比与行业分化。\n首
+ 次公开/生效时间｜年历于2026年12月28日公布。表定北京
+ 时间10:00，属官方初步安排，可能调整。\n原文｜https://ww
+ w.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家地区｜
+ 中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20270518@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270518T020000Z
+SUMMARY:[A] 经济运行｜中国2027年4月工业、消费和投资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次工业、
+ 消费和投资数据的发布时间。关注工业增加值、社零、
+ 固定资产及房地产投资，并核对就业指标。\n直接影响板
+ 块与方向｜产销和投资同步改善有利于制造、可选消费
+ 与周期品；需求偏弱会压制订单与盈利。\n下一交易日关
+ 注度及依据｜高，主要需求和生产指标同步公布。\n验证
+ 信号｜工业、社零、固投和房地产投资的同比与行业分
+ 化。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间10:00，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20270615@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270615T020000Z
+SUMMARY:[A] 经济运行｜中国2027年5月工业、消费和投资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次工业、
+ 消费和投资数据的发布时间。关注工业增加值、社零、
+ 固定资产及房地产投资，并核对就业指标。\n直接影响板
+ 块与方向｜产销和投资同步改善有利于制造、可选消费
+ 与周期品；需求偏弱会压制订单与盈利。\n下一交易日关
+ 注度及依据｜高，主要需求和生产指标同步公布。\n验证
+ 信号｜工业、社零、固投和房地产投资的同比与行业分
+ 化。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间10:00，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20270715@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270715T020000Z
+SUMMARY:[S] 经济运行｜中国2027年上半年GDP及工业、消费和
+ 投资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次GDP及工
+ 业、消费和投资数据的发布时间。同期公布季度主要行
+ 业增加值、居民收支与产能利用率。\n直接影响板块与方
+ 向｜产销和投资同步改善有利于制造、可选消费与周期
+ 品；需求偏弱会压制订单与盈利。\n下一交易日关注度及
+ 依据｜高，主要需求和生产指标同步公布。\n验证信号｜
+ 工业、社零、固投和房地产投资的同比与行业分化。\n首
+ 次公开/生效时间｜年历于2026年12月28日公布。表定北京
+ 时间10:00，属官方初步安排，可能调整。\n原文｜https://ww
+ w.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家地区｜
+ 中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20270816@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270816T020000Z
+SUMMARY:[A] 经济运行｜中国2027年7月工业、消费和投资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次工业、
+ 消费和投资数据的发布时间。关注工业增加值、社零、
+ 固定资产及房地产投资，并核对就业指标。\n直接影响板
+ 块与方向｜产销和投资同步改善有利于制造、可选消费
+ 与周期品；需求偏弱会压制订单与盈利。\n下一交易日关
+ 注度及依据｜高，主要需求和生产指标同步公布。\n验证
+ 信号｜工业、社零、固投和房地产投资的同比与行业分
+ 化。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间10:00，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20270916@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270916T020000Z
+SUMMARY:[A] 经济运行｜中国2027年8月工业、消费和投资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次工业、
+ 消费和投资数据的发布时间。关注工业增加值、社零、
+ 固定资产及房地产投资，并核对就业指标。\n直接影响板
+ 块与方向｜产销和投资同步改善有利于制造、可选消费
+ 与周期品；需求偏弱会压制订单与盈利。\n下一交易日关
+ 注度及依据｜高，主要需求和生产指标同步公布。\n验证
+ 信号｜工业、社零、固投和房地产投资的同比与行业分
+ 化。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间10:00，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20271020@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271020T020000Z
+SUMMARY:[S] 经济运行｜中国2027年前三季度GDP及工业、消费
+ 和投资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次GDP及工
+ 业、消费和投资数据的发布时间。同期公布季度主要行
+ 业增加值、居民收支与产能利用率。\n直接影响板块与方
+ 向｜产销和投资同步改善有利于制造、可选消费与周期
+ 品；需求偏弱会压制订单与盈利。\n下一交易日关注度及
+ 依据｜高，主要需求和生产指标同步公布。\n验证信号｜
+ 工业、社零、固投和房地产投资的同比与行业分化。\n首
+ 次公开/生效时间｜年历于2026年12月28日公布。表定北京
+ 时间10:00，属官方初步安排，可能调整。\n原文｜https://ww
+ w.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家地区｜
+ 中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20271115@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271115T020000Z
+SUMMARY:[A] 经济运行｜中国2027年10月工业、消费和投资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次工业、
+ 消费和投资数据的发布时间。关注工业增加值、社零、
+ 固定资产及房地产投资，并核对就业指标。\n直接影响板
+ 块与方向｜产销和投资同步改善有利于制造、可选消费
+ 与周期品；需求偏弱会压制订单与盈利。\n下一交易日关
+ 注度及依据｜高，主要需求和生产指标同步公布。\n验证
+ 信号｜工业、社零、固投和房地产投资的同比与行业分
+ 化。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间10:00，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-econ-20271215@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271215T020000Z
+SUMMARY:[A] 经济运行｜中国2027年11月工业、消费和投资数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次工业、
+ 消费和投资数据的发布时间。关注工业增加值、社零、
+ 固定资产及房地产投资，并核对就业指标。\n直接影响板
+ 块与方向｜产销和投资同步改善有利于制造、可选消费
+ 与周期品；需求偏弱会压制订单与盈利。\n下一交易日关
+ 注度及依据｜高，主要需求和生产指标同步公布。\n验证
+ 信号｜工业、社零、固投和房地产投资的同比与行业分
+ 化。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间10:00，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜经济运行\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20270131@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270131T013000Z
+SUMMARY:[A] 景气调查｜中国2027年1月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20270301@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270301T013000Z
+SUMMARY:[A] 景气调查｜中国2027年2月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20270331@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270331T013000Z
+SUMMARY:[A] 景气调查｜中国2027年3月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20270430@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270430T013000Z
+SUMMARY:[A] 景气调查｜中国2027年4月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20270531@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270531T013000Z
+SUMMARY:[A] 景气调查｜中国2027年5月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20270630@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270630T013000Z
+SUMMARY:[A] 景气调查｜中国2027年6月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20270731@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270731T013000Z
+SUMMARY:[A] 景气调查｜中国2027年7月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20270831@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270831T013000Z
+SUMMARY:[A] 景气调查｜中国2027年8月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20270930@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270930T013000Z
+SUMMARY:[A] 景气调查｜中国2027年9月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20271031@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271031T013000Z
+SUMMARY:[A] 景气调查｜中国2027年10月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20271130@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271130T013000Z
+SUMMARY:[A] 景气调查｜中国2027年11月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-pmi-20271231@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271231T013000Z
+SUMMARY:[A] 景气调查｜中国2027年12月官方采购经理指数
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次官方采
+ 购经理指数的发布时间。\n直接影响板块与方向｜新订单
+ 及生产扩张有利于工业链需求预期；订单转弱或库存积
+ 压会限制补库。\n下一交易日关注度及依据｜高，当月景
+ 气的早期信号。\n验证信号｜制造业及非制造业分项、新
+ 订单与从业人员指数。\n首次公开/生效时间｜年历于2026
+ 年12月28日公布。表定北京时间09:30，属官方初步安排，
+ 可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20
+ 261227_1966161.html\n国家地区｜中国　分类｜景气调查\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20270109@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270109T013000Z
+SUMMARY:[A] 物价｜中国2026年12月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20270216@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270216T013000Z
+SUMMARY:[A] 物价｜中国2027年1月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20270310@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270310T013000Z
+SUMMARY:[A] 物价｜中国2027年2月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20270409@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270409T013000Z
+SUMMARY:[A] 物价｜中国2027年3月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20270512@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270512T013000Z
+SUMMARY:[A] 物价｜中国2027年4月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20270609@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270609T013000Z
+SUMMARY:[A] 物价｜中国2027年5月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20270709@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270709T013000Z
+SUMMARY:[A] 物价｜中国2027年6月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20270809@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270809T013000Z
+SUMMARY:[A] 物价｜中国2027年7月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20270909@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270909T013000Z
+SUMMARY:[A] 物价｜中国2027年8月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20271014@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271014T013000Z
+SUMMARY:[A] 物价｜中国2027年9月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20271110@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271110T013000Z
+SUMMARY:[A] 物价｜中国2027年10月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-cpi-20271209@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271209T013000Z
+SUMMARY:[A] 物价｜中国2027年11月CPI与PPI
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次CPI与PPI
+ 的发布时间。\n直接影响板块与方向｜消费和出厂价格影
+ 响实际购买力与工业利润；需求推升价格有利于收入，
+ 成本推动涨价可能挤压下游。\n下一交易日关注度及依据
+ ｜高，两组价格指数同时公布。\n验证信号｜同比、环比
+ 、核心CPI与生产资料价格。\n首次公开/生效时间｜年历
+ 于2026年12月28日公布。表定北京时间09:30，属官方初步安
+ 排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/2026
+ 12/t20261227_1966161.html\n国家地区｜中国　分类｜物价\n最后
+ 核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20270118@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270118T013000Z
+SUMMARY:[A] 房地产｜中国2026年12月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20270221@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270221T013000Z
+SUMMARY:[A] 房地产｜中国2027年1月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20270316@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270316T013000Z
+SUMMARY:[A] 房地产｜中国2027年2月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20270416@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270416T013000Z
+SUMMARY:[A] 房地产｜中国2027年3月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20270518@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270518T013000Z
+SUMMARY:[A] 房地产｜中国2027年4月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20270615@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270615T013000Z
+SUMMARY:[A] 房地产｜中国2027年5月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20270715@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270715T013000Z
+SUMMARY:[A] 房地产｜中国2027年6月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20270816@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270816T013000Z
+SUMMARY:[A] 房地产｜中国2027年7月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20270916@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270916T013000Z
+SUMMARY:[A] 房地产｜中国2027年8月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20271020@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271020T013000Z
+SUMMARY:[A] 房地产｜中国2027年9月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20271115@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271115T013000Z
+SUMMARY:[A] 房地产｜中国2027年10月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-house-20271215@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271215T013000Z
+SUMMARY:[A] 房地产｜中国2027年11月70城商品住宅销售价格
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次70城商
+ 品住宅销售价格的发布时间。\n直接影响板块与方向｜房
+ 价企稳有助于开发商去化和银行抵押物预期；新房与二
+ 手房继续下跌会增加回款压力。\n下一交易日关注度及依
+ 据｜中，可核验城市间去化分化。\n验证信号｜分线城市
+ 新房及二手房环比、上涨城市数。\n首次公开/生效时间
+ ｜年历于2026年12月28日公布。表定北京时间09:30，属官方
+ 初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw/tjxw/
+ tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类｜房
+ 地产\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20270127@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270127T013000Z
+SUMMARY:[A] 企业盈利｜中国2026年全年规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20270327@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270327T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年1—2月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20270427@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270427T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年3月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20270527@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270527T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年4月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20270627@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270627T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年5月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20270727@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270727T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年6月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20270827@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270827T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年7月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20270927@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270927T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年8月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20271027@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271027T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年9月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20271127@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271127T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年10月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-profit-20271227@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271227T013000Z
+SUMMARY:[A] 企业盈利｜中国2027年11月规上工业企业利润
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规上工
+ 业企业利润的发布时间。\n直接影响板块与方向｜利润改
+ 善可支持再投资；成本挤压或利润集中于少数行业可能
+ 限制改善面。\n下一交易日关注度及依据｜高，直接检验
+ 工业盈利。\n验证信号｜单月及累计同比、营收利润率和
+ 行业贡献。\n首次公开/生效时间｜年历于2026年12月28日公
+ 布。表定北京时间09:30，属官方初步安排，可能调整。\n
+ 原文｜https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.ht
+ ml\n国家地区｜中国　分类｜企业盈利\n最后核验｜2026-12-
+ 29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-annual-20270228@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270228T013000Z
+SUMMARY:[B] 年度统计｜中国2026年国民经济和社会发展统计
+ 公报
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次国民经
+ 济和社会发展统计公报的发布时间。\n直接影响板块与方
+ 向｜年度总量与结构数据可修正行业基准；若主要指标
+ 与已发数据一致，市场新增信息有限。\n下一交易日关注
+ 度及依据｜中，关注年度细项。\n验证信号｜人口、就业
+ 、产业结构及与先前公布口径的差异。\n首次公开/生效
+ 时间｜年历于2026年12月28日公布。表定北京时间09:30，属
+ 官方初步安排，可能调整。\n原文｜https://www.stats.gov.cn/xw
+ /tjxw/tzgg/202612/t20261227_1966161.html\n国家地区｜中国　分类
+ ｜年度统计\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-culture-20270129@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270129T013000Z
+SUMMARY:[B] 文化产业｜中国2026年全年规模以上文化企业经
+ 营数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规模以
+ 上文化企业经营数据的发布时间。\n直接影响板块与方向
+ ｜文化服务和内容企业收入回升有利于板块需求判断；
+ 样本结构变化或低利润业务增长可能限制利润改善。\n下
+ 一交易日关注度及依据｜中，季度数据可检验行业需求
+ 。\n验证信号｜营业收入、业务类型、可比增速与样本范
+ 围。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间09:30，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜文化产业\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-culture-20270429@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270429T013000Z
+SUMMARY:[B] 文化产业｜中国2027年一季度规模以上文化企业
+ 经营数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规模以
+ 上文化企业经营数据的发布时间。\n直接影响板块与方向
+ ｜文化服务和内容企业收入回升有利于板块需求判断；
+ 样本结构变化或低利润业务增长可能限制利润改善。\n下
+ 一交易日关注度及依据｜中，季度数据可检验行业需求
+ 。\n验证信号｜营业收入、业务类型、可比增速与样本范
+ 围。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间09:30，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜文化产业\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-culture-20270730@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20270730T013000Z
+SUMMARY:[B] 文化产业｜中国2027年上半年规模以上文化企业
+ 经营数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规模以
+ 上文化企业经营数据的发布时间。\n直接影响板块与方向
+ ｜文化服务和内容企业收入回升有利于板块需求判断；
+ 样本结构变化或低利润业务增长可能限制利润改善。\n下
+ 一交易日关注度及依据｜中，季度数据可检验行业需求
+ 。\n验证信号｜营业收入、业务类型、可比增速与样本范
+ 围。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间09:30，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜文化产业\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nbs-culture-20271029@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20271029T013000Z
+SUMMARY:[B] 文化产业｜中国2027年前三季度规模以上文化企
+ 业经营数据
+DESCRIPTION:新增变化｜国家统计局年度计划列出本次规模以
+ 上文化企业经营数据的发布时间。\n直接影响板块与方向
+ ｜文化服务和内容企业收入回升有利于板块需求判断；
+ 样本结构变化或低利润业务增长可能限制利润改善。\n下
+ 一交易日关注度及依据｜中，季度数据可检验行业需求
+ 。\n验证信号｜营业收入、业务类型、可比增速与样本范
+ 围。\n首次公开/生效时间｜年历于2026年12月28日公布。表
+ 定北京时间09:30，属官方初步安排，可能调整。\n原文｜h
+ ttps://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html\n国家
+ 地区｜中国　分类｜文化产业\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-tariff-plan-2027@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[A][中性] 关税政策｜税委会公布2027年关税调整方案
+DESCRIPTION:新增变化｜936项商品适用低于最惠国税率的进口
+ 暂定税率，其中既有延续项目，也有调整；部分商品恢
+ 复最惠国税率。受益和承压集中于具体税号，短期大盘
+ 判断中性。 研判日期为2026-12-29。\n直接影响板块与方向
+ ｜燃料电池用气体扩散层、人工晶状体等进口税负下降
+ ，有利于相关下游；液晶玻璃基板等恢复最惠国税率，
+ 国产替代品与进口使用方受到相反影响。\n下一交易日关
+ 注度及依据｜高，元旦起直接改变报关成本。\n验证信号
+ ｜对照税号、用途、原产地及企业进口占比核实成本变
+ 化。\n首次公开/生效时间｜公告落款12月25日，官网12月28
+ 日发布，1月1日实施。发布时分待核。\n原文｜https://gss.m
+ of.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm\nhttps://gss.mof.g
+ ov.cn/gzdt/zhengcejiedu/202612/t20261228_4007459.htm\nhttps://gss.mof.gov.
+ cn/gzdt/zhengcefabu/202612/P020261228401057290284.pdf\n国家地区｜中
+ 国　分类｜关税政策\n最后核验｜2026-12-29
+URL:https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-tariff-apply-2027@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[A] 关税实施｜2027年进出口税则调整开始适用
+DESCRIPTION:新增变化｜税率和税目进入适用期，按12月28日
+ 已公开方案跟踪报关执行。\n直接影响板块与方向｜燃料
+ 电池用气体扩散层、人工晶状体等进口税负下降，有利
+ 于相关下游；液晶玻璃基板等恢复最惠国税率，国产替
+ 代品与进口使用方受到相反影响。\n下一交易日关注度及
+ 依据｜高，企业可核算首批报关的适用税率。\n验证信号
+ ｜实际报关税号、完税价格及到岸成本。\n首次公开/生
+ 效时间｜2027年1月1日实施，按日期记录。\n原文｜https://g
+ ss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm\nhttps://gss.m
+ of.gov.cn/gzdt/zhengcejiedu/202612/t20261228_4007459.htm\nhttps://gss.mof.
+ gov.cn/gzdt/zhengcefabu/202612/P020261228401057290284.pdf\n国家地区｜
+ 中国　分类｜关税实施\n最后核验｜2026-12-29
+URL:https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm
+TRANSP:TRANSPARENT
+RELATED-TO:cn-tariff-plan-2027@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nia-online-expansion@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[B][中性] 出境旅游政策｜出入境证件全程网办试点
+ 由50城扩至102地
+DESCRIPTION:新增变化｜新增52个城市或地区，增加过期证件
+ 重新申办及申办港澳通行证时同步办理旅游签注。便利
+ 适用人群，对大盘增量有限。 研判日期为2026-12-29。\n直
+ 接影响板块与方向｜港澳商旅、航空及办证服务环节可
+ 能受益于时间成本下降；新增客流取决于运力和实际出
+ 行需求。\n下一交易日关注度及依据｜中，范围和新业务
+ 可核对。\n验证信号｜新覆盖城市线上申请量、签注量及
+ 港澳客流。\n首次公开/生效时间｜12月28日发布，2027年1
+ 月1日起实施。\n原文｜https://www.nia.gov.cn/n741440/n741542/c1833
+ 288/content.html\n国家地区｜中国　分类｜出境旅游政策\n最
+ 后核验｜2026-12-29
+URL:https://www.nia.gov.cn/n741440/n741542/c1833288/content.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nia-online-start@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[B] 出境旅游政策｜102地启用扩大后的出入境证件网
+ 办范围
+DESCRIPTION:新增变化｜符合条件的试点地区16周岁以上户籍
+ 居民可在境内线上办理。登记备案国家工作人员及现役
+ 军人除外。\n直接影响板块与方向｜港澳商旅、航空及办
+ 证服务环节可能受益于时间成本下降；新增客流取决于
+ 运力和实际出行需求。\n下一交易日关注度及依据｜中，
+ 元旦可核验服务开放情况。\n验证信号｜平台受理范围、
+ 签注联办、实际办理量。\n首次公开/生效时间｜12月28日
+ 公告，1月1日实施，日期确认。\n原文｜https://www.nia.gov.cn
+ /n741440/n741542/c1833288/content.html\n国家地区｜中国　分类｜
+ 出境旅游政策\n最后核验｜2026-12-29
+URL:https://www.nia.gov.cn/n741440/n741542/c1833288/content.html
+TRANSP:TRANSPARENT
+RELATED-TO:cn-nia-online-expansion@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nia-talent-hkmo-national@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[B][中性] 跨境往来｜往来港澳人才签注推广至全国
+DESCRIPTION:新增变化｜政策由试点推广至全国，六类合资格
+ 人才可申请1年、3年或5年有效的多次签注，每次在港澳
+ 停留最长30天。覆盖限定人群，短期大盘中性。 研判日
+ 期为2026-12-29。\n直接影响板块与方向｜港澳商旅、航空
+ 及办证服务环节可能受益于时间成本下降；新增客流取
+ 决于运力和实际出行需求。\n下一交易日关注度及依据｜
+ 中，跨境交流有新的可执行办理渠道。\n验证信号｜人才
+ 签注签发量、会展与跨境专业服务需求。\n首次公开/生
+ 效时间｜12月28日公开并同日实施。\n原文｜https://www.nia.g
+ ov.cn/n741440/n741542/c1833368/content.html\n国家地区｜中国内地
+ 、香港、澳门　分类｜跨境往来\n最后核验｜2026-12-29
+URL:https://www.nia.gov.cn/n741440/n741542/c1833368/content.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-gdp-final-2025@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART:20261228T013000Z
+SUMMARY:[A][中性] GDP核算｜2025年实际增速最终核实为5.0%
+DESCRIPTION:新增变化｜2025年GDP现价总量核定为1400573亿元，
+ 比初核减少1306亿元；实际增速仍为5.0%。此次修订历史基
+ 数，未改变实际增长判断。 研判日期为2026-12-29。\n直接
+ 影响板块与方向｜名义口径调整会改变行业占比及比较
+ 基数，未直接改变当期企业订单或现金流。\n下一交易日
+ 关注度及依据｜中，实际增速已在前期公布。\n验证信号
+ ｜对照行业增加值修订及后续年度核算。\n首次公开/生
+ 效时间｜国家统计局12月28日北京时间09:30发布。\n原文｜
+ https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html\n国家地
+ 区｜中国　分类｜GDP核算\n最后核验｜2026-12-29
+URL:https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nea-charging-20261228@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[B][中性] 新能源基础设施｜能源局披露充电设施突
+ 破2600万个
+DESCRIPTION:新增变化｜国家能源局披露充电设施总量突破260
+ 0万个，公共充电设施单枪平均功率超过50千瓦，并部署
+ 清退低效停运设施及深化车网互动试点。总量增长与运
+ 营利润仍有距离，大盘短期中性。 研判日期为2026-12-29。
+ \n直接影响板块与方向｜快充设备、电网接入及运维服务
+ 有更新需求；低利用率站点面临退出压力。\n下一交易日
+ 关注度及依据｜中，功率与存量规模已披露，改造订单
+ 仍待核实。\n验证信号｜单枪利用率、改造招标、试点项
+ 目和运营商现金流。\n首次公开/生效时间｜12月25日开会
+ ，28日官网刊发，按披露日记录。\n原文｜https://www.nea.gov
+ .cn/20261228/b55bf036ad184b848f5884faeb1f4389/c.html\n国家地区｜中
+ 国　分类｜新能源基础设施\n最后核验｜2026-12-29
+URL:https://www.nea.gov.cn/20261228/b55bf036ad184b848f5884faeb1f4389/c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-itc-semaglutide-dn3961@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[B][中性] 医药贸易｜美国就司美格鲁肽进口投诉征
+ 求公共利益意见
+DESCRIPTION:新增变化｜美国联邦公报刊登DN 3961收件通知。
+ 诺和诺德方面请求排除令等救济，涉及多家中国供应商
+ 。当前是征求意见阶段，尚无排除令，风险集中于涉案
+ 供应商。 研判日期为2026-12-29。\n直接影响板块与方向｜
+ 对美销售原料药及相关产品的企业面临法律成本和客户
+ 观望；若未获救济，销售影响可能有限。\n下一交易日关
+ 注度及依据｜中，公开意见期开始，有明确程序节点。\n
+ 验证信号｜USITC是否正式立案、调查范围、最终救济与企
+ 业公告。\n首次公开/生效时间｜12月18日提交投诉，22日
+ 委员会通知，28日刊登联邦公报；书面意见期限为刊登后
+ 8个日历日。\n原文｜https://www.govinfo.gov/content/pkg/FR-2026-12-
+ 28/html/2026-26363.htm\nhttps://www.usitc.gov/secretary/fed_reg_notices/33
+ 7/dn_3961_notice12222026sgl.pdf\n国家地区｜美国、中国　分类
+ ｜医药贸易\n最后核验｜2026-12-29
+URL:https://www.govinfo.gov/content/pkg/FR-2026-12-28/html/2026-26363.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-eswin-wuhan-expansion@a-share-macro-calendar
+DTSTAMP:20261228T174613Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:[B][中性] 半导体材料｜西安奕材董事会批准武汉硅
+ 材料基地扩产
+DESCRIPTION:新增变化｜拟追加约60亿元建设12英寸硅片产能
+ 。武汉原项目与扩产项目合计规划月产超100万片，资本
+ 金20亿元，其余约40亿元拟通过贷款等方式解决。规模属
+ 投资计划，大盘短期中性。 研判日期为2026-12-29。\n直接
+ 影响板块与方向｜晶圆设备、材料供应商可能获得建设
+ 订单；融资和产能爬坡也可能推迟收益或增加行业供给
+ 压力。\n下一交易日关注度及依据｜中，董事会已通过，
+ 仍需跟踪资金和工程进度。\n验证信号｜融资落地、设备
+ 招投标、客户认证和良率。\n首次公开/生效时间｜12月25
+ 日董事会通过，公告列示日期26日；按决议日记录。\n原
+ 文｜https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STO
+ CK/2026/2026-12/2026-12-26/692B3AD95E-11274D04FBDA946F592F85F98A969BEA.PDF
+ \n国家地区｜中国湖北　分类｜半导体材料\n最后核验｜2
+ 026-12-29
+URL:https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/
+ 2026/2026-12/2026-12-26/692B3AD95E-11274D04FBDA946F592F85F98A969BEA.PDF
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
