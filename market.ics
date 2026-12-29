@@ -6700,34 +6700,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-mab-prices-opening-20261229@a-share-macro-calendar
-DTSTAMP:20261227T175457Z
-SEQUENCE:1
+DTSTAMP:20261229T174741Z
+SEQUENCE:2
 DTSTART:20261229T013000Z
-SUMMARY:[B] 药品集采｜全国单抗联盟首阶段报价公开
-DESCRIPTION:新增变化｜联盟补充现场签到要求，并于12月27
- 日完成一次资格复核。首阶段报价尚待公开。\n直接影响
- 板块与方向｜仿制生物药参与企业面临降价压力，中选
- 者可能借采购量扩大份额；对利润的净影响取决于降幅
- 和约定量。\n下一交易日关注度及依据｜高，开标将首次
- 提供企业报价。\n验证信号｜核对公开报价、拟中选名单
- 及后续执行文件。\n首次公开/生效时间｜北京时间12月29
- 日07:55签到，08:00开始接收申报材料，09:30截止并开始公
- 开报价。\n原文｜https://www.ahyycg.cn/detail/categoryDetail.html?id
- =4462\nhttps://www.ahyycg.cn/detail/categoryDetail.html?id=4463\n国家地
- 区｜中国　分类｜药品集采\n最后核验｜2026-12-28\n\n此前
- 记录｜新增变化｜首阶段公开企业报价并按规则一产生
- 拟中选结果。后续阶段的时间和地点由现场安排。\n直接
- 影响板块与方向｜报价降幅影响药企毛利和竞争格局；
- 销量兑现取决于最终中选及采购分配。\n下一交易日关注
- 度及依据｜高。价格、拟中选企业是可观察的实质进展
- 。\n验证信号｜公开报价、拟中选公示、最终中选结果和
- 执行文件。\n首次公开/生效时间｜12月18日正式采购文件
- 明确，12月29日北京时间08:00收件，09:30截止并开始首阶段
- 公开报价。\n原文｜https://www.ahyycg.cn/upload/2026/12-19/16-24-22
- 04911353189685.pdf\nhttps://www.ahyycg.cn/detail/categoryDetail.html?id=44
- 58\n国家地区｜中国\n分类｜药品集采报价\n最后核验｜202
- 6-12-23
-URL:https://www.ahyycg.cn/detail/categoryDetail.html?id=4462
+SUMMARY:[B][中性] 药品集采｜全国单抗联盟开标，24家企业45
+ 个产品拟中选
+DESCRIPTION:新增变化｜8个品种全部采购成功，25家企业50个
+ 产品投标，24家企业45个产品拟中选。7000余家机构申报需
+ 求逾1460万支。医保局以贝伐珠单抗每月6支举例，药费约
+ 由6600元降至2500元。价格与覆盖面的变化集中于特定药品
+ ，大盘短期中性。 研判日期为2026-12-30。\n直接影响板块
+ 与方向｜患者负担有望下降，中选企业以量补价程度取
+ 决于分配和履约；落选企业的院内份额承压。\n下一交易
+ 日关注度及依据｜高，公示表可逐品种核对。\n验证信号
+ ｜核对异议处理、最终名单、执行价及医院采购量。\n首
+ 次公开/生效时间｜12月29日09:30为公开报价开始时间，同
+ 日发布拟中选名单；公示至1月4日。预计2027年6月底前患
+ 者可用上中选药品，具体执行日待核。\n原文｜https://www.
+ nhsa.gov.cn/art/2026/12/29/art_14_23797.html\nhttps://www.ahyycg.cn/detail
+ /categoryDetail.html?id=4470\nhttps://www.ahyycg.cn/upload/2026/12-29/19-0
+ 1-290073-1931568520.pdf\n国家地区｜中国　分类｜药品集采\n
+ 最后核验｜2026-12-30\n\n此前记录｜新增变化｜联盟补充现
+ 场签到要求，并于12月27日完成一次资格复核。首阶段报
+ 价尚待公开。\n直接影响板块与方向｜仿制生物药参与企
+ 业面临降价压力，中选者可能借采购量扩大份额；对利
+ 润的净影响取决于降幅和约定量。\n下一交易日关注度及
+ 依据｜高，开标将首次提供企业报价。\n验证信号｜核对
+ 公开报价、拟中选名单及后续执行文件。\n首次公开/生
+ 效时间｜北京时间12月29日07:55签到，08:00开始接收申报材
+ 料，09:30截止并开始公开报价。\n原文｜https://www.ahyycg.cn/
+ detail/categoryDetail.html?id=4462\nhttps://www.ahyycg.cn/detail/categoryD
+ etail.html?id=4463\n国家地区｜中国　分类｜药品集采\n最后
+ 核验｜2026-12-28\n\n此前记录｜新增变化｜首阶段公开企业
+ 报价并按规则一产生拟中选结果。后续阶段的时间和地
+ 点由现场安排。\n直接影响板块与方向｜报价降幅影响药
+ 企毛利和竞争格局；销量兑现取决于最终中选及采购分
+ 配。\n下一交易日关注度及依据｜高。价格、拟中选企业
+ 是可观察的实质进展。\n验证信号｜公开报价、拟中选公
+ 示、最终中选结果和执行文件。\n首次公开/生效时间｜12
+ 月18日正式采购文件明确，12月29日北京时间08:00收件，09:
+ 30截止并开始首阶段公开报价。\n原文｜https://www.ahyycg.cn/
+ upload/2026/12-19/16-24-2204911353189685.pdf\nhttps://www.ahyycg.cn/detail
+ /categoryDetail.html?id=4458\n国家地区｜中国\n分类｜药品集采
+ 报价\n最后核验｜2026-12-23
+URL:https://www.nhsa.gov.cn/art/2026/12/29/art_14_23797.html
 RELATED-TO:cn-mab-tender-20261218@a-share-macro-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -8651,24 +8667,36 @@ URL:https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_c1ff61da60e549
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-legged-robots-effective-20261229@a-share-macro-calendar
-DTSTAMP:20261225T172647Z
-SEQUENCE:0
+DTSTAMP:20261229T174741Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 TRANSP:TRANSPARENT
-SUMMARY:[B] 出口管制｜部分腿式机器人相关物项出口许可生
- 效
-DESCRIPTION:新增变化｜第63号公告将列明的部分腿式机器人
- 、部件及相关软件和技术纳入出口许可管理。\n直接影响
- 板块与方向｜涉及清单的整机与部件出口商承担许可和
- 交期成本；境内业务、清单外产品敞口不同。大盘短期
- 直接影响集中于少数产业链。\n下一交易日关注度及依据
- ｜中，临近实施，海外交付节奏可供核验。\n验证信号｜
- 企业披露的许可、出口交付和订单变化。\n首次公开/生
- 效时间｜北京时间2026-11-30 20:00公开，12-29起实施，未列
- 实施时刻。\n原文｜https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/
- 2026/art_c1ff61da60e54900b03d5f80359d4e50.html\n国家地区｜中国　
- 分类｜出口管制\n最后核验｜2026-12-26
+SUMMARY:[B][中性] 出口管制｜清单所列腿式机器人相关物项
+ 出口许可生效
+DESCRIPTION:新增变化｜第63号公告按原定日期生效，新增适
+ 用环节是出口报批。政策范围11月已公开，本次没有核到
+ 新增范围或许可结果，对大盘短期中性。 研判日期为2026
+ -12-30。\n直接影响板块与方向｜列入清单的整机和部件出
+ 口企业面临合规及交期成本，其他产品受影响程度取决
+ 于是否符合公告条件。\n下一交易日关注度及依据｜中，
+ 实施后可核对出口许可和企业交付。\n验证信号｜主管部
+ 门后续公告、公司披露及订单履约。\n首次公开/生效时
+ 间｜11月30日20:00公告，12月29日生效，未列具体时分。\n
+ 原文｜https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_c1ff61da
+ 60e54900b03d5f80359d4e50.html\n国家地区｜中国　分类｜出口管
+ 制\n最后核验｜2026-12-30\n\n此前记录｜新增变化｜第63号
+ 公告将列明的部分腿式机器人、部件及相关软件和技术
+ 纳入出口许可管理。\n直接影响板块与方向｜涉及清单的
+ 整机与部件出口商承担许可和交期成本；境内业务、清
+ 单外产品敞口不同。大盘短期直接影响集中于少数产业
+ 链。\n下一交易日关注度及依据｜中，临近实施，海外交
+ 付节奏可供核验。\n验证信号｜企业披露的许可、出口交
+ 付和订单变化。\n首次公开/生效时间｜北京时间2026-11-30 
+ 20:00公开，12-29起实施，未列实施时刻。\n原文｜https://www
+ .mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_c1ff61da60e54900b03d5f80359d
+ 4e50.html\n国家地区｜中国　分类｜出口管制\n最后核验｜2
+ 026-12-26
 URL:https://www.mofcom.gov.cn/zcfb/blgg/gg/2026/art/2026/art_c1ff61da60e549
  00b03d5f80359d4e50.html
 RELATED-TO:cn-legged-robots-notice-20261130@a-share-macro-calendar
@@ -11343,6 +11371,676 @@ DESCRIPTION:新增变化｜拟追加约60亿元建设12英寸硅片产能
  026-12-29
 URL:https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/
  2026/2026-12/2026-12-26/692B3AD95E-11274D04FBDA946F592F85F98A969BEA.PDF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-mab-objections-20270104@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270104T090000Z
+SUMMARY:[B] 药品集采｜全国单抗联盟拟中选结果异议受理结
+ 束
+DESCRIPTION:新增变化｜联盟明确公示及受理期间；申诉需提
+ 交有效证据。\n直接影响板块与方向｜异议处理可能改变
+ 个别产品采购资格；若名单维持，后续关注执行价与份
+ 额。\n下一交易日关注度及依据｜中，公示结束后可核查
+ 正式结果。\n验证信号｜最终公告相对拟中选表的变动。
+ \n首次公开/生效时间｜公告12月29日，受理末日1月4日，
+ 北京时间下午14:30—17:00。\n原文｜https://www.nhsa.gov.cn/art/2
+ 026/12/29/art_14_23797.html\nhttps://www.ahyycg.cn/detail/categoryDetail.h
+ tml?id=4470\nhttps://www.ahyycg.cn/upload/2026/12-29/19-01-290073-19315685
+ 20.pdf\n国家地区｜中国　分类｜药品集采\n最后核验｜2026
+ -12-30
+URL:https://www.nhsa.gov.cn/art/2026/12/29/art_14_23797.html
+TRANSP:TRANSPARENT
+RELATED-TO:cn-mab-prices-opening-20261229@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-two-renewals-2027-policy@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20261229T095953Z
+SUMMARY:[S][利好] 扩内需政策｜2027年“两新”补助明确，新
+ 增新能源车直接购新支持
+DESCRIPTION:新增变化｜设备更新延续，消费补助重新集中于
+ 三类。新能源乘用车和新能源皮卡直接购新按车价6%、最
+ 高1.3万元补助；报废、置换分别为12%、8%，上限2万、1.5
+ 万元。无旧车家庭也可受益，短期支持内需预期。 研判
+ 日期为2026-12-30。\n直接影响板块与方向｜整车和清洁机
+ 器人渠道直接受益；扫地、擦窗机器人按售价15%、单件
+ 最高500元。手机和传统大家电未列入本年度全国消费品
+ 附件，部分地区另有支持。\n下一交易日关注度及依据｜
+ 高，收盘后公布，次日可观察品类间订单分化。\n验证信
+ 号｜分地区实施细则、申领条件与核销量；核对补助是
+ 否被零售价格调整抵消。\n首次公开/生效时间｜文件落
+ 款12月28日，发改委通知页发布元数据为12月29日北京时间
+ 17:59:53。各地申领开放时间另查。\n原文｜https://www.ndrc.go
+ v.cn/xwdt/tzgg/202612/t20261229_1410919.html\nhttps://www.ndrc.gov.cn/xwdt
+ /tzgg/202612/P020261229674372709351.pdf\nhttps://www.xinhuanet.com/2026122
+ 9/2ed69e2a5a3846c9ab0eca4c7e3b1d47/c.html\n国家地区｜中国　分类
+ ｜扩内需政策\n最后核验｜2026-12-30
+URL:https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261229_1410919.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-shenzhen-premium-20261229@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20261229T035100Z
+SUMMARY:[B][中性] 地方消费｜深圳公布汽车及高价电子产品
+ 购新补贴安排
+DESCRIPTION:新增变化｜市政府门户披露2027年安排，符合条
+ 件的手机、平板、智能手表或手环、智能眼镜，售价超
+ 过6000元每件补500元，每人每类一次。汽车覆盖新能源及
+ 符合国六标准的燃油乘用车新车。地方政策对大盘短期
+ 中性。 研判日期为2026-12-30。\n直接影响板块与方向｜高
+ 价数码零售和汽车经销商获客成本可能下降；低价产品
+ 不满足该数码门槛，跨区消费转移会减少净增量。\n下一
+ 交易日关注度及依据｜中，首批核销将检验真实需求。\n
+ 验证信号｜商户名单、补贴申领入口、订单和核销数据
+ 。\n首次公开/生效时间｜记者12月28日从市商务局获悉；
+ 市政府门户29日11:51刊载，1月1日起执行汽车和电子产品
+ 补贴。\n原文｜https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post
+ _13132862.html\nhttps://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_131
+ 33261.html\n国家地区｜中国深圳　分类｜地方消费\n最后核
+ 验｜2026-12-30
+URL:https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13132862.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-shenzhen-premium-start@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[B] 地方消费｜深圳汽车及电子产品购新补贴启动
+DESCRIPTION:新增变化｜按市政府安排进入购新补贴期。数码
+ 门槛为成交价超过6000元，符合条件的新品每件补500元。\
+ n直接影响板块与方向｜有望带动当地门店客流；客单价
+ 门槛、资金及渠道覆盖会限制实际转化。\n下一交易日关
+ 注度及依据｜中，关注元旦首批办理。\n验证信号｜报名
+ 商户、申领记录和新车登记。\n首次公开/生效时间｜市
+ 政府12月29日披露，1月1日起实施，未公布统一开放时分
+ 。\n原文｜https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13132
+ 862.html\nhttps://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13133261.
+ html\n国家地区｜中国深圳　分类｜地方消费\n最后核验｜
+ 2026-12-30
+URL:https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13132862.html
+TRANSP:TRANSPARENT
+RELATED-TO:cn-shenzhen-premium-20261229@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-star-mm-rule-20261229@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[A][中性] 交易制度｜上交所修订科创板做市义务评
+ 价及账户管理
+DESCRIPTION:新增变化｜上交所发布修订版做市指南，调整义
+ 务评价和账户管理。现有20家做市商服务276只股票。规则
+ 作用集中于交易质量，未直接改变上市公司盈利。 研判
+ 日期为2026-12-30。\n直接影响板块与方向｜做市券商需调
+ 整账户与报价管理；持续报价有望改善价差和深度，实
+ 际效果取决于参与度。\n下一交易日关注度及依据｜中，
+ 制度已经发布，实施前仍有准备期。\n验证信号｜实施后
+ 做市覆盖数、双边价差和订单簿深度。\n首次公开/生效
+ 时间｜12月29日发布，自2027年3月21日起实施。公告未列时
+ 分。\n原文｜https://www.sse.com.cn/lawandrules/guide2025/stock/jyglyw
+ znylc/zn/c/c_20261229_10842774.shtml\nhttps://www.sse.com.cn/aboutus/media
+ center/hotandd/c/c_20261229_10842782.shtml\n国家地区｜中国　分类
+ ｜交易制度\n最后核验｜2026-12-30
+URL:https://www.sse.com.cn/lawandrules/guide2025/stock/jyglywznylc/zn/c/c_2
+ 0261229_10842774.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-star-mm-rule-effective@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:[A] 交易制度｜修订版科创板股票做市指南施行
+DESCRIPTION:新增变化｜2022年版指南同时废止，按新规进入
+ 适用期。\n直接影响板块与方向｜做市券商履行修订后的
+ 报价与账户要求；流动性改善幅度取决于实际报价。\n下
+ 一交易日关注度及依据｜中，观察下一交易日执行情况
+ 。\n验证信号｜做市商报价连续性、价差与深度。\n首次
+ 公开/生效时间｜上证函〔2026〕4376号明确3月21日起施行
+ ，记录法定日期。\n原文｜https://www.sse.com.cn/lawandrules/guid
+ e2025/stock/jyglywznylc/zn/c/c_20261229_10842774.shtml\nhttps://www.sse.co
+ m.cn/aboutus/mediacenter/hotandd/c/c_20261229_10842782.shtml\n国家地区
+ ｜中国　分类｜交易制度\n最后核验｜2026-12-30
+URL:https://www.sse.com.cn/lawandrules/guide2025/stock/jyglywznylc/zn/c/c_2
+ 0261229_10842774.shtml
+TRANSP:TRANSPARENT
+RELATED-TO:cn-star-mm-rule-20261229@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-tourism-va-2025@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20261229T070000Z
+SUMMARY:[B][中性] 旅游消费｜2025年旅游及相关产业增加值占
+ GDP的4.48%
+DESCRIPTION:新增变化｜2025年增加值62714亿元，占GDP的4.48%，
+ 同比提高0.13个百分点。属于历史年度核算，本期未披露
+ 元旦客流或新订单，对大盘短期中性。 研判日期为2026-12
+ -30。\n直接影响板块与方向｜旅游业占相关产业增加值91.
+ 6%，景区、交通、住宿的盈利仍取决于最新客流与人均消
+ 费。\n下一交易日关注度及依据｜低，15:00公布，不能解
+ 释当日较早的股价变化。\n验证信号｜节假日接待量、酒
+ 店入住率及人均消费。\n首次公开/生效时间｜统计局12月
+ 29日北京时间15:00发布。\n原文｜https://www.stats.gov.cn/sj/zxfb
+ /202612/t20261229_1966199.html\n国家地区｜中国　分类｜旅游消
+ 费\n最后核验｜2026-12-30
+URL:https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-bci-research-open@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20261229T000000Z
+SUMMARY:[B][中性] 脑机接口｜国家重点研发计划脑健康专项
+ 开始受理申报
+DESCRIPTION:新增变化｜国家重点研发计划开放脑机接口新技
+ 术及产业化应用项目申报，形成研发资助申请入口。具
+ 体立项、经费分配和商业订单尚待确定。 研判日期为2026
+ -12-30。\n直接影响板块与方向｜具备研发条件的医疗器械
+ 企业、医院和研究机构可组队申报；未立项或临床验证
+ 不足将限制产业化。\n下一交易日关注度及依据｜中，开
+ 通申报为可核验进展。\n验证信号｜申报联合体、后续立
+ 项及经费公告。\n首次公开/生效时间｜指南12月23日发布
+ ，北京12月28日转发；12月29日北京时间08:00开始受理。\n
+ 原文｜https://service.most.gov.cn/kjjh_tztg_all/20261223/5981.html\nhtt
+ ps://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261229_5025271.html
+ \n国家地区｜中国　分类｜脑机接口\n最后核验｜2026-12-30
+URL:https://service.most.gov.cn/kjjh_tztg_all/20261223/5981.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-bci-research-close@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270122T080000Z
+SUMMARY:[B] 脑机接口｜国家重点研发计划脑健康专项申报截
+ 止
+DESCRIPTION:新增变化｜申报单位线上提交截止，推荐单位另
+ 有审核窗口。\n直接影响板块与方向｜完整申报可进入推
+ 荐评审，获资助及转化仍取决于评审结果与临床进度。\n
+ 下一交易日关注度及依据｜中，关注联合申报及后续立
+ 项名单。\n验证信号｜推荐情况、立项公示和资助规模。
+ \n首次公开/生效时间｜项目申报截止于1月22日北京时间16
+ :00，推荐单位1月27日16:00前确认。\n原文｜https://service.mos
+ t.gov.cn/kjjh_tztg_all/20261223/5981.html\nhttps://www.beijing.gov.cn/zhen
+ gce/zhengcefagui/202612/t20261229_5025271.html\nhttps://kjj.wuhan.gov.cn/z
+ zzq/zzzq_tzgg/202612/t20261225_2903416.shtml\n国家地区｜中国　分
+ 类｜脑机接口\n最后核验｜2026-12-30
+URL:https://service.most.gov.cn/kjjh_tztg_all/20261223/5981.html
+TRANSP:TRANSPARENT
+RELATED-TO:cn-bci-research-open@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nmpa-review-20261227@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:[B][中性] 医药监管｜药监局审议通过中药审评、罕
+ 见病及儿童用药独占期等文件
+DESCRIPTION:新增变化｜会议通过三项文件，涵盖中药创新药
+ 优先审评、罕见病和儿童用药市场独占期、脑机接口医
+ 疗器械创新。程序进展明确，各项具体实施日和个别药
+ 品资格仍待正式文件。 研判日期为2026-12-30。\n直接影响
+ 板块与方向｜创新中药和小人群用药研发方有望改善审
+ 评效率与回报预期，后进入者可能面临竞争限制；脑机
+ 接口器械仍需临床和注册验证。\n下一交易日关注度及依
+ 据｜中，下一验证点是实施文本。\n验证信号｜独占资格
+ 、适用条件、审评时限及执行公告。\n首次公开/生效时
+ 间｜12月27日会议通过，28日已有公开报道，药监局信息
+ 中心29日转发原通稿。按会议日期记录。\n原文｜https://ww
+ w.nmpaic.org.cn/yjzxyw/202612/t20261229_431826.html\n国家地区｜中国
+ 　分类｜医药监管\n最后核验｜2026-12-30
+URL:https://www.nmpaic.org.cn/yjzxyw/202612/t20261229_431826.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-mthreads-mdc-20261229@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261231
+SUMMARY:[B][中性] 国产算力｜摩尔线程MUSA开发者大会与新一
+ 代GPU产品披露
+DESCRIPTION:新增变化｜公司披露拟发布MTT S6000、T1000等产品
+ 及十万卡级技术方案。公告明确仅在客户技术对接和需
+ 求沟通阶段，新产品尚无销售收入。对大盘的直接盈利
+ 影响有限。 研判日期为2026-12-30。\n直接影响板块与方向
+ ｜国产GPU、服务器与软件生态可获适配机会；技术方案
+ 仍需商业验证，不能换算为交付卡数。\n下一交易日关注
+ 度及依据｜高，有公司公告和为期两日的开发者大会。\n
+ 验证信号｜真实订单、量产交付、客户测试与收入确认
+ 。\n首次公开/生效时间｜会期12月29—30日，11月11日官宣
+ 。新品公告日期12月29日，大会整体按当地日期窗口记录
+ 。\n原文｜https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532
+ .PDF\nhttps://mthreads.com/news/366\n国家地区｜中国　分类｜国
+ 产算力\n最后核验｜2026-12-30
+URL:https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-space-launches-20261229@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[B][中性] 商业航天｜国家航天局披露年内商业航天
+ 发射66次
+DESCRIPTION:新增变化｜截至12月29日披露，2026年航天发射99
+ 次，其中商业航天66次；2025年度商业发射50次。频次提升
+ 支持产业活跃度，未披露单家公司的订单或收入。 研判
+ 日期为2026-12-30。\n直接影响板块与方向｜卫星制造、发
+ 射服务及地面测控需求有望增加；单次发射价格及盈利
+ 可能随竞争下降。\n下一交易日关注度及依据｜中，官方
+ 数据可与企业交付交叉核对。\n验证信号｜实际合同金额
+ 、发射成功交付与公司回款。\n首次公开/生效时间｜国
+ 家航天局12月29日发布；未核到具体时分。\n原文｜https://
+ www.cnsa.gov.cn/n6758823/n6758838/c10830860/content.html\nhttps://www.cnsa
+ .gov.cn/n6758823/n6758838/c10726402/content.html\n国家地区｜中国　
+ 分类｜商业航天\n最后核验｜2026-12-30
+URL:https://www.cnsa.gov.cn/n6758823/n6758838/c10830860/content.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cu-us-diplomatic-break-20261228@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[A][利空] 外交关系｜古巴宣布与美国断交
+DESCRIPTION:新增变化｜古巴外长在哈瓦那宣布断交，要求美
+ 方外交人员离境，并宣布暂停遣返航班。外交渠道受限
+ 增加短期风险溢价，对A股整体偏负面，直接贸易敞口较
+ 小。 研判日期为2026-12-30。\n直接影响板块与方向｜涉加
+ 勒比业务的旅游、航空和跨境服务商面临行程调整；若
+ 恢复沟通，风险溢价可能回落。\n下一交易日关注度及依
+ 据｜中，外交后续和实际航班安排可核验。\n验证信号｜
+ 使领馆服务、航司正式通告及外交声明。\n首次公开/生
+ 效时间｜当地12月28日宣布，新华社驻哈瓦那报道。发布
+ 会确切时分待核。\n原文｜https://www.xinhuanet.com/20261228/7e9d
+ 6863a1424a3395b65c3d9085cd15/c.html\nhttps://www.fmprc.gov.cn/web/fyrbt_67
+ 3021/202612/t20261229_12088017.shtml\n国家地区｜古巴、美国　分
+ 类｜外交关系\n最后核验｜2026-12-30
+URL:https://www.xinhuanet.com/20261228/7e9d6863a1424a3395b65c3d9085cd15/c.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-safe-q3-bop-final@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[A] 国际收支｜外汇局计划公布三季度国际收支正式
+ 数、国际投资头寸及外债
+DESCRIPTION:新增变化｜官方年度日程将三季度国际收支正式
+ 数、投资头寸、外债及银行业对外资产负债列在同日。\n
+ 直接影响板块与方向｜经常账户和跨境融资影响外汇供
+ 求及银行外币头寸；贸易顺差与金融账户流出可能互相
+ 抵消。\n下一交易日关注度及依据｜中，正式数据可与初
+ 步数核对。\n验证信号｜经常账户修订幅度、外债期限结
+ 构及资产负债变化。\n首次公开/生效时间｜年度计划日
+ 期为12月30日，未给时分，按全天跟踪。\n原文｜https://www
+ .safe.gov.cn/safe/file/file/20260113/3eae723de19f4c27a42cf1b6d73057c0.pdf\
+ n国家地区｜中国　分类｜国际收支\n最后核验｜2026-12-30
+URL:https://www.safe.gov.cn/safe/file/file/20260113/3eae723de19f4c27a42cf1b
+ 6d73057c0.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-safe-monthly-trade-202611@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[B] 外贸数据｜外汇局计划公布11月国际收支口径货
+ 物和服务贸易
+DESCRIPTION:新增变化｜该月度统计衡量居民与非居民之间的
+ 货物和服务交易，可与海关货物进出口作口径对照。\n直
+ 接影响板块与方向｜运输和旅行收支影响服务贸易，货
+ 物顺差可提供外汇收入；成本与汇率变化会削弱利润传
+ 导。\n下一交易日关注度及依据｜中，可验证服务贸易与
+ 货物贸易贡献。\n验证信号｜货物和服务分项及合计顺差
+ 。\n首次公开/生效时间｜外汇局年历列示12月30日，时分
+ 未确认。\n原文｜https://www.safe.gov.cn/safe/file/file/20260113/3ea
+ e723de19f4c27a42cf1b6d73057c0.pdf\n国家地区｜中国　分类｜外贸
+ 数据\n最后核验｜2026-12-30
+URL:https://www.safe.gov.cn/safe/file/file/20260113/3eae723de19f4c27a42cf1b
+ 6d73057c0.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-hpi-202610@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20261229T140000Z
+SUMMARY:[B][中性] 美国住房｜10月FHFA房价指数环比下降0.6%
+DESCRIPTION:新增变化｜季调环比下降0.6%，9月由持平修订为
+ 上涨0.1%；10月同比上涨1.5%。住房需求与利率预期方向可
+ 能相反，短期对A股整体中性。 研判日期为2026-12-30。\n直
+ 接影响板块与方向｜美国住房需求影响家居出口，价格
+ 走弱也可能缓解利率压力；传导到A股的方向取决于订单
+ 与美元利率。\n下一交易日关注度及依据｜中，可核对后
+ 续成屋成交与按揭需求。\n验证信号｜修订后月率、分区
+ 变动、按揭利率与家居出口订单。\n首次公开/生效时间
+ ｜12月29日美东09:00，北京22:00。\n原文｜https://www.fhfa.gov/n
+ ews/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5
+ -percent-from-last-year\nhttps://www.fhfa.gov/data/hpi?shortcut=hpi\n国
+ 家地区｜美国　分类｜美国住房\n最后核验｜2026-12-30
+URL:https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-
+ percent-in-october-up-1.5-percent-from-last-year
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20270126@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270126T140000Z
+SUMMARY:[B] 美国住房｜FHFA公布2026年11月房价指数
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。本期
+ 为月度指数。\n直接影响板块与方向｜美国住房需求影响
+ 家居出口，价格走弱也可能缓解利率压力；传导到A股的
+ 方向取决于订单与美元利率。\n下一交易日关注度及依据
+ ｜中，月度房价可检验住宅需求变化。\n验证信号｜季调
+ 月率、前期修订与地区差异。\n首次公开/生效时间｜美
+ 东09:00，北京时间22:00（标准时）。\n原文｜https://www.fhfa.
+ gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-house-
+ price-index-report-2026q3\n国家地区｜美国　分类｜美国住房\n
+ 最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20270223@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270223T140000Z
+SUMMARY:[B] 美国住房｜FHFA公布2026年12月房价指数及季度报
+ 告
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。季度
+ 报告包含月度表。\n直接影响板块与方向｜美国住房需求
+ 影响家居出口，价格走弱也可能缓解利率压力；传导到A
+ 股的方向取决于订单与美元利率。\n下一交易日关注度及
+ 依据｜中，月度房价可检验住宅需求变化。\n验证信号｜
+ 季调月率、前期修订与地区差异。\n首次公开/生效时间
+ ｜美东09:00，北京时间22:00（标准时）。\n原文｜https://www
+ .fhfa.gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-
+ house-price-index-report-2026q3\n国家地区｜美国　分类｜美国
+ 住房\n最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20270330@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270330T130000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年1月房价指数
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。本期
+ 为月度指数。\n直接影响板块与方向｜美国住房需求影响
+ 家居出口，价格走弱也可能缓解利率压力；传导到A股的
+ 方向取决于订单与美元利率。\n下一交易日关注度及依据
+ ｜中，月度房价可检验住宅需求变化。\n验证信号｜季调
+ 月率、前期修订与地区差异。\n首次公开/生效时间｜美
+ 东09:00，北京时间21:00（夏令时）。\n原文｜https://www.fhfa.
+ gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-house-
+ price-index-report-2026q3\n国家地区｜美国　分类｜美国住房\n
+ 最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20270427@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270427T130000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年2月房价指数
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。本期
+ 为月度指数。\n直接影响板块与方向｜美国住房需求影响
+ 家居出口，价格走弱也可能缓解利率压力；传导到A股的
+ 方向取决于订单与美元利率。\n下一交易日关注度及依据
+ ｜中，月度房价可检验住宅需求变化。\n验证信号｜季调
+ 月率、前期修订与地区差异。\n首次公开/生效时间｜美
+ 东09:00，北京时间21:00（夏令时）。\n原文｜https://www.fhfa.
+ gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-house-
+ price-index-report-2026q3\n国家地区｜美国　分类｜美国住房\n
+ 最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20270525@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270525T130000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年3月房价指数及季度报告
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。季度
+ 报告包含月度表。\n直接影响板块与方向｜美国住房需求
+ 影响家居出口，价格走弱也可能缓解利率压力；传导到A
+ 股的方向取决于订单与美元利率。\n下一交易日关注度及
+ 依据｜中，月度房价可检验住宅需求变化。\n验证信号｜
+ 季调月率、前期修订与地区差异。\n首次公开/生效时间
+ ｜美东09:00，北京时间21:00（夏令时）。\n原文｜https://www
+ .fhfa.gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-
+ house-price-index-report-2026q3\n国家地区｜美国　分类｜美国
+ 住房\n最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20270629@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270629T130000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年4月房价指数
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。本期
+ 为月度指数。\n直接影响板块与方向｜美国住房需求影响
+ 家居出口，价格走弱也可能缓解利率压力；传导到A股的
+ 方向取决于订单与美元利率。\n下一交易日关注度及依据
+ ｜中，月度房价可检验住宅需求变化。\n验证信号｜季调
+ 月率、前期修订与地区差异。\n首次公开/生效时间｜美
+ 东09:00，北京时间21:00（夏令时）。\n原文｜https://www.fhfa.
+ gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-house-
+ price-index-report-2026q3\n国家地区｜美国　分类｜美国住房\n
+ 最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20270727@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270727T130000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年5月房价指数
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。本期
+ 为月度指数。\n直接影响板块与方向｜美国住房需求影响
+ 家居出口，价格走弱也可能缓解利率压力；传导到A股的
+ 方向取决于订单与美元利率。\n下一交易日关注度及依据
+ ｜中，月度房价可检验住宅需求变化。\n验证信号｜季调
+ 月率、前期修订与地区差异。\n首次公开/生效时间｜美
+ 东09:00，北京时间21:00（夏令时）。\n原文｜https://www.fhfa.
+ gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-house-
+ price-index-report-2026q3\n国家地区｜美国　分类｜美国住房\n
+ 最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20270831@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270831T130000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年6月房价指数及季度报告
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。季度
+ 报告包含月度表。\n直接影响板块与方向｜美国住房需求
+ 影响家居出口，价格走弱也可能缓解利率压力；传导到A
+ 股的方向取决于订单与美元利率。\n下一交易日关注度及
+ 依据｜中，月度房价可检验住宅需求变化。\n验证信号｜
+ 季调月率、前期修订与地区差异。\n首次公开/生效时间
+ ｜美东09:00，北京时间21:00（夏令时）。\n原文｜https://www
+ .fhfa.gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-
+ house-price-index-report-2026q3\n国家地区｜美国　分类｜美国
+ 住房\n最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20270928@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20270928T130000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年7月房价指数
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。本期
+ 为月度指数。\n直接影响板块与方向｜美国住房需求影响
+ 家居出口，价格走弱也可能缓解利率压力；传导到A股的
+ 方向取决于订单与美元利率。\n下一交易日关注度及依据
+ ｜中，月度房价可检验住宅需求变化。\n验证信号｜季调
+ 月率、前期修订与地区差异。\n首次公开/生效时间｜美
+ 东09:00，北京时间21:00（夏令时）。\n原文｜https://www.fhfa.
+ gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-house-
+ price-index-report-2026q3\n国家地区｜美国　分类｜美国住房\n
+ 最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20271026@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20271026T130000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年8月房价指数
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。本期
+ 为月度指数。\n直接影响板块与方向｜美国住房需求影响
+ 家居出口，价格走弱也可能缓解利率压力；传导到A股的
+ 方向取决于订单与美元利率。\n下一交易日关注度及依据
+ ｜中，月度房价可检验住宅需求变化。\n验证信号｜季调
+ 月率、前期修订与地区差异。\n首次公开/生效时间｜美
+ 东09:00，北京时间21:00（夏令时）。\n原文｜https://www.fhfa.
+ gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-house-
+ price-index-report-2026q3\n国家地区｜美国　分类｜美国住房\n
+ 最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20271130@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20271130T140000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年9月房价指数及季度报告
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。季度
+ 报告包含月度表。\n直接影响板块与方向｜美国住房需求
+ 影响家居出口，价格走弱也可能缓解利率压力；传导到A
+ 股的方向取决于订单与美元利率。\n下一交易日关注度及
+ 依据｜中，月度房价可检验住宅需求变化。\n验证信号｜
+ 季调月率、前期修订与地区差异。\n首次公开/生效时间
+ ｜美东09:00，北京时间22:00（标准时）。\n原文｜https://www
+ .fhfa.gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-
+ house-price-index-report-2026q3\n国家地区｜美国　分类｜美国
+ 住房\n最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-fhfa-20271228@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART:20271228T140000Z
+SUMMARY:[B] 美国住房｜FHFA公布2027年10月房价指数
+DESCRIPTION:新增变化｜FHFA确认该期房价数据发布日。本期
+ 为月度指数。\n直接影响板块与方向｜美国住房需求影响
+ 家居出口，价格走弱也可能缓解利率压力；传导到A股的
+ 方向取决于订单与美元利率。\n下一交易日关注度及依据
+ ｜中，月度房价可检验住宅需求变化。\n验证信号｜季调
+ 月率、前期修订与地区差异。\n首次公开/生效时间｜美
+ 东09:00，北京时间22:00（标准时）。\n原文｜https://www.fhfa.
+ gov/data/hpi?shortcut=hpi\nhttps://www.fhfa.gov/document/d/hpi/fhfa-house-
+ price-index-report-2026q3\n国家地区｜美国　分类｜美国住房\n
+ 最后核验｜2026-12-30
+URL:https://www.fhfa.gov/data/hpi?shortcut=hpi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-deed-tax-land-20261228@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[B][中性] 土地税收｜两部门明确出让土地配套费、
+ 实物配建及分期利息契税口径
+DESCRIPTION:新增变化｜依法减免的配套费不计入契税税基，
+ 补缴部分计税。出让合同约定的实物配建按规定计价，
+ 分期利息及逾期支付出让金的违约金计入税基。主要影
+ 响项目成本核算，大盘短期中性。 研判日期为2026-12-30。
+ \n直接影响板块与方向｜配套费获减免项目税基下降；附
+ 配建、分期付款项目需计入相应成本。居民购房契税税
+ 率不在该公告调整范围。\n下一交易日关注度及依据｜中
+ ，元旦起适用，拿地企业可核算。\n验证信号｜新出让合
+ 同条款、配建成本与税务申报。\n首次公开/生效时间｜
+ 财政部网站12月28日公开，2027年1月1日施行，施行前已发
+ 生事项不按新规定调整。\n原文｜https://szs.mof.gov.cn/zhengce
+ fabu/202612/t20261228_4007465.htm\n国家地区｜中国　分类｜土地
+ 税收\n最后核验｜2026-12-30
+URL:https://szs.mof.gov.cn/zhengcefabu/202612/t20261228_4007465.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-deed-tax-land-start@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[B] 土地税收｜土地出让契税计税口径施行
+DESCRIPTION:新增变化｜新的配套费、实物移交及分期缴款计
+ 税口径进入适用期。\n直接影响板块与方向｜开发商项目
+ 税负取决于配建、付款与费款减免条件，现金流影响因
+ 合同而异。\n下一交易日关注度及依据｜中，关注新项目
+ 报税。\n验证信号｜新合同税基与财政部门执行说明。\n
+ 首次公开/生效时间｜财政部、税务总局公告2026年第33号
+ 明确1月1日施行，未列时刻。\n原文｜https://szs.mof.gov.cn/zh
+ engcefabu/202612/t20261228_4007465.htm\n国家地区｜中国　分类｜
+ 土地税收\n最后核验｜2026-12-30
+URL:https://szs.mof.gov.cn/zhengcefabu/202612/t20261228_4007465.htm
+TRANSP:TRANSPARENT
+RELATED-TO:cn-deed-tax-land-20261228@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-tinci-catl-framework@a-share-macro-calendar
+DTSTAMP:20261229T174741Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[B][中性] 电池材料｜天赐材料披露宁德时代三年电
+ 解液采购框架
+DESCRIPTION:新增变化｜子公司与宁德时代签署采购框架，预
+ 计2027—2029年采购电解液合计225万吨，另购六氟磷酸锂。
+ 数量为预测需求，价格和数量以实际订单为准。公司间
+ 协议对大盘短期中性。 研判日期为2026-12-30。\n直接影响
+ 板块与方向｜天赐供应链订单可见度提高，竞争供应商
+ 可能承压。若电池需求放缓或价格下行，实际收入可能
+ 明显低于按预计量推算的金额。\n下一交易日关注度及依
+ 据｜高，采购量有公开口径，合同在12月29日开盘前已公
+ 开。\n验证信号｜分期订单、出货量、价格及毛利，而非
+ 预测总量。\n首次公开/生效时间｜12月28日晚间已公开，
+ 公告落款12月29日。采购期间为2027年1月1日至2029年12月31
+ 日。首次披露时分未核。\n原文｜https://file.finance.sina.com.
+ cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-29/9178ACBFF
+ 9-01C5BA6E128F261A9C6D71CC3043B4A1.PDF\nhttps://www.cfi.net.cn/p2026122800
+ 2284.html\n国家地区｜中国　分类｜电池材料\n最后核验｜2
+ 026-12-30
+URL:https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/
+ 2026/2026-12/2026-12-29/9178ACBFF9-01C5BA6E128F261A9C6D71CC3043B4A1.PDF
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
