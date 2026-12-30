@@ -11678,46 +11678,48 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-safe-q3-bop-final@a-share-macro-calendar
-DTSTAMP:20261229T174741Z
-SEQUENCE:0
+DTSTAMP:20261230T171439Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:[A] 国际收支｜外汇局计划公布三季度国际收支正式
- 数、国际投资头寸及外债
-DESCRIPTION:新增变化｜官方年度日程将三季度国际收支正式
- 数、投资头寸、外债及银行业对外资产负债列在同日。\n
- 直接影响板块与方向｜经常账户和跨境融资影响外汇供
- 求及银行外币头寸；贸易顺差与金融账户流出可能互相
- 抵消。\n下一交易日关注度及依据｜中，正式数据可与初
- 步数核对。\n验证信号｜经常账户修订幅度、外债期限结
- 构及资产负债变化。\n首次公开/生效时间｜年度计划日
- 期为12月30日，未给时分，按全天跟踪。\n原文｜https://www
- .safe.gov.cn/safe/file/file/20260113/3eae723de19f4c27a42cf1b6d73057c0.pdf\
- n国家地区｜中国　分类｜国际收支\n最后核验｜2026-12-30
-URL:https://www.safe.gov.cn/safe/file/file/20260113/3eae723de19f4c27a42cf1b
- 6d73057c0.pdf
+SUMMARY:[A][中性] 国际收支｜三季度经常账户顺差上修至2844
+ 亿美元
+DESCRIPTION:新增变化｜正式数较同季初值2761亿美元上修83亿
+ 美元。历史顺差修订对即期盈利增量有限，评为中性。\n
+ 直接影响板块与方向｜货物顺差支持外汇供给；人民币
+ 走强时出口企业外币收入折算承压，进口采购成本下降
+ 。\n下一交易日关注度及依据｜中，正式数据可校准外需
+ 和外汇敞口。\n验证信号｜结售汇差额、出口收款；9月
+ 末对外净资产40782亿美元，全口径外债余额25731亿美元。\
+ n首次公开/生效时间｜12月30日公布，官网仅标日期。\n原
+ 文｜https://www.safe.gov.cn/safe/2026/1230/28311.html\n初值及存量
+ 表｜https://www.safe.gov.cn/safe/2026/1113/28095.html https://www.safe.g
+ ov.cn/safe/2026/1230/28312.html https://www.safe.gov.cn/safe/2026/1230/283
+ 06.html\n国家地区与分类｜中国｜国际收支及对外资产负
+ 债\n最后核验及研判｜2026-12-31
+URL:https://www.safe.gov.cn/safe/2026/1230/28311.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-safe-monthly-trade-202611@a-share-macro-calendar
-DTSTAMP:20261229T174741Z
-SEQUENCE:0
+DTSTAMP:20261230T171439Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:[B] 外贸数据｜外汇局计划公布11月国际收支口径货
- 物和服务贸易
-DESCRIPTION:新增变化｜该月度统计衡量居民与非居民之间的
- 货物和服务交易，可与海关货物进出口作口径对照。\n直
- 接影响板块与方向｜运输和旅行收支影响服务贸易，货
- 物顺差可提供外汇收入；成本与汇率变化会削弱利润传
- 导。\n下一交易日关注度及依据｜中，可验证服务贸易与
- 货物贸易贡献。\n验证信号｜货物和服务分项及合计顺差
- 。\n首次公开/生效时间｜外汇局年历列示12月30日，时分
- 未确认。\n原文｜https://www.safe.gov.cn/safe/file/file/20260113/3ea
- e723de19f4c27a42cf1b6d73057c0.pdf\n国家地区｜中国　分类｜外贸
- 数据\n最后核验｜2026-12-30
-URL:https://www.safe.gov.cn/safe/file/file/20260113/3eae723de19f4c27a42cf1b
- 6d73057c0.pdf
+SUMMARY:[B][中性] 外贸数据｜11月货物与服务贸易顺差1052亿
+ 美元
+DESCRIPTION:新增变化｜11月顺差1052亿美元，10月同口径860亿
+ 美元。出口4752亿、进口3700亿美元；顺差扩大，同时进口
+ 回落，对大盘短期判断中性。\n直接影响板块与方向｜出
+ 口收款支持外汇供给，服务贸易仍逆差181亿美元。制造
+ 业、运输和旅行收入分化。\n下一交易日关注度及依据｜
+ 中，单月差额变化尚需订单佐证。\n验证信号｜后续出口
+ 订单、运价和结售汇。\n首次公开/生效时间｜12月30日公
+ 布，官方页面仅标日期。\n原文｜https://www.safe.gov.cn/safe/2
+ 026/1230/28313.html\n10月对照｜https://www.safe.gov.cn/safe/2026/1127/
+ 28178.html\n国家地区与分类｜中国｜国际收支口径货物及
+ 服务贸易\n最后核验及研判｜2026-12-31
+URL:https://www.safe.gov.cn/safe/2026/1230/28313.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -12041,6 +12043,259 @@ DESCRIPTION:新增变化｜子公司与宁德时代签署采购框架，预
  026-12-30
 URL:https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/
  2026/2026-12/2026-12-29/9178ACBFF9-01C5BA6E128F261A9C6D71CC3043B4A1.PDF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-sasac-stabilization-20261229@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART:20261229T102942Z
+SUMMARY:[A][利好] 资本市场｜国资委明确央企稳市考核加分
+ 及指标调整
+DESCRIPTION:新增变化｜在2024年已有回购增持制度基础上，
+ 国资委明确对稳市成效加分，考核时剔除稳市对效益和
+ 负债率的不利影响。降低央企落实预案的顾虑，对大盘
+ 短期偏利好；未公布本轮新增买入额。\n直接影响板块与
+ 方向｜央企权重股受益于潜在增持需求，力度取决于现
+ 金和执行。\n下一交易日关注度及依据｜高，403户境内央
+ 企控股上市公司，覆盖面较广。\n验证信号｜董事会回购
+ 注销预案、增持金额与执行进度。\n首次公开/生效时间
+ ｜新华社刊发答记者问为12月29日18:29:42北京时间，早于
+ 次日交易。\n原文｜https://www.news.cn/fortune/20261229/beafd3fe84c
+ f4267b09b79a26c82242e/c.html\n国家地区与分类｜中国｜国资监
+ 管\n最后核验及研判｜2026-12-31
+URL:https://www.news.cn/fortune/20261229/beafd3fe84cf4267b09b79a26c82242e/c
+ .html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-mof-discount-2027-notice@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[A][利好] 财政信贷｜四类贷款贴息延续，生活服务
+ 业与经办机构扩围
+DESCRIPTION:新增变化｜四类贴息延至2027年底。服务业由原11
+ 类扩至相关生活性服务业（不含居民金融服务），合规
+ 消费金融和汽车金融公司可经办个人消费贷贴息，中央
+ 财政向国家融资担保基金增资100亿元。新增覆盖面支持
+ 内需，短期偏利好。\n直接影响板块与方向｜服务业借款
+ 成本有望下降，汽车金融渠道受益；贷款需求和银行风
+ 控影响实际投放。\n下一交易日关注度及依据｜高，覆盖
+ 全国且即将施行。\n验证信号｜新经办机构、实际贴息贷
+ 款量及担保放大倍数。\n首次公开/生效时间｜文件落款12
+ 月28日，财政部12月29日公开，2027年1月1日起施行；公开
+ 时分未核实。\n原文｜https://m.mof.gov.cn/czxw/202612/t20261229_40
+ 07619.htm\n国家地区与分类｜中国｜财政金融促内需\n最后
+ 核验及研判｜2026-12-31
+URL:https://m.mof.gov.cn/czxw/202612/t20261229_4007619.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-mof-discount-2027-start@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[A] 政策实施｜贷款贴息扩围与新经办规则生效
+DESCRIPTION:新增变化｜财金〔2026〕165号进入执行期，个人
+ 符合条件的消费可按规定享受最长一年贴息。\n直接影响
+ 板块与方向｜生活服务企业和新增经办机构可拓展业务
+ ，财政贴息传导取决于借款及审核。\n下一交易日关注度
+ 及依据｜高，元旦起可核对机构办理口径。\n验证信号｜
+ 银行公布细则、自动扣息与受理业务量。\n首次公开/生
+ 效时间｜12月29日公开，2027年1月1日起施行，按全天记录
+ 。\n原文｜https://m.mof.gov.cn/czxw/202612/t20261229_4007619.htm\n国
+ 家地区与分类｜中国｜财政信贷实施\n最后核验及研判｜
+ 2026-12-31
+URL:https://m.mof.gov.cn/czxw/202612/t20261229_4007619.htm
+RELATED-TO:cn-mof-discount-2027-notice@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-ndrc-renewal-first-tranche-2027@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART:20261230T023829Z
+SUMMARY:[A][中性] 财政资金｜首批设备更新约490亿元、消费
+ 品以旧换新400亿元
+DESCRIPTION:新增变化｜首批设备更新约490亿元、涉及约2500
+ 个项目，消费品以旧换新400亿元，较上年首批625亿元少22
+ 5亿元。仅比较消费品首批额度；全年力度尚待后续批次
+ 。前日政策开始兑现，整体短期评为中性。\n直接影响板
+ 块与方向｜电梯、工业及医疗设备受益于项目落地；消
+ 费渠道的实际增量取决于地区额度、核销与后续拨款。\n
+ 下一交易日关注度及依据｜高，首批规模已可核验。\n验
+ 证信号｜项目招标、各省启动时间、核销速度及第二批
+ 资金。\n首次公开/生效时间｜12月30日10:38:29北京时间公
+ 开；文件仅称近日下达，具体拨付日未披露。\n原文｜htt
+ ps://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html\n上年首批｜ht
+ tps://www.ndrc.gov.cn/xxgk/jd/jd/202512/t20251230_1402850_ext.html\n国家
+ 地区与分类｜中国｜设备更新及消费补贴\n最后核验及研
+ 判｜2026-12-31
+URL:https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html
+RELATED-TO:cn-two-renewals-2027-policy@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sh-tradein-2026-invoice@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[B] 地方消费｜上海家电数码等年度购新补贴活动与
+ 开票截止
+DESCRIPTION:新增变化｜本年度活动及开票截至当日，补贴资
+ 格校验接口于当日24时关闭。\n直接影响板块与方向｜家
+ 电、数码零售及安装服务可能迎来集中履约，错过期限
+ 的订单面临无法核销风险。\n下一交易日关注度及依据｜
+ 中，影响上海参与企业和待核销订单。\n验证信号｜商户
+ 开票、交付完成率与补贴申请。\n首次公开/生效时间｜
+ 上海市商务委12月28日提示，截止日期包含当天；按当地
+ 全天记录。\n原文｜https://www.shanghai.gov.cn/nw17239/20261229/bcd
+ 2dcaa490e4b179a9cb44e38531be8.html\n国家地区与分类｜中国上海
+ ｜消费补贴核销\n最后核验及研判｜2026-12-31
+URL:https://www.shanghai.gov.cn/nw17239/20261229/bcd2dcaa490e4b179a9cb44e38
+ 531be8.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sh-tradein-2026-delivery@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:[B] 地方消费｜上海家电数码等年度购新补贴送装、
+ 自提与企业申报截止
+DESCRIPTION:新增变化｜消费者送装或自提及参与企业提交申
+ 请资料均须于当日完成；逾期不受理相关申请。\n直接影
+ 响板块与方向｜家电、数码零售及安装服务可能迎来集
+ 中履约，错过期限的订单面临无法核销风险。\n下一交易
+ 日关注度及依据｜中，影响上海参与企业和待核销订单
+ 。\n验证信号｜商户开票、交付完成率与补贴申请。\n首
+ 次公开/生效时间｜上海市商务委12月28日提示，截止日期
+ 包含当天；按当地全天记录。\n原文｜https://www.shanghai.gov
+ .cn/nw17239/20261229/bcd2dcaa490e4b179a9cb44e38531be8.html\n国家地区
+ 与分类｜中国上海｜消费补贴核销\n最后核验及研判｜202
+ 6-12-31
+URL:https://www.shanghai.gov.cn/nw17239/20261229/bcd2dcaa490e4b179a9cb44e38
+ 531be8.html
+RELATED-TO:sh-tradein-2026-invoice@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eia-wpsr-20270121@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART:20270121T170000Z
+SUMMARY:[B] 能源供需｜EIA假期调整后发布美国周度石油库存
+ （截至1月15日）
+DESCRIPTION:新增变化｜EIA列明假期调整，本期改为周四美东
+ 中午公布。\n直接影响板块与方向｜去库可能支持油气开
+ 采、抬升航空燃油成本；累库的影响相反，须与炼厂开
+ 工率合看。\n下一交易日关注度及依据｜中，假期改变数
+ 据公布时点。\n验证信号｜商业原油、汽油与馏分油库存
+ 及炼厂开工率。\n首次公开/生效时间｜EIA已确认日期及
+ 美东12:00，按当日夏令时或标准时转换。\n原文｜https://ww
+ w.eia.gov/petroleum/supply/weekly/schedule.php\n国家地区与分类｜
+ 美国｜石油供需\n最后核验及研判｜2026-12-31
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eia-wpsr-20270218@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART:20270218T170000Z
+SUMMARY:[B] 能源供需｜EIA假期调整后发布美国周度石油库存
+ （截至2月12日）
+DESCRIPTION:新增变化｜EIA列明假期调整，本期改为周四美东
+ 中午公布。\n直接影响板块与方向｜去库可能支持油气开
+ 采、抬升航空燃油成本；累库的影响相反，须与炼厂开
+ 工率合看。\n下一交易日关注度及依据｜中，假期改变数
+ 据公布时点。\n验证信号｜商业原油、汽油与馏分油库存
+ 及炼厂开工率。\n首次公开/生效时间｜EIA已确认日期及
+ 美东12:00，按当日夏令时或标准时转换。\n原文｜https://ww
+ w.eia.gov/petroleum/supply/weekly/schedule.php\n国家地区与分类｜
+ 美国｜石油供需\n最后核验及研判｜2026-12-31
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eia-wpsr-20270603@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART:20270603T160000Z
+SUMMARY:[B] 能源供需｜EIA假期调整后发布美国周度石油库存
+ （截至5月28日）
+DESCRIPTION:新增变化｜EIA列明假期调整，本期改为周四美东
+ 中午公布。\n直接影响板块与方向｜去库可能支持油气开
+ 采、抬升航空燃油成本；累库的影响相反，须与炼厂开
+ 工率合看。\n下一交易日关注度及依据｜中，假期改变数
+ 据公布时点。\n验证信号｜商业原油、汽油与馏分油库存
+ 及炼厂开工率。\n首次公开/生效时间｜EIA已确认日期及
+ 美东12:00，按当日夏令时或标准时转换。\n原文｜https://ww
+ w.eia.gov/petroleum/supply/weekly/schedule.php\n国家地区与分类｜
+ 美国｜石油供需\n最后核验及研判｜2026-12-31
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eia-wpsr-20270708@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART:20270708T160000Z
+SUMMARY:[B] 能源供需｜EIA假期调整后发布美国周度石油库存
+ （截至7月2日）
+DESCRIPTION:新增变化｜EIA列明假期调整，本期改为周四美东
+ 中午公布。\n直接影响板块与方向｜去库可能支持油气开
+ 采、抬升航空燃油成本；累库的影响相反，须与炼厂开
+ 工率合看。\n下一交易日关注度及依据｜中，假期改变数
+ 据公布时点。\n验证信号｜商业原油、汽油与馏分油库存
+ 及炼厂开工率。\n首次公开/生效时间｜EIA已确认日期及
+ 美东12:00，按当日夏令时或标准时转换。\n原文｜https://ww
+ w.eia.gov/petroleum/supply/weekly/schedule.php\n国家地区与分类｜
+ 美国｜石油供需\n最后核验及研判｜2026-12-31
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eia-wpsr-20270909@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART:20270909T160000Z
+SUMMARY:[B] 能源供需｜EIA假期调整后发布美国周度石油库存
+ （截至9月3日）
+DESCRIPTION:新增变化｜EIA列明假期调整，本期改为周四美东
+ 中午公布。\n直接影响板块与方向｜去库可能支持油气开
+ 采、抬升航空燃油成本；累库的影响相反，须与炼厂开
+ 工率合看。\n下一交易日关注度及依据｜中，假期改变数
+ 据公布时点。\n验证信号｜商业原油、汽油与馏分油库存
+ 及炼厂开工率。\n首次公开/生效时间｜EIA已确认日期及
+ 美东12:00，按当日夏令时或标准时转换。\n原文｜https://ww
+ w.eia.gov/petroleum/supply/weekly/schedule.php\n国家地区与分类｜
+ 美国｜石油供需\n最后核验及研判｜2026-12-31
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-eia-wpsr-20271014@a-share-macro-calendar
+DTSTAMP:20261230T171439Z
+SEQUENCE:0
+DTSTART:20271014T160000Z
+SUMMARY:[B] 能源供需｜EIA假期调整后发布美国周度石油库存
+ （截至10月8日）
+DESCRIPTION:新增变化｜EIA列明假期调整，本期改为周四美东
+ 中午公布。\n直接影响板块与方向｜去库可能支持油气开
+ 采、抬升航空燃油成本；累库的影响相反，须与炼厂开
+ 工率合看。\n下一交易日关注度及依据｜中，假期改变数
+ 据公布时点。\n验证信号｜商业原油、汽油与馏分油库存
+ 及炼厂开工率。\n首次公开/生效时间｜EIA已确认日期及
+ 美东12:00，按当日夏令时或标准时转换。\n原文｜https://ww
+ w.eia.gov/petroleum/supply/weekly/schedule.php\n国家地区与分类｜
+ 美国｜石油供需\n最后核验及研判｜2026-12-31
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
