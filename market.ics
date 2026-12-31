@@ -106,18 +106,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-pmi-202612@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:2
+DTSTAMP:20261231T175000Z
+SEQUENCE:3
 DTSTART:20261231T013000Z
-SUMMARY:[A] 经济增长｜中国｜12 月官方 PMI
-DESCRIPTION:制造业及非制造业采购经理指数。\n\n官方发布
- ：https://www.stats.gov.cn/sj/zxfb/\n官方日程或规则：https://www.
- stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html\n\n地区｜中国
- 　分类｜经济增长\n影响范围｜顺周期、工业品、消费\n
- 传导｜产出和需求影响企业收入与库存决策\n双向情景｜
- 需求回暖可能支持补库；放缓可能拖累开工。\n时间｜按
- 官方发布日程或规则\n最后核验｜2026-12-08
-URL:https://www.stats.gov.cn/sj/zxfb/
+SUMMARY:[A][中性] 经济增长｜12月制造业PMI升至49.5%，新订单
+ 降至49.3%
+DESCRIPTION:新增变化｜制造业PMI由49.4%升至49.5%，生产51.2%、
+ 新订单49.3%；非制造业50.0%、综合产出50.4%。产出改善但
+ 新增需求偏弱，对大盘短期中性。\n直接影响板块与方向
+ ｜专用设备、医药产需较强；化纤橡塑和非金属矿物制
+ 品产需均低于临界点。\n下一交易日关注度及依据｜高，
+ 节后首个交易日可观察订单分化。\n验证信号｜后续新订
+ 单和工业增加值能否同步改善。\n首次公开/生效时间｜
+ 统计局12月31日09:30北京时间发布。\n原文｜https://www.stats.
+ gov.cn/sj/zxfb/202612/t20261231_1966220.html\n分行业解读｜https://ww
+ w.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html\n国家地区与分
+ 类｜中国；经济增长\n最后核验及研判｜2027-01-01
+URL:https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1964,19 +1969,23 @@ URL:https://www.eia.gov/petroleum/supply/weekly/index.php
 END:VEVENT
 BEGIN:VEVENT
 UID:us-oil-2026-12-30@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:1
+DTSTAMP:20261231T175000Z
+SEQUENCE:2
 DTSTART:20261230T153000Z
-SUMMARY:[B] 商品供需｜能源｜EIA 美国原油与成品油库存
-DESCRIPTION:关注商业原油、汽油、馏分油库存及炼厂开工率
- 。\n\n官方发布：https://www.eia.gov/petroleum/supply/weekly/\n官方
- 日程或规则：https://www.eia.gov/petroleum/supply/weekly/schedule.php
- \n\n地区｜美国　分类｜商品供需\n影响范围｜能源、材
- 料、下游制造\n传导｜价格及库存变化影响产业链成本与
- 利润分配\n双向情景｜供应趋紧可能改善上游定价；供应
- 宽松可能缓解下游成本。\n时间｜按官方发布日程或规则
- \n最后核验｜2026-12-09
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:[B][中性] 商品供需｜美国商业原油库存周增496万桶
+ ，汽油去库
+DESCRIPTION:新增变化｜12月25日当周商业原油库存由4.23309亿
+ 桶升至4.28269亿桶，汽油库存由2.27221亿桶降至2.26758亿桶
+ 。原油与成品油方向分化，对大盘短期中性。\n直接影响
+ 板块与方向｜累库压制上游油价，航空运输燃油成本可
+ 能下降；汽油去库支撑炼厂需求。\n下一交易日关注度及
+ 依据｜中，假期周波动较大。\n验证信号｜后续库存、炼
+ 厂开工和进口量。\n首次公开/生效时间｜12月30日美东10:3
+ 0，对应北京时间23:30。\n原文｜https://www.eia.gov/dnav/pet/pet_
+ stoc_wstk_dcu_nus_w.htm\n发布时间｜https://www.eia.gov/petroleum/supp
+ ly/weekly/schedule.php\n国家地区与分类｜美国；商品供需\n最
+ 后核验及研判｜2027-01-01
+URL:https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2168,17 +2177,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-fed-minutes-20261230@a-share-macro-calendar
-DTSTAMP:20261208T173357Z
-SEQUENCE:0
+DTSTAMP:20261231T175000Z
+SEQUENCE:1
 DTSTART:20261230T190000Z
-SUMMARY:[A] 货币政策｜美国｜12月FOMC会议纪要
-DESCRIPTION:地区｜美国　分类｜货币政策\n影响范围｜美元
- 、美债、全球权益\n传导｜政策沟通影响对未来利率路径
- 的定价\n双向情景｜口径偏鹰可能推高收益率；偏鸽可能
- 缓解估值压力。\n时间｜官方列明发布时间，按发布地时
- 区换算\n最后核验｜2026-12-09\n官方来源：https://www.federalre
- serve.gov/newsevents/2026-december.htm
-URL:https://www.federalreserve.gov/newsevents/2026-december.htm
+SUMMARY:[A][利空] 货币政策｜美联储12月纪要披露几乎所有
+ 与会者预计还需加息
+DESCRIPTION:新增变化｜12月决议已加息25基点至4.00%–4.25%。
+ 纪要披露几乎所有与会者在基准情景下预计仍需加息，
+ 少数认为通胀黏性可能要求更大步幅。新增信息为后续
+ 路径讨论，短期对A股高估值资产偏负面。\n直接影响板
+ 块与方向｜美债利率上行压低长久期科技估值；通胀回
+ 落或就业转弱可减轻压力。\n下一交易日关注度及依据｜
+ 高，下一批通胀和就业数据可检验利率路径。\n验证信号
+ ｜美国核心通胀、就业与短端收益率。\n首次公开/生效
+ 时间｜美东12月30日14:00，北京时间12月31日03:00。\n原文｜
+ https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm\n发
+ 布公告｜https://www.federalreserve.gov/newsevents/pressreleases/moneta
+ ry20261230a.htm\n国家地区与分类｜美国；货币政策\n最后核
+ 验及研判｜2027-01-01
+URL:https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -12296,6 +12313,341 @@ DESCRIPTION:新增变化｜EIA列明假期调整，本期改为周四美东
  w.eia.gov/petroleum/supply/weekly/schedule.php\n国家地区与分类｜
  美国｜石油供需\n最后核验及研判｜2026-12-31
 URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-npc-2027-opening@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:[S] 全国两会｜十四届全国人大五次会议在北京开幕
+DESCRIPTION:新增变化｜常委会决定3月5日开会，建议议程包
+ 括政府工作报告、年度计划与预算草案。\n直接影响板块
+ 与方向｜财政支出结构影响基建、消费和装备订单，力
+ 度及节奏有待报告披露。\n下一交易日关注度及依据｜高
+ ，预算与增长目标影响全国资金配置。\n验证信号｜政府
+ 工作报告及预算草案公布的目标与支出。\n首次公开/生
+ 效时间｜12月31日决定；开幕日期确定，时分未确认。\n
+ 原文｜https://www.xinhuanet.com/politics/20261231/35dd0191d927483a83b6d
+ 1ef63da6073/c.html\n国家地区与分类｜中国；全国两会\n最后
+ 核验及研判｜2027-01-01
+URL:https://www.xinhuanet.com/politics/20261231/35dd0191d927483a83b6d1ef63d
+ a6073/c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-financial-laws-2026-adopted@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[A][中性] 金融立法｜金融法通过，同步修订银行业
+ 监督管理法和人民银行法
+DESCRIPTION:新增变化｜三部法律完成制定或修订，银行监管
+ 强化穿透式及数字化监管，央行法完善宏观审慎框架。
+ 风险治理和合规投入并存，对大盘短期中性。\n直接影响
+ 板块与方向｜银行及关联机构面临更严格的监管与数据
+ 要求；风险识别改善有助于降低尾部损失。\n下一交易日
+ 关注度及依据｜中，法律框架已明，经营影响取决于配
+ 套规则。\n验证信号｜配套监管细则、银行合规披露及科
+ 技支出。\n首次公开/生效时间｜12月31日公布，2027年4月1
+ 日施行；以法定日期记录。\n原文｜https://www.xinhuanet.com/2
+ 0261231/fb429035f556443e86e2f30a6e265b30/c.html\n相关主席令｜https:/
+ /www.xinhuanet.com/20261231/9933894e3e3247ca8b02de68a9bb84fc/c.html https:
+ //www.xinhuanet.com/politics/20261231/f18ddf97d3944a2e851127b16cfc81cf/c.h
+ tml\n国家地区与分类｜中国；金融立法\n最后核验及研判
+ ｜2027-01-01
+URL:https://www.xinhuanet.com/20261231/fb429035f556443e86e2f30a6e265b30/c.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-financial-laws-2026-effective@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[A] 金融监管｜金融法及银行监管、央行法修订施行
+DESCRIPTION:新增变化｜三部金融法律同日进入施行期。\n直
+ 接影响板块与方向｜银行及关联机构面临更严格的监管
+ 与数据要求；风险识别改善有助于降低尾部损失。\n下一
+ 交易日关注度及依据｜中，法律框架已明，经营影响取
+ 决于配套规则。\n验证信号｜配套监管细则、银行合规披
+ 露及科技支出。\n首次公开/生效时间｜12月31日公布，2027
+ 年4月1日施行；以法定日期记录。\n原文｜https://www.xinhuan
+ et.com/20261231/fb429035f556443e86e2f30a6e265b30/c.html\n相关主席令
+ ｜https://www.xinhuanet.com/20261231/9933894e3e3247ca8b02de68a9bb84fc/c.h
+ tml https://www.xinhuanet.com/politics/20261231/f18ddf97d3944a2e851127b16c
+ fc81cf/c.html\n国家地区与分类｜中国；金融监管\n最后核验
+ 及研判｜2027-01-01
+URL:https://www.xinhuanet.com/20261231/fb429035f556443e86e2f30a6e265b30/c.h
+ tml
+RELATED-TO:cn-financial-laws-2026-adopted@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-csrc-derivatives-draft-open@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[B][中性] 券商监管｜证监会就衍生品交易业务管理
+ 规定征求意见
+DESCRIPTION:新增变化｜证监会公布草案，拟细化券商衍生品
+ 的适当性、保证金及对冲管理，并为中长期套保预留空
+ 间。条款尚处征求意见阶段，短期中性。\n直接影响板块
+ 与方向｜规范有利于具备定价和风控能力的券商；保证
+ 金与报送要求可能提高业务成本。\n下一交易日关注度及
+ 依据｜中，影响场外衍生品业务规则。\n验证信号｜正式
+ 文本对交易者门槛、保证金及标的范围的调整。\n首次公
+ 开/生效时间｜12月31日发出通知，2027年1月30日反馈截止
+ ；未公布时分。\n原文｜https://www.csrc.gov.cn/csrc/c101981/c7681
+ 558/content.shtml\n监管说明｜https://www.csrc.gov.cn/csrc/c100028/c76
+ 81474/content.shtml\n国家地区与分类｜中国；券商监管\n最后
+ 核验及研判｜2027-01-01
+URL:https://www.csrc.gov.cn/csrc/c101981/c7681558/content.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-csrc-derivatives-draft-close@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:[B] 券商监管｜衍生品交易业务管理规定意见反馈截
+ 止
+DESCRIPTION:新增变化｜衍生品管理草案反馈窗口结束，正式
+ 规则及施行日期仍待公布。\n直接影响板块与方向｜规范
+ 有利于具备定价和风控能力的券商；保证金与报送要求
+ 可能提高业务成本。\n下一交易日关注度及依据｜中，影
+ 响场外衍生品业务规则。\n验证信号｜正式文本对交易者
+ 门槛、保证金及标的范围的调整。\n首次公开/生效时间
+ ｜12月31日发出通知，2027年1月30日反馈截止；未公布时分
+ 。\n原文｜https://www.csrc.gov.cn/csrc/c101981/c7681558/content.shtml\
+ n监管说明｜https://www.csrc.gov.cn/csrc/c100028/c7681474/content.shtm
+ l\n国家地区与分类｜中国；券商监管\n最后核验及研判｜
+ 2027-01-01
+URL:https://www.csrc.gov.cn/csrc/c101981/c7681558/content.shtml
+RELATED-TO:cn-csrc-derivatives-draft-open@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-samr-food-delivery-subsidy@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART:20261230T120000Z
+SUMMARY:[B][中性] 平台监管｜外卖补贴规则须提前七日公开
+DESCRIPTION:新增变化｜十条规范明确活动规则至少提前七日
+ 公开，禁止强迫商家、骑手承担补贴成本。平台促销受
+ 约束，商家成本分担趋透明，整体中性。\n直接影响板块
+ 与方向｜餐饮商家利润有望改善，依赖促销的订单量也
+ 可能下降。\n下一交易日关注度及依据｜中，下一轮促销
+ 即可核查平台披露。\n验证信号｜活动公示日期、费用分
+ 担及商户订单。\n首次公开/生效时间｜12月30日20:00北京
+ 时间发布。\n原文｜https://www.samr.gov.cn/xw/zj/art/2026/art_351c7
+ 447805047c38ab0ac4e529852a0.html\n国家地区与分类｜中国；平台
+ 监管\n最后核验及研判｜2027-01-01
+URL:https://www.samr.gov.cn/xw/zj/art/2026/art_351c7447805047c38ab0ac4e5298
+ 52a0.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nrta-microdrama-20261230@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART:20261230T140000Z
+SUMMARY:[B][中性] 影视传媒｜广电总局公布精品微短剧扶持
+ 安排和示范作品
+DESCRIPTION:新增变化｜既有精品计划继续实施，本次明确重
+ 点项目从策划到推广的支持环节，公布示范作品。未披
+ 露新增资金额度，对整体短期中性。\n直接影响板块与方
+ 向｜优质内容制作方和版权方获推广机会；低质同质内
+ 容流量受限。\n下一交易日关注度及依据｜中，已有示范
+ 片目，收入增量仍待验证。\n验证信号｜后续入选片目、
+ 平台采购、分账实际收入。\n首次公开/生效时间｜12月29
+ 日开会；官网通稿于12月30日22:00北京时间发布。\n原文｜
+ https://www.nrta.gov.cn/col/col112/art/2026/art_59e8da877b07471489f6fafb41
+ 122982.html\n国家地区与分类｜中国；影视传媒\n最后核验
+ 及研判｜2027-01-01
+URL:https://www.nrta.gov.cn/col/col112/art/2026/art_59e8da877b07471489f6faf
+ b41122982.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-hkma-ai-cyber-guides@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[B][中性] 金融科技｜香港金管局工作组发布两份AI
+ 网络风险实务资料
+DESCRIPTION:新增变化｜工作组发布金融机构风险实务指南及
+ 防御应用案例集，提供实施参考，未公布强制采购额。
+ 对大盘短期中性。\n直接影响板块与方向｜金融安全服务
+ 商可能获得评估与防护需求；采用自建方案则外购增量
+ 有限。\n下一交易日关注度及依据｜高，资料公布后12月3
+ 1日网络安全多股涨停，订单尚待验证。\n验证信号｜银
+ 行招标、实施范围及获标公告。\n首次公开/生效时间｜12
+ 月30日发布，时分未确认。\n原文｜https://www.hkma.gov.hk/eng/
+ news-and-media/press-releases/2026/12/20261230-3/\n国家地区与分类
+ ｜中国香港；金融科技\n最后核验及研判｜2027-01-01
+URL:https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261
+ 230-3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fj-taiwan-pharmacy-first-list@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART:20261229T020000Z
+SUMMARY:[B][中性] 医药准入｜福建公布台胞自费购买谈判药
+ 首批39家药店
+DESCRIPTION:新增变化｜未参加基本医保的台胞可凭激活的医
+ 保电子凭证自费购买谈判药，含百余种创新药。首批39家
+ 药店覆盖各地市及平潭。地域和客群有限，整体中性。\n
+ 直接影响板块与方向｜双通道药房与相关创新药增加销
+ 售入口；自费能力制约放量。\n下一交易日关注度及依据
+ ｜中，名单明确，可核查首批门店实际配药。\n验证信号
+ ｜新增配药人次、品种可得性与后续扩围。\n首次公开/
+ 生效时间｜福建省医保局12月29日10:00发布名单。\n原文｜
+ https://ybj.fj.gov.cn/zwgk/gsgg/202612/t20261229_7273923.htm\n国家地区
+ 与分类｜中国福建；医药准入\n最后核验及研判｜2027-01-0
+ 1
+URL:https://ybj.fj.gov.cn/zwgk/gsgg/202612/t20261229_7273923.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sh-nev-plate-2027-notice@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[B][中性] 地方汽车政策｜上海新能源免费专用牌照
+ 收紧至符合条件的个人
+DESCRIPTION:新增变化｜新一轮办法保留符合条件个人的非营
+ 运车辆免费牌照额度，单位退出免费申领范围；适用纯
+ 电动、燃料电池汽车。地方购车成本分化，对大盘短期
+ 中性。\n直接影响板块与方向｜个人购车便利延续，单位
+ 采购和依赖单位订单的经销商承压；实际影响取决于车
+ 队更新节奏。\n下一交易日关注度及依据｜中，影响新年
+ 度上海上牌资格。\n验证信号｜个人及单位上牌量、批量
+ 采购与订单变化。\n首次公开/生效时间｜12月30日印发，3
+ 1日公开，2027年1月1日起施行，有效至年末；按日期记录
+ 。\n原文｜https://www.shanghai.gov.cn/nw12344/20261231/f74eb7461a8545c
+ 8a90e04bab6cd24e3.html\n新旧对照｜https://www.shanghai.gov.cn/wzjd/20
+ 261231/19611096f46b4c579cd246ad9b338962.html\n国家地区与分类｜中
+ 国上海；地方汽车政策\n最后核验及研判｜2027-01-01
+URL:https://www.shanghai.gov.cn/nw12344/20261231/f74eb7461a8545c8a90e04bab6
+ cd24e3.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sh-nev-plate-2027-start@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[B] 地方汽车政策｜上海新能源专用牌照新规施行
+DESCRIPTION:新增变化｜2027年度按新办法受理专用牌照额度
+ 。\n直接影响板块与方向｜个人购车便利延续，单位采购
+ 和依赖单位订单的经销商承压；实际影响取决于车队更
+ 新节奏。\n下一交易日关注度及依据｜中，影响新年度上
+ 海上牌资格。\n验证信号｜个人及单位上牌量、批量采购
+ 与订单变化。\n首次公开/生效时间｜12月30日印发，31日
+ 公开，2027年1月1日起施行，有效至年末；按日期记录。\n
+ 原文｜https://www.shanghai.gov.cn/nw12344/20261231/f74eb7461a8545c8a90e
+ 04bab6cd24e3.html\n新旧对照｜https://www.shanghai.gov.cn/wzjd/2026123
+ 1/19611096f46b4c579cd246ad9b338962.html\n国家地区与分类｜中国上
+ 海；地方汽车政策\n最后核验及研判｜2027-01-01
+URL:https://www.shanghai.gov.cn/nw12344/20261231/f74eb7461a8545c8a90e04bab6
+ cd24e3.html
+RELATED-TO:sh-nev-plate-2027-notice@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nhsa-vbp13-notice@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[B][中性] 药品集采｜第十三批国采明确报名品种范
+ 围及申报资格
+DESCRIPTION:新增变化｜联采办公告列出报名范围和申报条件
+ 。标星专利争议品种暂可报名，最终范围以采购文件为
+ 准；尚无中选价和量，对大盘短期中性。\n直接影响板块
+ 与方向｜符合资格的仿制药厂可竞争采购量，相关厂商
+ 也面临价格压力。\n下一交易日关注度及依据｜中，下一
+ 验证点是最终采购范围和合规企业名单。\n验证信号｜最
+ 终采购文件、申报竞争格局和中选结果。\n首次公开/生
+ 效时间｜以国家医保局转载联采办公告的12月30日记录，
+ 未确认最早发稿时分。\n原文｜https://www.nhsa.gov.cn/art/2026/
+ 12/30/art_187_23804.html\n国家地区与分类｜中国；药品集采\n
+ 最后核验及研判｜2027-01-01
+URL:https://www.nhsa.gov.cn/art/2026/12/30/art_187_23804.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-nvda-ces-jpm-20270107@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART:20270107T193000Z
+SUMMARY:[B] 科技产业｜英伟达参加CES摩根大通投资者对谈
+DESCRIPTION:新增变化｜公司投资者关系页确认对谈日期。产
+ 品及订单尚无当场披露结果。\n直接影响板块与方向｜若
+ 有需求或供货更新，可能影响算力设备、光互连预期；
+ 仅重申旧信息时影响有限。\n下一交易日关注度及依据｜
+ 中，活动邻近CES，议题以现场披露为准。\n验证信号｜公
+ 司公开录播与后续投资者材料。\n首次公开/生效时间｜
+ 太平洋标准时间1月7日11:30，北京时间1月8日03:30。\n原文
+ ｜https://investor.nvidia.com/events-and-presentations/events-and-present
+ ations/event-details/2027/JP-Morgan-CES-2027-Fireside-Chat-2027-LrnvcE1tMV
+ /default.aspx\n国家地区与分类｜美国；科技产业\n最后核验
+ 及研判｜2027-01-01
+URL:https://investor.nvidia.com/events-and-presentations/events-and-present
+ ations/event-details/2027/JP-Morgan-CES-2027-Fireside-Chat-2027-LrnvcE1tMV
+ /default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jp-boj-presser-20270122@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART:20270122T063000Z
+SUMMARY:[A] 货币政策｜日本央行行长决议后记者会
+DESCRIPTION:新增变化｜央行列出记者会时间，行长将于决议
+ 后答问。\n直接影响板块与方向｜紧缩指引可能推高日元
+ 、影响跨境资金成本；谨慎指引则可能缓解压力。\n下一
+ 交易日关注度及依据｜高，决议与行长对未来政策的表
+ 述可分别观察。\n验证信号｜工资、通胀及后续政策沟通
+ 。\n首次公开/生效时间｜日本时间1月22日15:30，北京时间
+ 14:30，官网预定。\n原文｜https://www.boj.or.jp/about/calendar/ind
+ ex.htm\n国家地区与分类｜日本｜货币政策\n最后核验｜2027
+ -01-01
+URL:https://www.boj.or.jp/about/calendar/index.htm
+RELATED-TO:jp-boj-2027-01-22@a-share-macro-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qh-consumables-five-batches-start@a-share-macro-calendar
+DTSTAMP:20261231T175000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:[B] 医用耗材｜青海执行消化介入等五批耗材集采中
+ 选结果
+DESCRIPTION:新增变化｜青海报量及使用机构开始执行新采购
+ 结果，涵盖消化介入、腔静脉滤器、医用胶等。\n直接影
+ 响板块与方向｜中选厂商获得协议量机会但需按中选价
+ 供货；未中选厂商可能失去院内份额。\n下一交易日关注
+ 度及依据｜中，采购价格及供应名单明确，影响集中在
+ 当地。\n验证信号｜医院首批下单、配送和协议执行率。
+ \n首次公开/生效时间｜省医保局12月29日18:03:28公开，2027
+ 年1月10日起执行，按全天记录。\n原文｜https://ybj.qinghai.g
+ ov.cn/20261229/4b005d74147746799fb719c6489b9087/c.html\n国家地区与分
+ 类｜中国青海｜耗材采购\n最后核验｜2027-01-01
+URL:https://ybj.qinghai.gov.cn/20261229/4b005d74147746799fb719c6489b9087/c.
+ html
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
