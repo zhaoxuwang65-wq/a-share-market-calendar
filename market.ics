@@ -2110,30 +2110,43 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-nhsa-20270101@a-share-macro-calendar
-DTSTAMP:20261225T172647Z
-SEQUENCE:1
+DTSTAMP:20270101T175216Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:[A] 医保政策｜中国｜2026版医保药品目录开始执行
-DESCRIPTION:新增变化｜医保局明确目录内瑞基奥仑赛注射液
- 的跨年结算口径。即使患者在2026年底前已完成单采，只
- 要回输在目录实施后、按谈判支付标准结算，医保基金
- 可支付相应药费。\n直接影响板块与方向｜符合条件的细
- 胞治疗患者可及性提升，药企与定点医院取决于配备和
- 回输量；谈判价格可能制约单例收入。药品费用与配套
- 服务费用分别核算。\n下一交易日关注度及依据｜中，实
- 施在即，跨年病例存在明确核验点。\n验证信号｜定点医
- 院配备、首批符合条件的跨年结算和实际回输量。\n首次
- 公开/生效时间｜2026-12-24吹风会解释，医保局网站12-25刊
- 载；目录2027-01-01执行。\n原文｜https://www.nhsa.gov.cn/art/2026
- /12/25/art_14_23757.html\n国家地区｜中国　分类｜医保政策\n
- 最后核验｜2026-12-26\n历史记录｜地区｜中国　分类｜医
- 保政策\n影响范围｜创新药、医药商业、医院\n传导｜支
- 付范围与支付标准改变患者可及性及企业收入结构\n双向
- 情景｜新增覆盖可能带动放量；价格让步可能抵消部分
- 增量。\n时间｜已核实日期，按全天记录\n最后核验｜2026
- -12-09\n官方来源：https://www.nhsa.gov.cn/art/2026/11/14/art_104_2338
- 4.html
+SUMMARY:[A][中性] 医保政策｜新版医保药品目录执行，上海
+ 明确四药支付过渡期
+DESCRIPTION:新增变化｜全国目录进入执行期。上海允许贝前
+ 列素钠缓释片、小儿牛黄清心散、参龙宁心胶囊及帕米
+ 帕利胶囊按原标准过渡支付至6月底。政策如期执行，品
+ 种间有增有减，对A股整体短期中性。\n直接影响板块与
+ 方向｜纳入目录可改善患者可及性，未续约药品面临院
+ 内替换。过渡支付可缓和存量患者换药压力。\n下一交易
+ 日关注度及依据｜中，医院配备和跨年结算可核验。\n验
+ 证信号｜医院替换安排、处方量及医保支付记录。\n首次
+ 公开/生效时间｜国家目录2027年1月1日执行，上海通知明
+ 确六个月过渡期。\n原文｜https://ybj.sh.gov.cn/qtwj/20261230/62f
+ 3ffe9a45a4a3eb967f907d86f8813.html\n国家地区｜中国、上海　分
+ 类｜医保政策\n时间确认｜官方日期，按全天记录\n最后
+ 核验及研判｜2027-01-02\n历史记录｜新增变化｜医保局明
+ 确目录内瑞基奥仑赛注射液的跨年结算口径。即使患者
+ 在2026年底前已完成单采，只要回输在目录实施后、按谈
+ 判支付标准结算，医保基金可支付相应药费。\n直接影响
+ 板块与方向｜符合条件的细胞治疗患者可及性提升，药
+ 企与定点医院取决于配备和回输量；谈判价格可能制约
+ 单例收入。药品费用与配套服务费用分别核算。\n下一交
+ 易日关注度及依据｜中，实施在即，跨年病例存在明确
+ 核验点。\n验证信号｜定点医院配备、首批符合条件的跨
+ 年结算和实际回输量。\n首次公开/生效时间｜2026-12-24吹
+ 风会解释，医保局网站12-25刊载；目录2027-01-01执行。\n原
+ 文｜https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html\n国家地
+ 区｜中国　分类｜医保政策\n最后核验｜2026-12-26\n历史记
+ 录｜地区｜中国　分类｜医保政策\n影响范围｜创新药、
+ 医药商业、医院\n传导｜支付范围与支付标准改变患者可
+ 及性及企业收入结构\n双向情景｜新增覆盖可能带动放量
+ ；价格让步可能抵消部分增量。\n时间｜已核实日期，按
+ 全天记录\n最后核验｜2026-12-09\n官方来源：https://www.nhsa.g
+ ov.cn/art/2026/11/14/art_104_23384.html
 URL:https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -11466,22 +11479,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-shenzhen-premium-start@a-share-macro-calendar
-DTSTAMP:20261229T174741Z
-SEQUENCE:0
+DTSTAMP:20270101T175216Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:[B] 地方消费｜深圳汽车及电子产品购新补贴启动
-DESCRIPTION:新增变化｜按市政府安排进入购新补贴期。数码
- 门槛为成交价超过6000元，符合条件的新品每件补500元。\
- n直接影响板块与方向｜有望带动当地门店客流；客单价
- 门槛、资金及渠道覆盖会限制实际转化。\n下一交易日关
- 注度及依据｜中，关注元旦首批办理。\n验证信号｜报名
- 商户、申领记录和新车登记。\n首次公开/生效时间｜市
- 政府12月29日披露，1月1日起实施，未公布统一开放时分
- 。\n原文｜https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13132
- 862.html\nhttps://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13133261.
- html\n国家地区｜中国深圳　分类｜地方消费\n最后核验｜
- 2026-12-30
+SUMMARY:[B][中性] 地方消费｜深圳购新补贴启动，另明确汽
+ 车以旧换新三档标准
+DESCRIPTION:新增变化｜市级优品购包括符合条件的燃油及新
+ 能源乘用车和指定电子产品。另据市商务局12月31日公告
+ ，落实国家以旧换新政策时，符合条件的新能源乘用车
+ 、皮卡按报废购新12%最高2万元、置换8%最高1.5万元、直
+ 接新购6%最高1.3万元补助。两项政策能否叠加待细则明确
+ 。地方措施如期实施，对大盘短期中性。\n直接影响板块
+ 与方向｜符合条件的整车和零售门店可受益，补贴额度
+ 、车型范围及申报节奏决定成交转化。\n下一交易日关注
+ 度及依据｜中，购车凭证可追溯，申请平台开放时间另
+ 行通知。\n验证信号｜平台开放、资金使用、购车登记和
+ 实际核销。\n首次公开/生效时间｜市级活动1月1日启动。
+ 汽车以旧换新公告12月31日22:24发布，1月1日起实施，年度
+ 资金用完即止。\n原文｜https://commerce.sz.gov.cn/xxgk/qt/tzgg_1/
+ content/post_13141462.html\nhttps://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/cont
+ ent/post_13132862.html\n国家地区｜中国深圳　分类｜地方消
+ 费\n时间确认｜官方日期，按全天记录\n最后核验及研判
+ ｜2027-01-02\n历史记录｜新增变化｜按市政府安排进入购
+ 新补贴期。数码门槛为成交价超过6000元，符合条件的新
+ 品每件补500元。\n直接影响板块与方向｜有望带动当地门
+ 店客流；客单价门槛、资金及渠道覆盖会限制实际转化
+ 。\n下一交易日关注度及依据｜中，关注元旦首批办理。
+ \n验证信号｜报名商户、申领记录和新车登记。\n首次公
+ 开/生效时间｜市政府12月29日披露，1月1日起实施，未公
+ 布统一开放时分。\n原文｜https://www.sz.gov.cn/cn/xxgk/zfxxgj/zw
+ dt/content/post_13132862.html\nhttps://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/c
+ ontent/post_13133261.html\n国家地区｜中国深圳　分类｜地方
+ 消费\n最后核验｜2026-12-30
 URL:https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13132862.html
 TRANSP:TRANSPARENT
 RELATED-TO:cn-shenzhen-premium-20261229@a-share-macro-calendar
@@ -12648,6 +12678,421 @@ DESCRIPTION:新增变化｜青海报量及使用机构开始执行新采购
  类｜中国青海｜耗材采购\n最后核验｜2027-01-01
 URL:https://ybj.qinghai.gov.cn/20261229/4b005d74147746799fb719c6489b9087/c.
  html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-refined-copper-proclamation-20261230@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[A][中性] 贸易政策｜美国公布精炼铜两阶段进口关
+ 税
+DESCRIPTION:新增变化｜附件所列精炼铜拟先征15%、后升至30%
+ ，具体以税目及例外为准。对A股整体短期中性，区域定
+ 价变化对产业链各环节影响相反。\n直接影响板块与方向
+ ｜美国进口成本上升可能扩大内外盘价差。美外市场货
+ 源回流则压制当地升水，矿山、冶炼厂及用铜企业的敞
+ 口不同。\n下一交易日关注度及依据｜高，直接改变美国
+ 进口平价。\n验证信号｜美国进口量、COMEX与LME价差、国
+ 内现货升贴水。\n首次公开/生效时间｜白宫当地12月30日
+ 发布。两档均按美国东部标准时间1月1日00:01起适用，对
+ 应北京时间当日13:01。\n原文｜https://www.whitehouse.gov/preside
+ ntial-actions/2026/12/further-strengthening-actions-taken-to-adjust-import
+ s-of-copper-into-the-united-states/\n国家地区｜美国　分类｜贸
+ 易政策\n时间确认｜官方日期，按全天记录\n最后核验及
+ 研判｜2027-01-02
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/further-strengt
+ hening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-refined-copper-stage1@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART:20270101T050100Z
+SUMMARY:[A][中性] 关税实施｜美国对清单内精炼铜加征15%
+DESCRIPTION:新增变化｜第一档税率适用于已到生效时点、办
+ 理消费进口或出库供消费的货物。与原公告一致，执行
+ 日对大盘的新增影响中性。\n直接影响板块与方向｜美国
+ 进口成本上升可能扩大内外盘价差。美外市场货源回流
+ 则压制当地升水，矿山、冶炼厂及用铜企业的敞口不同
+ 。\n下一交易日关注度及依据｜高，首批清关价格提供验
+ 证。\n验证信号｜美国进口量、COMEX与LME价差、国内现货
+ 升贴水。\n首次公开/生效时间｜白宫当地12月30日发布。
+ 两档均按美国东部标准时间1月1日00:01起适用，对应北京
+ 时间当日13:01。\n原文｜https://www.whitehouse.gov/presidential-act
+ ions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copp
+ er-into-the-united-states/\n国家地区｜美国　分类｜关税实施\
+ n时间确认｜时分已确认，以UTC存储\n最后核验及研判｜20
+ 27-01-02
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/further-strengt
+ hening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/
+TRANSP:TRANSPARENT
+RELATED-TO:us-refined-copper-proclamation-20261230@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:us-refined-copper-stage2@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART:20280101T050100Z
+SUMMARY:[A] 关税实施｜美国精炼铜第二档税率拟升至30%
+DESCRIPTION:新增变化｜公告规定第二档税率由15%升至30%，以
+ 前期未被正式修改或终止为条件。\n直接影响板块与方向
+ ｜美国进口成本上升可能扩大内外盘价差。美外市场货
+ 源回流则压制当地升水，矿山、冶炼厂及用铜企业的敞
+ 口不同。\n下一交易日关注度及依据｜低，节点距今较远
+ 。\n验证信号｜美国进口量、COMEX与LME价差、国内现货升
+ 贴水。\n首次公开/生效时间｜白宫当地12月30日发布。两
+ 档均按美国东部标准时间1月1日00:01起适用，对应北京时
+ 间当日13:01。\n原文｜https://www.whitehouse.gov/presidential-action
+ s/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-
+ into-the-united-states/\n国家地区｜美国　分类｜关税实施\n
+ 时间确认｜时分已确认，以UTC存储\n最后核验｜2027-01-02
+URL:https://www.whitehouse.gov/presidential-actions/2026/12/further-strengt
+ hening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/
+TRANSP:TRANSPARENT
+RELATED-TO:us-refined-copper-proclamation-20261230@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-canada-surtax-20261231@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[B][中性] 贸易政策｜中国扩大加拿大农水产品免加
+ 征关税清单
+DESCRIPTION:新增变化｜两份清单区分存量和新增。油渣饼、
+ 豌豆的100%加征税及龙虾、蟹的25%加征税继续免征。新增
+ 免征清单包括部分海参、象拔蚌、虾、猪肉及鱼的25%加
+ 征税。常规适用税费另计，影响集中于部分品类，大盘
+ 中性。\n直接影响板块与方向｜加拿大水产、猪肉等清单
+ 商品进口成本下降，有利进口商和餐饮采购；同类国产
+ 供应商可能面临价格压力。\n下一交易日关注度及依据｜
+ 中，元旦后新税号可报关。\n验证信号｜具体税号报关、
+ 进口到岸成本和终端采购价。\n首次公开/生效时间｜2026
+ 年12月31日公告，适用期为2027年1月1日至2028年12月31日。\n
+ 原文｜https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.
+ htm\n国家地区｜中国、加拿大　分类｜贸易政策\n时间确
+ 认｜官方日期，按全天记录\n最后核验及研判｜2027-01-02
+URL:https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-canada-surtax-stage1@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[B][中性] 关税实施｜加拿大部分农水产品适用调整
+ 后清单
+DESCRIPTION:新增变化｜两份清单进入适用期。加工和餐饮企
+ 业可按对应税目核算采购成本，属于已公告措施如期执
+ 行，对大盘短期增量中性。\n直接影响板块与方向｜加拿
+ 大水产、猪肉等清单商品进口成本下降，有利进口商和
+ 餐饮采购；同类国产供应商可能面临价格压力。\n下一交
+ 易日关注度及依据｜中，新旧税目可核对。\n验证信号｜
+ 具体税号报关、进口到岸成本和终端采购价。\n首次公开
+ /生效时间｜2026年12月31日公告，适用期为2027年1月1日至20
+ 28年12月31日。\n原文｜https://gss.mof.gov.cn/gzdt/zhengcefabu/20261
+ 2/t20261231_4007735.htm\n国家地区｜中国、加拿大　分类｜关
+ 税实施\n时间确认｜官方日期，按全天记录\n最后核验及
+ 研判｜2027-01-02
+URL:https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm
+TRANSP:TRANSPARENT
+RELATED-TO:cn-canada-surtax-20261231@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-ceta-four-passports-notice@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[B][中性] 入境政策｜四国单方面免签来华新增预申
+ 报安排
+DESCRIPTION:新增变化｜持日本、韩国、新西兰、秘鲁普通护
+ 照且适用中国单方面免签的旅客纳入CETA预申报。既有免
+ 签资格仍受各自条件约束，大盘短期中性，直接变化在
+ 办理流程。\n直接影响板块与方向｜航空公司、机场、旅
+ 行平台需调整行前提示。提前核验可能便利边检查验，
+ 漏报或未获通过可能造成改签及客流损失。\n下一交易日
+ 关注度及依据｜中，实施临近且有三个月过渡期。\n验证
+ 信号｜使领馆申报指引、航司值机提醒和口岸办理情况
+ 。\n首次公开/生效时间｜2026年12月31日使馆公告，2027年1
+ 月4日启用，3月31日为过渡期最后一天。公告只确认生效
+ 日期。\n原文｜https://jp.china-embassy.gov.cn/chn/zytz_0/202612/t202
+ 61231_12089097.htm\n国家地区｜中国　分类｜入境政策\n时间
+ 确认｜官方日期，按全天记录\n最后核验及研判｜2027-01-0
+ 2
+URL:https://jp.china-embassy.gov.cn/chn/zytz_0/202612/t20261231_12089097.ht
+ m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-ceta-pilot-start@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[B] 入境政策｜四国免签来华预申报系统启用
+DESCRIPTION:新增变化｜持日本、韩国、新西兰、秘鲁普通护
+ 照且适用中国单方面免签的旅客可使用预申报系统。至3
+ 月31日，未申报者经边检查验后仍可适用免签入境。\n直
+ 接影响板块与方向｜航空公司、机场、旅行平台需调整
+ 行前提示。提前核验可能便利边检查验，漏报或未获通
+ 过可能造成改签及客流损失。\n下一交易日关注度及依据
+ ｜中，航司可验证系统开放及旅客操作。\n验证信号｜使
+ 领馆申报指引、航司值机提醒和口岸办理情况。\n首次公
+ 开/生效时间｜2026年12月31日使馆公告，2027年1月4日启用
+ ，3月31日为过渡期最后一天。公告只确认生效日期。\n原
+ 文｜https://jp.china-embassy.gov.cn/chn/zytz_0/202612/t20261231_12089097
+ .htm\n国家地区｜中国　分类｜入境政策\n时间确认｜官方
+ 日期，按全天记录\n最后核验｜2027-01-02
+URL:https://jp.china-embassy.gov.cn/chn/zytz_0/202612/t20261231_12089097.ht
+ m
+TRANSP:TRANSPARENT
+RELATED-TO:cn-ceta-four-passports-notice@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-ceta-transition-end@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[B] 入境政策｜四国单方面免签预申报过渡期结束
+DESCRIPTION:新增变化｜持日本、韩国、新西兰、秘鲁普通护
+ 照且适用中国单方面免签的旅客在过渡期结束后须完成
+ 申报。未申报或未获通过者应在入境前申请中国签证。\n
+ 直接影响板块与方向｜航空公司、机场、旅行平台需调
+ 整行前提示。提前核验可能便利边检查验，漏报或未获
+ 通过可能造成改签及客流损失。\n下一交易日关注度及依
+ 据｜低，距转换日较远，临近时关注航司查验。\n验证信
+ 号｜使领馆申报指引、航司值机提醒和口岸办理情况。\n
+ 首次公开/生效时间｜2026年12月31日使馆公告，2027年1月4
+ 日启用，3月31日为过渡期最后一天。公告只确认生效日
+ 期。\n原文｜https://jp.china-embassy.gov.cn/chn/zytz_0/202612/t202612
+ 31_12089097.htm\n国家地区｜中国　分类｜入境政策\n时间确
+ 认｜官方日期，按全天记录\n最后核验｜2027-01-02
+URL:https://jp.china-embassy.gov.cn/chn/zytz_0/202612/t20261231_12089097.ht
+ m
+TRANSP:TRANSPARENT
+RELATED-TO:cn-ceta-four-passports-notice@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-motir-trade-202612@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART:20270101T020000Z
+SUMMARY:[A][中性] 外贸数据｜韩国12月半导体出口同比增长25
+ 8.5%
+DESCRIPTION:新增变化｜产业通商部公布12月半导体出口744.5
+ 亿美元，上月约630亿美元。商品出口合计1413.0亿美元，
+ 同比增长103.3%。报告同时指出年末集中出货，A股整体短
+ 期中性。\n直接影响板块与方向｜AI服务器及存储器链获
+ 需求信号。同期部分存储器合约价格环比回落，无线通
+ 信设备出口下降，国内企业利润仍取决于产品和客户结
+ 构。\n下一交易日关注度及依据｜高，量价分化可与下批
+ 月报交叉核对。\n验证信号｜下一期韩国分项出口、存储
+ 合约价及国内供应商订单。\n首次公开/生效时间｜完整
+ 报告标注1月1日首尔11:00可刊发，对应北京时间10:00。\n原
+ 文｜https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117
+ /1f9c3c1c10b8ae0e72679c5f1f729af3\n国家地区｜韩国　分类｜外贸
+ 数据\n时间确认｜时分已确认，以UTC存储\n最后核验及研
+ 判｜2027-01-02
+URL:https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f
+ 9c3c1c10b8ae0e72679c5f1f729af3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-ev-maker-deliveries-202612@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[B][中性] 汽车交付｜小鹏、理想、蔚来公布12月及
+ 全年交付
+DESCRIPTION:新增变化｜12月小鹏交付60252辆，同比增长61%；
+ 理想41553辆，上年同期44246辆，同比约降6.1%；蔚来35581辆
+ 。全年分别为454897、409264、404451辆。车企表现分化，对
+ 大盘短期中性。\n直接影响板块与方向｜高交付品牌的配
+ 套企业可能受益，其他品牌及高折扣车型可能承压。交
+ 付与终端零售、供应商收入的确认时点不同。\n下一交易
+ 日关注度及依据｜中，多家同日披露，分品牌差异可验
+ 证。\n验证信号｜终端上险、单车售价、渠道库存及供应
+ 商配套份额。\n首次公开/生效时间｜中国时间1月1日多家
+ 公司分别披露，合并为全天行业记录。小鹏、理想美股
+ 投资者网页按当地日期标注12月31日。\n原文｜https://www.ni
+ o.com/news/20270101001\nhttps://ir.xiaopeng.com/news-releases/news-release
+ -details/xpeng-announces-vehicle-delivery-results-december-and-full-0\nhtt
+ ps://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-decembe
+ r-2026-delivery-update\nhttps://ir.lixiang.com/zh-hans/news-releases/news-
+ release-details/li-auto-inc-december-2025-delivery-update\n国家地区｜
+ 中国　分类｜汽车交付\n时间确认｜官方日期，按全天记
+ 录\n最后核验及研判｜2027-01-02
+URL:https://www.nio.com/news/20270101001
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-byd-urban-adas-20261227@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:[B][中性] 辅助驾驶｜比亚迪天神之眼C开始分批升级
+ 城市领航
+DESCRIPTION:新增变化｜公司宣布向覆盖超300万用户的天神之
+ 眼C全系车型分批推送城市领航视觉版，相关软件及功能
+ 终身免费。覆盖规模是适用用户数，已完成升级数量待
+ 披露。影响集中在整车竞争，大盘短期中性。\n直接影响
+ 板块与方向｜存量车主获得新功能，免费策略可能压低
+ 同行软件订阅定价。已有车辆OTA不直接形成新硬件订单
+ 。\n下一交易日关注度及依据｜中，覆盖面可量化，实际
+ 装机节奏仍待观察。\n验证信号｜推送车型批次、已升级
+ 车辆数和后续用户反馈。\n首次公开/生效时间｜12月27日
+ 合肥发布会宣布并启动分批推送，公司网站12月29日刊载
+ 。\n原文｜https://www.byd.com/cn/detail642\n国家地区｜中国　
+ 分类｜辅助驾驶\n时间确认｜官方日期，按全天记录\n最
+ 后核验及研判｜2027-01-02
+URL:https://www.byd.com/cn/detail642
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nansha-cooperation-20261231@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[B][中性] 区域政策｜南沙合作规划支持港口查验与
+ 周边机场出口衔接
+DESCRIPTION:新增变化｜国家发改委公布六方面21项措施，支
+ 持在南沙港口岸办理通关查验后经周边机场出口。公布
+ 的是规划，实际业务量有待口岸运行数据。直接覆盖区
+ 域有限，短期对大盘中性。\n直接影响板块与方向｜港口
+ 、国际货代及空运代理若能减少重复查验，可能缩短运
+ 输时间。若流程和运力衔接进展缓慢，利润影响有限。\n
+ 下一交易日关注度及依据｜中，通关流程有明确后续核
+ 验点。\n验证信号｜海关操作指引、海空联运首票及常态
+ 化货量。\n首次公开/生效时间｜12月29日成文，12月31日公
+ 开，项目投运日期待公布。\n原文｜https://www.ndrc.gov.cn/xxg
+ k/zcfb/tz/202612/t20261231_1410976.html\nhttps://www.ndrc.gov.cn/xxgk/zcfb
+ /tz/202612/P020261231579380980803.pdf\n国家地区｜中国广东　分
+ 类｜区域政策\n时间确认｜官方日期，按全天记录\n最后
+ 核验及研判｜2027-01-02
+URL:https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-sh-four-drugs-transition-end@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:[B] 医保支付｜上海四种未续约谈判药品过渡支付期
+ 最后一天
+DESCRIPTION:新增变化｜按上海通知，四种调出目录的谈判药
+ 品可按原标准继续支付至6月底，定点医疗机构应在过渡
+ 期内衔接替换。\n直接影响板块与方向｜可能加快替代品
+ 种进院，原品种处方承压；实际幅度取决于医院替换和
+ 患者治疗需要。\n下一交易日关注度及依据｜低，距过渡
+ 截止尚远。\n验证信号｜医院用药安排、医保部门后续支
+ 付规定。\n首次公开/生效时间｜自2027年1月起过渡六个月
+ ，6月30日为已公布窗口最后一天。\n原文｜https://ybj.sh.gov
+ .cn/qtwj/20261230/62f3ffe9a45a4a3eb967f907d86f8813.html\n国家地区｜
+ 中国上海　分类｜医保支付\n时间确认｜官方日期，按全
+ 天记录\n最后核验｜2027-01-02
+URL:https://ybj.sh.gov.cn/qtwj/20261230/62f3ffe9a45a4a3eb967f907d86f8813.ht
+ ml
+TRANSP:TRANSPARENT
+RELATED-TO:cn-nhsa-20270101@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:us-treasury-2y-20261228@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:[B] 美债发行｜美国2年期国债拍卖结果
+DESCRIPTION:新增变化｜财政部拍卖规模690亿美元，最高中标
+ 收益率4.864%，发行日均为12月31日。缺少可核实的拍前同
+ 口径预期，对大盘增量方向待核验。\n直接影响板块与方
+ 向｜美元利率经全球贴现率影响高估值板块；认购强弱
+ 需结合发行前市场收益率判断。\n下一交易日关注度及依
+ 据｜低，拍卖已结束并公布，可回查年末供给。\n验证信
+ 号｜后续同期限拍卖、发行前交易收益率及需求结构。\n
+ 首次公开/生效时间｜美国财政部结果单列明当地拍卖日
+ 期和发行日期，公告时分待核。\n原文｜https://fiscaldata.tr
+ easury.gov/static-data/published-reports/auctions-query/results/R_20261228
+ _1.pdf\n国家地区｜美国　分类｜美债发行\n时间确认｜官
+ 方日期，按全天记录\n最后核验｜2027-01-02
+URL:https://fiscaldata.treasury.gov/static-data/published-reports/auctions-
+ query/results/R_20261228_1.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-treasury-7y-20261229@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[B] 美债发行｜美国7年期国债拍卖结果
+DESCRIPTION:新增变化｜财政部拍卖规模440亿美元，最高中标
+ 收益率4.985%，发行日均为12月31日。缺少可核实的拍前同
+ 口径预期，对大盘增量方向待核验。\n直接影响板块与方
+ 向｜美元利率经全球贴现率影响高估值板块；认购强弱
+ 需结合发行前市场收益率判断。\n下一交易日关注度及依
+ 据｜低，拍卖已结束并公布，可回查年末供给。\n验证信
+ 号｜后续同期限拍卖、发行前交易收益率及需求结构。\n
+ 首次公开/生效时间｜美国财政部结果单列明当地拍卖日
+ 期和发行日期，公告时分待核。\n原文｜https://fiscaldata.tr
+ easury.gov/static-data/published-reports/auctions-query/results/R_20261229
+ _2.pdf\n国家地区｜美国　分类｜美债发行\n时间确认｜官
+ 方日期，按全天记录\n最后核验｜2027-01-02
+URL:https://fiscaldata.treasury.gov/static-data/published-reports/auctions-
+ query/results/R_20261229_2.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-nvidia-ir-qa-20270106@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART:20270106T163000Z
+SUMMARY:[B] 企业交流｜英伟达投资者与分析师问答
+DESCRIPTION:新增变化｜公司投资者关系页面确认出席及开始
+ 时间，具体发言内容待公布。\n直接影响板块与方向｜算
+ 力供应链可关注需求与供给约束。问答如未提供量化更
+ 新，新增信息有限。\n下一交易日关注度及依据｜中，时
+ 间已定，可核对公司原话。\n验证信号｜官方直播、演示
+ 资料和会后披露。\n首次公开/生效时间｜1月6日太平洋标
+ 准时间08:30，北京时间1月7日00:30。\n原文｜https://investor.n
+ vidia.com/events-and-presentations/events-and-presentations/event-details/
+ 2027/Investor-and-Financial-Analyst-QA--2027-KrPxGetkOl/default.aspx\n国
+ 家地区｜美国　分类｜企业交流\n时间确认｜时分已确认
+ ，以UTC存储\n最后核验｜2027-01-02
+URL:https://investor.nvidia.com/events-and-presentations/events-and-present
+ ations/event-details/2027/Investor-and-Financial-Analyst-QA--2027-KrPxGetk
+ Ol/default.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-nvidia-healthcare-20270113@a-share-macro-calendar
+DTSTAMP:20270101T175216Z
+SEQUENCE:0
+DTSTART:20270113T174500Z
+SUMMARY:[B] 产业会议｜英伟达出席摩根大通医疗健康大会
+DESCRIPTION:新增变化｜公司投资者关系页面确认出席及开始
+ 时间，具体发言内容待公布。\n直接影响板块与方向｜医
+ 疗AI、制药计算和影像企业可关注落地场景，产品验证与
+ 付费合同决定收入兑现。\n下一交易日关注度及依据｜中
+ ，时间已定，可核对公司原话。\n验证信号｜官方直播、
+ 演示资料和会后披露。\n首次公开/生效时间｜1月13日太
+ 平洋标准时间09:45，北京时间1月14日01:45。\n原文｜https://
+ investor.nvidia.com/events-and-presentations/events-and-presentations/even
+ t-details/2027/JP-Morgan-2027-Healthcare-Conference-2027-82xdWcZ4Xl/defaul
+ t.aspx\n国家地区｜美国　分类｜产业会议\n时间确认｜时
+ 分已确认，以UTC存储\n最后核验｜2027-01-02
+URL:https://investor.nvidia.com/events-and-presentations/events-and-present
+ ations/event-details/2027/JP-Morgan-2027-Healthcare-Conference-2027-82xdWc
+ Z4Xl/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
