@@ -13095,4 +13095,311 @@ URL:https://investor.nvidia.com/events-and-presentations/events-and-present
  Z4Xl/default.aspx
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:tsla-delivery-2026q4@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART:20270102T140800Z
+SUMMARY:[A][中性] 汽车与储能｜特斯拉四季度交付及储能部
+ 署均高于预期
+DESCRIPTION:新增变化｜交付511037辆，上季486532辆，公司12月2
+ 9日汇总的28家卖方预期为481871辆。储能部署20.7 GWh，上季
+ 13.7 GWh，24家卖方预期16.8 GWh。公司供应链需求信号偏强
+ ，行业竞争和价格压力使A股整体短期判断为中性。\n直
+ 接影响板块与方向｜特斯拉配套零部件和储能电池可受
+ 益于出货，其他品牌配套与整车毛利还受价格和车型结
+ 构影响。\n下一交易日关注度及依据｜高，交付较预期高
+ 约6.1%，储能较预期高约23.2%。\n验证信号｜财报披露汽车
+ 与储能毛利率、库存及后续部署。\n首次公开/生效时间
+ ｜公司1月2日发布，通讯社公司稿标注美东09:08，即北京
+ 时间22:08。\n原文｜https://ir.tesla.com/press-release/tesla-fourth-q
+ uarter-2026-production-deliveries-deployments\nhttps://ir.tesla.com/press-
+ release/delivery-consensus-fourth-quarter-2026\nhttps://ir.tesla.com/press
+ -release/tesla-third-quarter-2026-production-deliveries-and-deployments\nh
+ ttps://www.stockwatch.com/News/Item/U-b20270102957657-U%21TSLA-20270102/U/
+ TSLA\n国家地区｜美国　分类｜汽车与储能\n最后核验及研
+ 判｜2027-01-03
+URL:https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production
+ -deliveries-deployments
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsla-results-2026q4@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:[A] 公司财报｜特斯拉公布四季度业绩（美国当地盘
+ 后）
+DESCRIPTION:新增变化｜公司确认四季度业绩于美国当地1月21
+ 日收盘后发布，具体发布分钟待公布。\n直接影响板块与
+ 方向｜业绩将检验销量增长能否转化为利润。利润率改
+ 善有利配套需求预期，折扣和成本上升可能抵消放量。\n
+ 下一交易日关注度及依据｜中，交付已知，利润与现金
+ 流仍待核验。\n验证信号｜季度报告、汽车和储能毛利率
+ 及现金流。\n首次公开/生效时间｜1月2日预告；按美国当
+ 地1月21日记录全天，发布窗口对应北京时间1月22日清晨
+ 。\n原文｜https://ir.tesla.com/press-release/tesla-fourth-quarter-2026
+ -production-deliveries-deployments\n国家地区｜美国　分类｜公
+ 司财报\n最后核验及研判｜2027-01-03
+URL:https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production
+ -deliveries-deployments
+TRANSP:TRANSPARENT
+RELATED-TO:tsla-delivery-2026q4@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:tsla-webcast-2026q4@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART:20270121T223000Z
+SUMMARY:[B] 业绩说明会｜特斯拉四季度管理层问答
+DESCRIPTION:新增变化｜公司确认举行财报直播问答，尚无当
+ 期指引结果。\n直接影响板块与方向｜汽车、储能供应商
+ 可据需求展望调整预期；管理层若未给出量化指引，信
+ 息增量有限。\n下一交易日关注度及依据｜中，可在业绩
+ 公布后核对管理层解释。\n验证信号｜直播原话与公司书
+ 面指引。\n首次公开/生效时间｜1月2日公告。美国中部1
+ 月21日16:30，北京时间1月22日06:30。\n原文｜https://ir.tesla.c
+ om/press-release/tesla-fourth-quarter-2026-production-deliveries-deploymen
+ ts\n国家地区｜美国　分类｜业绩说明会\n最后核验及研
+ 判｜2027-01-03
+URL:https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production
+ -deliveries-deployments
+TRANSP:TRANSPARENT
+RELATED-TO:tsla-results-2026q4@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nfra-alm-20260820@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:[A][中性] 保险监管｜公布保险公司资产负债管理办
+ 法
+DESCRIPTION:新增变化｜历史补录。金融监管总局令2026年第4
+ 号明确保险公司的匹配管理责任，长期风险约束增强，
+ 对A股整体的短期增量中性。\n直接影响板块与方向｜保
+ 险公司需要同时管理资产与负债的期限、成本收益及流
+ 动性匹配。降低错配有利于稳健经营，部分公司需调整
+ 资产久期或负债定价；无法据此推算险资净买入股票的
+ 金额。\n下一交易日关注度及依据｜低，公布已久，本轮
+ 验证点为实施情况。\n验证信号｜险企资产负债管理报告
+ 、久期和流动性披露。\n首次公开/生效时间｜总局令载
+ 明2026年8月20日公布，配套通知8月21日上网，2027年1月1日
+ 起施行。\n原文｜https://www.nfra.gov.cn/cn/view/pages/governmentDet
+ ail.html?docId=1268952&itemId=861\nhttps://jrjgj.yangling.gov.cn/zwgk/fdzd
+ gknr/zcjd/2091801400651784194.html\n国家地区｜中国　分类｜保
+ 险监管\n最后核验及研判｜2027-01-03
+URL:https://www.nfra.gov.cn/cn/view/pages/governmentDetail.html?docId=12689
+ 52&itemId=861
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-nfra-alm-effective@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[A][中性] 保险监管｜保险公司资产负债管理办法开
+ 始施行
+DESCRIPTION:新增变化｜已公布的匹配管理及报告要求进入实
+ 施期，适用于境内商业保险公司。如期执行对大盘的短
+ 期增量中性。\n直接影响板块与方向｜保险公司需要同时
+ 管理资产与负债的期限、成本收益及流动性匹配。降低
+ 错配有利于稳健经营，部分公司需调整资产久期或负债
+ 定价；无法据此推算险资净买入股票的金额。\n下一交易
+ 日关注度及依据｜中，险企开始按新规实施。\n验证信号
+ ｜险企披露的期限缺口、流动性及报告执行情况。\n首次
+ 公开/生效时间｜2026年8月公布，2027年1月1日施行，日期
+ 已确认。\n原文｜https://www.nfra.gov.cn/cn/view/pages/governmentDet
+ ail.html?docId=1268952&itemId=861\nhttps://jrjgj.yangling.gov.cn/zwgk/fdzd
+ gknr/zcjd/2091801400651784194.html\nhttps://www.nfra.gov.cn/cn/view/pages/
+ governmentDetail.html?docId=1268949&itemId=861\n国家地区｜中国　
+ 分类｜保险监管\n最后核验及研判｜2027-01-03
+URL:https://www.nfra.gov.cn/cn/view/pages/governmentDetail.html?docId=12689
+ 52&itemId=861
+TRANSP:TRANSPARENT
+RELATED-TO:cn-nfra-alm-20260820@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-sz-hk-newyear-crossings@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART:20261231T160000Z
+DTEND:20261231T223000Z
+SUMMARY:[B][中性] 跨境客流｜罗湖及深圳湾跨年延时通关
+DESCRIPTION:新增变化｜元旦凌晨罗湖从平日零时闭关延至03:
+ 00，深圳湾客运延至06:30，指定跨境车辆可经深圳湾通行
+ 。单夜调整便利夜间返程，对大盘短期中性。\n直接影响
+ 板块与方向｜跨境客运、商圈和活动场馆可承接更晚班
+ 次；部分客流可能仅调整时段，消费净增有待验证。\n下
+ 一交易日关注度及依据｜低，短期窗口已结束。\n验证信
+ 号｜两口岸分时客流和夜间运输量。\n首次公开/生效时
+ 间｜深圳市口岸办12月30日公开；实施窗口北京时间1月1
+ 日00:00至06:30，其中罗湖至03:00。\n原文｜https://ka.sz.gov.cn/
+ gkmlpt/content/13/13136/post_13136334.html\n国家地区｜中国深圳、
+ 香港　分类｜跨境客流\n最后核验及研判｜2027-01-03
+URL:https://ka.sz.gov.cn/gkmlpt/content/13/13136/post_13136334.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-amd-ces-20270105@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART:20270105T180000Z
+SUMMARY:[B] 半导体会议｜AMD在CES举行新闻发布会主题演讲
+DESCRIPTION:新增变化｜AMD确认由计算与图形业务负责人出席
+ ，现场公布内容待核。\n直接影响板块与方向｜终端计算
+ 与图形平台升级可能带动整机和零件需求；若仅展示原
+ 型，近期订单影响有限。\n下一交易日关注度及依据｜中
+ ，演讲临近且可核对规格与上市窗口。\n验证信号｜官方
+ 产品页、OEM机型和可购买日期。\n首次公开/生效时间｜
+ 官网确认美国太平洋时间1月5日10:00，北京时间1月6日02:00
+ 。\n原文｜https://www.amd.com/en/corporate/events/ces.html\n国家地
+ 区｜美国　分类｜半导体会议\n最后核验及研判｜2027-01-0
+ 3
+URL:https://www.amd.com/en/corporate/events/ces.html
+TRANSP:TRANSPARENT
+RELATED-TO:ces-20270106@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:us-intel-ces-20270105@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART:20270105T230000Z
+DTEND:20270106T013000Z
+SUMMARY:[B] 半导体会议｜英特尔CES旗舰活动及主题演讲
+DESCRIPTION:新增变化｜英特尔确认活动含管理层演讲和展示
+ 区招待环节，官方提供直播。\n直接影响板块与方向｜AI 
+ PC、边缘计算与服务器配套企业可关注平台导入；量产、
+ 成本和采购节奏决定实质影响。\n下一交易日关注度及依
+ 据｜中，节后可核对产品和合作方。\n验证信号｜演示材
+ 料、合作整机名单及量产计划。\n首次公开/生效时间｜11
+ 月30日预告。美国太平洋时间1月5日15:00至17:30，北京时间
+ 1月6日07:00至09:30，含招待环节。\n原文｜https://www.intel.com
+ /content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.htm\n国
+ 家地区｜美国　分类｜半导体会议\n最后核验及研判｜202
+ 7-01-03
+URL:https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-202
+ 7-media-alert.htm
+TRANSP:TRANSPARENT
+RELATED-TO:ces-20270106@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:imf-wbg-spring-open-2027@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:[A] 国际经济会议｜IMF与世界银行春季会议开幕
+DESCRIPTION:新增变化｜世界银行列明华盛顿春季会议4月12日
+ 开始。仅记录开幕日；官网所写闭幕日期与星期不一致
+ ，具体报告发布时间待定。\n直接影响板块与方向｜增长
+ 与融资判断可能影响周期品和出口需求预期；不同地区
+ 预测或有分化，会议议程本身不确定资金流方向。\n下一
+ 交易日关注度及依据｜低，距会议较远且分场日程未核
+ 实。\n验证信号｜正式议程、经济展望原表与发布会时间
+ 。\n首次公开/生效时间｜世行公开日程确认2027年4月12日
+ 开始，时分待定。\n原文｜https://www.worldbank.org/en/about/lead
+ ership/directors/eds01/events-travel\n国家地区｜美国、全球　分
+ 类｜国际经济会议\n最后核验及研判｜2027-01-03
+URL:https://www.worldbank.org/en/about/leadership/directors/eds01/events-tr
+ avel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-iran-escalation-20270102@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:[S][利空] 地缘风险｜美国和以色列再次对伊朗发动
+ 军事打击
+DESCRIPTION:新增变化｜1月2日美以再次打击伊朗，中国外交
+ 部当日公开回应。对A股整体的短期增量判断偏空：能源
+ 进口成本和避险需求可能同时上升。\n直接影响板块与方
+ 向｜原油上游或受风险溢价支撑，航空、化工下游及进
+ 口能源使用者承压。若运输维持正常或局势缓和，溢价
+ 可能回落。\n下一交易日关注度及依据｜高，事件发生在
+ A股休市期间，复市前仍有新的信息窗口。\n验证信号｜
+ 官方外交通报、实际油轮通行量、运费及战险报价。\n首
+ 次公开/生效时间｜事件日期为1月2日，起始时分待核；
+ 中国外交部于北京时间17:05公开回应。\n原文｜https://www.m
+ fa.gov.cn/fyrbt_673021/202701/t20270102_12090053.shtml\n国家地区｜中
+ 东、美国　分类｜地缘风险\n最后核验及研判｜2027-01-03
+URL:https://www.mfa.gov.cn/fyrbt_673021/202701/t20270102_12090053.shtml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oman-tanker-20270102@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART:20270102T100000Z
+SUMMARY:[A] 能源运输｜英国海上贸易行动办公室通报阿曼湾
+ 油轮遇袭
+DESCRIPTION:新增变化｜UKMTO收到船长报告：一艘油轮被击中
+ ，船员全部安全。损坏及环境影响仍待评估。对大盘的
+ 独立增量待核，避免重复计入同日地缘冲击。\n直接影响
+ 板块与方向｜油运和海上保险风险敞口上升，运价、保
+ 费、燃料成本与运输量可能反向影响船东利润。\n下一交
+ 易日关注度及依据｜高，已有商船事件，通行和承保条
+ 件可继续核实。\n验证信号｜船东损失评估、航运公司公
+ 告、港口吞吐与保险报价。\n首次公开/生效时间｜1月2日
+ 10:00 UTC为通报所列事发时间，即北京时间18:00。\n原文｜h
+ ttps://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_warning_004_27.
+ pdf\n国家地区｜阿曼湾　分类｜能源运输\n最后核验及研
+ 判｜2027-01-03
+URL:https://www.ukmto.org/-/media/ukmto/products/20270102-ukmto_warning_004
+ _27.pdf
+TRANSP:TRANSPARENT
+RELATED-TO:me-iran-escalation-20270102@a-share-macro-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:opec-plus-43rd-ministerial@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:[A] 原油供给｜第43次欧佩克与非欧佩克部长级会议
+DESCRIPTION:新增变化｜组织公布部长级会议日程，将利用产
+ 能评估结果讨论后续产量安排，市场条件允许时可能提
+ 前决定。\n直接影响板块与方向｜收紧供应可能支撑上游
+ 并抬高交通燃料成本；增产或需求下修可能产生相反影
+ 响。\n下一交易日关注度及依据｜低，会议尚远且保留提
+ 前决策可能。\n验证信号｜正式公报、产量目标及实施月
+ 份。\n首次公开/生效时间｜2026年11月29日公报列明2027年6
+ 月6日，未给出召开时分。\n原文｜https://www.opec.org/pr-detai
+ l/628-29-november-2026.html\n国家地区｜全球　分类｜原油供给
+ \n最后核验及研判｜2027-01-03
+URL:https://www.opec.org/pr-detail/628-29-november-2026.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-canada-vehicle-tariff-20261231@a-share-macro-calendar
+DTSTAMP:20270102T171656Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[A][中性] 贸易政策｜美国宣布提高加拿大乘用车及
+ 核心零部件关税
+DESCRIPTION:新增变化｜白宫宣布加拿大乘用车税率由25%升至
+ 35%，加拿大核心汽车零部件适用35%。符合美墨加协定优
+ 惠待遇的产品，仅对非美国成分价值计税。A股整体短期
+ 中性，压力集中在北美产地布局。\n直接影响板块与方向
+ ｜加拿大产线对美供货成本可能上升，美国本地生产或
+ 获替代需求。A股零部件企业影响取决于厂址、客户合同
+ 及原产价值。\n下一交易日关注度及依据｜中，商务部实
+ 施通知将确定计征节点。\n验证信号｜联邦公报通知、海
+ 关适用税目及车企调价或产地调整。\n首次公开/生效时
+ 间｜白宫12月31日公告，商务部联邦公报通知发布后一周
+ 内生效，绝对生效日期待核。\n原文｜https://www.whitehouse.g
+ ov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to
+ -bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-
+ passenger-vehicles-and-core-automobile-parts/\n国家地区｜美国、加
+ 拿大　分类｜贸易政策\n最后核验及研判｜2027-01-03
+URL:https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-don
+ ald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-incr
+ easing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
